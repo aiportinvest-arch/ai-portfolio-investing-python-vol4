@@ -1,0 +1,65 @@
+RX_NOTSHOWN (build_digitallab.py:99-99)
+  ko: '입증 안 됨'  플래그 -
+  en: '^Not shown'  플래그 I
+  es: '^No se mostr[oó]|^No demostrad'  플래그 I
+RX_FACTS (build_digitallab.py:100-101)
+  ko: '검정 없음|사실표|시나리오|서술'  플래그 -
+  en: 'no test|^Fact table|^Scenario|^Description|^Arithmetic|^Disclosure'  플래그 I
+  es: 'sin prueba|^Tabla de hechos|^Resultados de escenarios|^Solo descripci|^Aritm|^Comparaci[oó]n de divulg'  플래그 I
+
+ko: 장 36개, 표 줄 46개 — facts 25, notshown 17, verdict 4 / 정규식으로 다시 가른 결과와 같은 줄 46
+
+en: 장 33개, 표 줄 41개 — facts 22, notshown 13, verdict 6 / 정규식으로 다시 가른 결과와 같은 줄 41
+
+es: 장 33개, 표 줄 41개 — facts 21, notshown 13, verdict 7 / 정규식으로 다시 가른 결과와 같은 줄 41
+
+언어마다 분류가 다른 줄(장, 순번: ko / en / es)
+   3장 0번: notshown / verdict / verdict
+      ko '등록한 절차에서 8개 비중 가운데 4개(5%, 7.5%, 10%, 15%)가 비중의'
+      en 'More than twice its weight at 4 of 8 weights ('
+      es 'Más del doble de su peso en 4 de 8 pesos (5%, '
+  15장 1번: notshown / verdict / verdict
+      ko '이더–주식은 후반에 더 높음, 나머지 3쌍은 잣대 이상 차이 입증 안 됨'
+      en 'Higher in the second half for ether–stocks; no'
+      es 'Mayor en la segunda mitad para ether–acciones;'
+  15장 2번: notshown / verdict / verdict
+      ko '8개 비중 가운데 4개(5% 이상)에서 변동성 더 높음, 5% 미만은 잣대 이상 차'
+      en 'Higher volatility at 4 of 8 weights (5% and ab'
+      es 'Mayor volatilidad en 4 de 8 pesos (5% y más); '
+  17장 0번: notshown / verdict / verdict
+      ko '105칸 중 23칸에서 잣대를 넘는 이득(모두 위험회피 1.5 이하), 나머지는 잣'
+      en 'Gain beyond the yardstick in 23 of 105 cells, '
+      es 'Ganancia más allá de la vara en 23 de 105 celd'
+  19장 0번: facts / facts / verdict
+      ko '서술: 필요한 폭이 위험회피와 상관에 따라 연 -1.7%포인트에서 31.6%포인트,'
+      en 'Description: the need ranges from -1.7 points '
+      es 'Descripción: la necesidad va de -1.7 puntos a '
+  34장 0번: facts / 없음 / 없음
+      ko '사실표이며 검정 없음: 시행령 열거에 없음, 위험자산 70%, 연금 세율 5·4·3'
+      en ''
+      es ''
+  35장 0번: facts / 없음 / 없음
+      ko '사실표이며 검정 없음'
+      en ''
+      es ''
+  35장 1번: verdict / 없음 / 없음
+      ko '8개 비중 모두 기본 판정'
+      en ''
+      es ''
+  36장 0번: facts / 없음 / 없음
+      ko '사실표이며 검정 없음'
+      en ''
+      es ''
+  36장 1번: verdict / 없음 / 없음
+      ko '4개 통화 모두 기본 판정'
+      en ''
+      es ''
+다른 줄 10개 / 줄 번호 합집합 46개
+ko '판정·발견'에 남는 줄: 1장, 33장, 35장, 36장
+en 'Verdicts' 에 남는 줄: 3장, 15장, 15장, 17장, 1장, 33장
+
+ko notshown 가운데 '입증 안 됨'이 문장 첫머리가 아닌 줄: 17개 / 예: 2장 '18칸 중 18칸에서 잣대 이상 차이 입증 안 됨'
+  ko '입증 안 됨' -> notshown
+  ko '18칸 중 18칸에서 잣대 이상 차이 입증 안 됨' -> notshown
+  en 'Not shown in 18 of 18 cells' -> notshown
+  en 'In 18 of 18 cells: not shown' -> verdict

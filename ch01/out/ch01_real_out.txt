@@ -1,0 +1,70 @@
+1) 등록 문서 해시 재계산 (키 정렬·ensure_ascii=False·기본 구분자, 앞 16자리)
+   문서     재계산               책 meta            일치   파일 바이트 해시
+   design a7792827d4924c9b  a7792827d4924c9b  True   3bdbbab4d7aac4bf
+   A      7442e0478bebfe7b  7442e0478bebfe7b  True   541639afbdcd8c06
+   A0     bc3c7841dc33d5b1  bc3c7841dc33d5b1  True   f3b9848b030286a5
+   A2     7ee3b88c9d9377a2  7ee3b88c9d9377a2  True   67e0d6de6b0f124a
+   B      fd04956dc2b89082  fd04956dc2b89082  True   dee059519f81f2f9
+   B2     a7efaea1d7d13c10  a7efaea1d7d13c10  True   2d39cc280cbfcd0a
+   TC     a1654535de7199ce  (없음)              -      ecbb7872d12abde0
+   TC2    21ad34ebdc171dcc  (없음)              -      800bbfc6f7a529a6
+
+2) 지금 engine8 코드 지문 대 등록 B2 의 code_sha256_now
+   core8.py               일치 True   B2 6f3e1ff8f8c5  등록 A 때 771833bcc296  <- A 뒤에 바뀜
+   data8.py               일치 True   B2 f7c01cefc3b2  등록 A 때 f7c01cefc3b2
+   desc8.py               일치 True   B2 e6b23e56700b  등록 A 때 e6b23e56700b
+   fetch_bitstamp.py      일치 True   B2 c1ca0f1b075b  등록 A 때 c1ca0f1b075b
+   fetch_kraken_range.py  일치 True   B2 4119090fcda6  등록 A 때 4119090fcda6
+   fetch_latam.py         일치 True   B2 8ef56365b1bf  등록 A 때 (없음)        
+   latam8.py              일치 True   B2 28fca6a67a24  등록 A 때 (없음)        
+   questions8.py          일치 True   B2 27f0076e3824  등록 A 때 27f0076e3824
+   run8.py                일치 True   B2 321828e66d3f  등록 A 때 321828e66d3f
+   tax8.py                일치 True   B2 79faa8c71d84  등록 A 때 79faa8c71d84
+   tests8.py              일치 True   B2 7fe1d0643f9f  등록 A 때 6eab6e21167a  <- A 뒤에 바뀜
+
+3) run8.QS 와 표본 길이
+   Q2a  qi= 1 잣대=0.1     표본=['S1_BTC', 'S2']
+   Q2b  qi= 2 잣대=0.05    표본=['S1_ETH', 'S2']
+   Q3   qi= 3 잣대=0.5     표본=['S1_BTC', 'S2']
+   Q4   qi= 4 잣대=0.05    표본=['S1_BTC', 'S2']
+   Q5a  qi= 5 잣대=0.15    표본=['S1_BTC']
+   Q6a  qi= 7 잣대=0.02    표본=['S1_BTC']
+   Q6b  qi= 8 잣대=0.1     표본=['S1']
+   Q10  qi=10 잣대=0.0025  표본=['S1_BTC']
+   S1_BTC  2014-09~2026-06  142개월  첫 달 지수 8 (0=1월)
+   S1_ETH  2016-01~2026-06  126개월  첫 달 지수 0 (0=1월)
+   S2      2018-01~2026-06  102개월  첫 달 지수 0 (0=1월)
+   스트레스 달(주식 고점 대비 -10% 이하) S1_BTC 안: 16
+
+4) 기대 칸 대조 (results8/main 을 읽기만 한다)
+   run8.expected_cells(): 211  latam8.expected(): 12  합: 223
+   run8.aggregate('main') 멈춤: EXPECTED-CELL CHECK FAILED: missing 0 extra 12
+      더 있는 첫 칸: Q11/none/h12_loss0_cost0.5
+   latam8.aggregate('main') -> 12
+   두 목록 합 대 폴더: 223 대 223  빠짐 0  더 있음 0
+   묶음별: Q10 15, Q11 8, Q13 4, Q2a 36, Q2b 12, Q3 16, Q4 84
+           Q5a 4, Q5b 6, Q6a 4, Q6b 16, Q7 12, Q9 6
+
+5) 저장된 최종 라벨(첫 표본 파일의 final_label)
+   Q2a  칸  18  위 0  아래 0   책 count: 칸 18 위 0 아래 0
+   Q2b  칸   6  위 0  아래 0   책 count: 칸 6 위 0 아래 0
+   Q3   칸   8  위 4  아래 0   책 count: 칸 8 위 4 아래 0
+   Q4   칸  42  위 0  아래 0   책 count: 칸 42 위 0 아래 0
+   Q5a  칸   4  위 0  아래 0   책 count: 칸 4 위 0 아래 0
+   Q6a  칸   4  위 0  아래 0   책 count: 칸 4 위 0 아래 0
+   Q6b  칸  16  위 0  아래 0   책 count: 칸 16 위 0 아래 0
+   Q10  칸  15  위 0  아래 0   책 count: 칸 15 위 0 아래 0
+   Q13  칸   4  위 0  아래 0   책 count: 칸 4 위 0 아래 0
+   합: 칸 117  위 4  아래 0   (책 meta s1tests = 117)
+
+6) 귀무 수락 시험(저장된 기록): 거짓 판정이 하나라도 난 합성 역사의 최대 비율
+   Q10  R= 500  최대 20건 = 0.040  통과 한도 33건
+   Q13  R= 500  최대  4건 = 0.008  통과 한도 33건
+   Q2a  R=1000  최대  0건 = 0.000  통과 한도 62건
+   Q2b  R=1000  최대  0건 = 0.000  통과 한도 62건
+   Q3   R= 500  최대  6건 = 0.012  통과 한도 33건
+   Q4   R= 500  최대  0건 = 0.000  통과 한도 33건
+   Q5a  R= 500  최대 13건 = 0.026  통과 한도 33건
+   Q6a  R= 500  최대  8건 = 0.016  통과 한도 33건
+   Q6b  R= 500  최대  0건 = 0.000  통과 한도 33건
+   nullmax: {'R': 500, 'all': 0.04, 'family': 'Q10', 'hi': 0.061, 'k': 20, 'lo': 0.026}

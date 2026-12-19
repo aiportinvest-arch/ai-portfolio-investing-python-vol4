@@ -1,0 +1,31 @@
+1) 봉인
+   원래 계획           : e6324eff06ae613f
+   잣대 0.10 -> 0.05   : db2756d1a11f5bbc 같은가: False
+   키 순서만 바꿈       : e6324eff06ae613f 같은가: True
+   ensure_ascii=True   : 8501c6fd439cf56c
+   구분자 (',',':')     : 8344d5d39c0b6886
+   16자리 중 바뀐 자리 : 16
+
+2) 씨앗
+   Q2a(qi=1) 첫 여덟 위치: [1, 2, 3, 4, 112, 113, 114, 115]
+   같은 씨앗 다시        : [1, 2, 3, 4, 112, 113, 114, 115] 같은가: True
+   Q3(qi=3) 첫 여덟 위치 : [41, 42, 43, 44, 45, 46, 47, 48]
+   블록 길이 평균(목표 6): 5.98  블록 수: 33434
+
+3) 기대 칸
+   검정 칸(두 표본 합): 187  첫 표본만: 113  둘째 표본: 74
+   Q2a  칸 18 x 표본 2
+   Q2b  칸  6 x 표본 2
+   Q3   칸  8 x 표본 2
+   Q4   칸 42 x 표본 2
+   Q5a  칸  4 x 표본 1
+   Q6a  칸  4 x 표본 1
+   Q6b  칸 16 x 표본 1
+   Q10  칸 15 x 표본 1
+   모두 있을 때      : 187
+   하나 뺐을 때:
+       EXPECTED-CELL CHECK FAILED: missing 1 ['Q3/S1_BTC/w5'] extra 0 []
+   하나 더했을 때:
+       EXPECTED-CELL CHECK FAILED: missing 0 [] extra 1 ['Q3/S1_BTC/w20']
+   이름 하나 바꿨을 때:
+       EXPECTED-CELL CHECK FAILED: missing 1 ['Q4/S2/BH_w10'] extra 1 ['Q4/S2/BH_w10b']

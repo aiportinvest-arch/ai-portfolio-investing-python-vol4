@@ -1,0 +1,49 @@
+build_digitallab.py 에서 꺼낸 정의의 줄: [(109, 115), (189, 189), (190, 190)]
+
+[ko] 표 수: 21장 5, 22장 3, 23장 2
+  21장 tables[0]: 묻는 것 | 읽을 장 | 증거의 종류
+  21장 tables[1]: 제도 | 세금 처리 | 투자를 고르는 사람 | 디지털 자산(읽은 본문 기준)
+  22장 tables[0]: 규칙 | 값 | 출처(2026-10-10 열람)
+  23장 tables[0]: 펀드 | 주식 최소 | 주식 최대
+    미국 — 401(k) → us
+    미국 — IRA → us
+    한국 — DC·IRP → kr
+    칠레 — AFP → la
+    멕시코 — Afore → la
+    콜롬비아·페루 → la
+    브라질 — 폐쇄형 연금 기관 → la
+  지역별 줄 수: {'us': 2, 'kr': 1, 'la': 4}
+
+[en] 표 수: 21장 5, 22장 3, 23장 2
+  21장 tables[0]: If your question is | Read | Kind of evidence
+  21장 tables[1]: System | Tax treatment | Who picks the investmen
+  22장 tables[0]: Rule | Value | Source (read 2026-10-10)
+  23장 tables[0]: Fund | Equities, minimum | Equities, maximum
+    United States — 401(k) → us
+    United States — IRA → us
+    Korea — DC and IRP → kr
+    Chile — AFP → la
+    Mexico — Afore → la
+    Colombia, Peru → la
+    Brazil — closed pension entities → la
+  지역별 줄 수: {'us': 2, 'kr': 1, 'la': 4}
+
+[es] 표 수: 21장 5, 22장 3, 23장 2
+  21장 tables[0]: Si su pregunta es | Lea | Tipo de evidencia
+  21장 tables[1]: Sistema | Tratamiento tributario | Quién escoge 
+  22장 tables[0]: Regla | Valor | Fuente (leída el 2026-10-10)
+  23장 tables[0]: Fondo | Acciones, mínimo | Acciones, máximo
+    Estados Unidos — 401(k) → us
+    Estados Unidos — IRA → us
+    Corea — DC e IRP → kr
+    Chile — AFP → la
+    México — Afore → la
+    Colombia, Perú → la
+    Brasil — entidades cerradas de pensiones → la
+  지역별 줄 수: {'us': 2, 'kr': 1, 'la': 4}
+
+캡처한 화면 글자와 대조(한국어):
+  칩 all: 화면 7줄, 정규식 7줄, 일치 True
+  칩 us: 화면 2줄, 정규식 2줄, 일치 True
+  칩 kr: 화면 1줄, 정규식 1줄, 일치 True
+  칩 la: 화면 4줄, 정규식 4줄, 일치 True

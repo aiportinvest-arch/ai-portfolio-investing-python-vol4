@@ -1,0 +1,17 @@
+공개된 설계 해시: a7792827d4924c9b
+sort_keys ensure_ascii  구분자         해시                일치
+True      False         기본          a7792827d4924c9b  True
+True      False         촘촘          912490906bad8f0d  False
+True      True          기본          a7792827d4924c9b  True
+True      True          촘촘          912490906bad8f0d  False
+False     False         기본          1c456042955faedd  False
+False     False         촘촘          2fddd51f09327fdd  False
+False     True          기본          1c456042955faedd  False
+False     True          촘촘          2fddd51f09327fdd  False
+
+파일 바이트 그대로: 3bdbbab4d7aac4bf
+줄바꿈 하나 덧붙인 바이트: fc364fbe74f95de5
+설계 문서의 최상위 키 수: 14  문자 수(직렬화): 17827
+최상위 키: common, compute_estimate, data, default_verdict, drafted
+           expected_cell_formula, expected_cell_total, order, questions, state_at_seal
+           study, title_en, version, wording_rules
