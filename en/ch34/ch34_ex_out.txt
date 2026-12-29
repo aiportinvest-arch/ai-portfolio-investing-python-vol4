@@ -1,0 +1,9 @@
+[1] counted KRW 8,000,000, credit at 15% KRW 1,200,000, at 12% KRW 960,000
+[2] income  0%: monthly pre-tax draw 0.3422, balance after 30 years   0.00,
+    first short month 233
+[2] income 50%: monthly pre-tax draw 0.1711, balance after 30 years  18.40,
+    first short month None
+[2] income 80%: monthly pre-tax draw 0.0684, balance after 30 years  55.36,
+    first short month None
+[3] deduction KRW 2,500,000: total tax over 10 years KRW 16,500,000
+[3] deduction KRW 50,000,000: total tax over 10 years KRW 0

@@ -1,0 +1,40 @@
+1) 100 antes de impuestos, se duplica, impuesto de 22%
+   tradicional 156.0, tipo Roth 156.0, gravable (al final) 138.84
+2) 22% al ahorrar, otra tasa al retirar
+   al retirar 12%: tradicional 176, tipo Roth 156
+   al retirar 22%: tradicional 156, tipo Roth 156
+   al retirar 32%: tradicional 136, tipo Roth 156
+3) plazos más largos (2x, 4x, 8x): brecha con la cuenta gravable
+   2x: tipo Roth 156.0, gravable 138.8, brecha 17.2 (11.0%)
+   4x: tipo Roth 312.0, gravable 260.5, brecha 51.5 (16.5%)
+   8x: tipo Roth 624.0, gravable 503.9, brecha 120.1 (19.2%)
+4) impuesto cada año: 7.2% por 10 años (cerca de 2x), 22%
+   una vez al final 139.1, cada año 134.7, tipo Roth 156.3
+5) tasa bruta desde una cuenta diferida para 4% neto = 4% / (1 - t)
+   impuesto   0%: bruta 4.00%, de ello impuesto 0.00%
+   impuesto  10%: bruta 4.44%, de ello impuesto 0.44%
+   impuesto  22%: bruta 5.13%, de ello impuesto 1.13%
+   impuesto  32%: bruta 5.88%, de ello impuesto 1.88%
+6) siete nombres de sistema -> data-region
+   Estados Unidos — 401(k) → us
+   Estados Unidos — IRA → us
+   Corea — DC e IRP → kr
+   Chile — AFP → la
+   México — Afore → la
+   Colombia, Perú → la
+   Brasil — entidades cerradas de pensiones → la
+7) nombres inventados (donde fallan los patrones)
+   Washington DC — plan público → kr
+   Puerto Rico — IRA → us
+   Coreano-estadounidense 401(k) → us
+   IRAN — pensión → la
+   Brasil — PGBL → la
+   Fondo IRP → kr
+   Canadá — RRSP → la
+8) botón all: filas visibles 7
+8) botón us: filas visibles 2
+8) botón kr: filas visibles 1
+8) botón la: filas visibles 4
+9) estado pulsado tras hacer clic en kr
+   botones dentro de la caja: ['kr']
+   botones en el panel lateral: ['all']

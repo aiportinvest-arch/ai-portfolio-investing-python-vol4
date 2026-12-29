@@ -1,0 +1,28 @@
+1) The site's patterns as they are
+  Ch 21 Map and arithmetic, no test                  -> facts
+  Ch 22 Fact table, no test                          -> facts
+  Ch 23 Fact table, no test                          -> facts
+  Ch 24 Scenario result, no test                     -> facts
+  Ch 25 Scenario result, no test                     -> facts
+  Ch 26 Scenario result, no test                     -> facts
+  Ch 27 Scenario result, no test                     -> facts
+  Ch 28 Sensitivity, no test                         -> facts
+  Ch 29 Stress description, no test, no probability  -> facts
+  Ch 30 Matrix, no test                              -> facts
+  Ch 31 Arithmetic, no test                          -> facts
+  Ch 32 Map, no test                                 -> facts
+  Ch 33 See 33.1 and 33.2                            -> verdict  <- Verdicts button
+  Total: {'facts': 12, 'verdict': 1}
+  Ch 29: matches 'no test' True / starts 'Scenario' False
+
+2) If the default were facts instead of verdict
+  Total: {'facts': 13}
+
+3) If 'no test' were tied to the start (^) as well
+  Total: {'verdict': 6, 'facts': 7}
+
+4) A finding and 'not shown' in one row (made-up text)
+  Higher volatility at 5% and above; not shown below 5%  -> verdict
+  Not shown below 5%; higher volatility at 5% and above  -> notshown
+  Fact table, no test; one cell below it not shown       -> facts
+  Not shown; fact table, no test                         -> notshown

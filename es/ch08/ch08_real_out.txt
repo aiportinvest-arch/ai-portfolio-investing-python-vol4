@@ -1,0 +1,61 @@
+RX_NOTSHOWN (build_digitallab.py:99-99)
+  ko: '\uc785\uc99d \uc548 \ub428'  marca -
+  en: '^Not shown'  marca I
+  es: '^No se mostr[o\xf3]|^No demostrad'  marca I
+RX_FACTS (build_digitallab.py:100-101)
+  ko: '\uac80\uc815 \uc5c6\uc74c|\uc0ac\uc2e4\ud45c|\uc2dc\ub098\ub9ac\uc624|\uc11c\uc220'  marca -
+  en: 'no test|^Fact table|^Scenario|^Description|^Arithmetic|^Disclosure'  marca I
+  es: 'sin prueba|^Tabla de hechos|^Resultados de escenarios|^Solo descripci|^Aritm|^Comparaci[o\xf3]n de divulg'  marca I
+
+ko: 36 capítulos, 46 filas: facts 25, notshown 17, verdict 4
+    filas que los patrones clasifican igual: 46
+
+en: 33 capítulos, 41 filas: facts 22, notshown 13, verdict 6
+    filas que los patrones clasifican igual: 41
+
+es: 33 capítulos, 41 filas: facts 21, notshown 13, verdict 7
+    filas que los patrones clasifican igual: 41
+
+Filas con distinta clase (capítulo, fila: ko / en / es)
+  cap.  3 fila 0: notshown / verdict / verdict
+      en 'More than twice its weight at 4 of 8 weights ('
+      es 'Más del doble de su peso en 4 de 8 pesos (5%, '
+  cap. 15 fila 1: notshown / verdict / verdict
+      en 'Higher in the second half for ether–stocks; no'
+      es 'Mayor en la segunda mitad para ether–acciones;'
+  cap. 15 fila 2: notshown / verdict / verdict
+      en 'Higher volatility at 4 of 8 weights (5% and ab'
+      es 'Mayor volatilidad en 4 de 8 pesos (5% y más); '
+  cap. 17 fila 0: notshown / verdict / verdict
+      en 'Gain beyond the yardstick in 23 of 105 cells, '
+      es 'Ganancia más allá de la vara en 23 de 105 celd'
+  cap. 19 fila 0: facts / facts / verdict
+      en 'Description: the need ranges from -1.7 points '
+      es 'Descripción: la necesidad va de -1.7 puntos a '
+  cap. 34 fila 0: facts / none / none
+      en ''
+      es ''
+  cap. 35 fila 0: facts / none / none
+      en ''
+      es ''
+  cap. 35 fila 1: verdict / none / none
+      en ''
+      es ''
+  cap. 36 fila 0: facts / none / none
+      en ''
+      es ''
+  cap. 36 fila 1: verdict / none / none
+      en ''
+      es ''
+Filas distintas: 10 de 46 posiciones
+página ko, quedan en 'verdict':
+  cap. 1, cap. 33, cap. 35, cap. 36
+página en, quedan en 'verdict':
+  cap. 3, cap. 15, cap. 15, cap. 17, cap. 1, cap. 33
+
+Filas notshown de ko sin la frase al inicio: 17
+  p. ej. capítulo 2, el texto termina en la frase: True
+  ko '\uc785\uc99d \uc548 \ub428' -> notshown
+  ko '18\uce78 \uc911 18\uce78\uc5d0\uc11c \uc7a3\ub300 \uc774\uc0c1 \ucc28\uc774 \uc785\uc99d \uc548 \ub428' -> notshown
+  en 'Not shown in 18 of 18 cells' -> notshown
+  en 'In 18 of 18 cells: not shown' -> verdict

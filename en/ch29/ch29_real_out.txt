@@ -1,0 +1,55 @@
+Sample 142 months, bitcoin's historical excess monthly return 0.0423,
+ living cost S = 3.2033
+Lowest real monthly return in the 142 months: bitcoin -38.0%,
+ U.S. stocks -12.0%, bonds -5.5%
+Bitcoin below -30%: 5 months, stocks below -10%: 1 month(s),
+ both in the same month: 0
+Shock settings (vj8.py:23-25): {'none': None, 'm300': 300, 'm366': 366, 'm480': 480}
+  bitcoin -0.7 stocks -0.2
+Done computing (162 s).
+Largest difference from stored results: 1.78e-15
+
+Share of lives with a shortfall (tax 0%, no stable income) — this run
+shock               kind     E 0%    E 5%    H 0%    H 5%
+no shock            btc       9.5%   13.1%    9.5%    0.6%
+5 yrs before (300)  btc       9.5%   14.3%    9.5%    0.7%
+5 yrs before (300)  joint    15.4%   20.5%   15.4%    1.2%
+1st year ret. (366) btc       9.5%   14.5%    9.5%    0.7%
+1st year ret. (366) joint    15.8%   21.0%   15.8%    1.3%
+year 10 (480)       btc       9.5%   13.7%    9.5%    0.7%
+year 10 (480)       joint    12.6%   17.0%   12.6%    0.9%
+
+Same table, 22% tax on withdrawals
+shock               kind     E 0%    E 5%    H 0%    H 5%
+no shock            btc      23.7%   26.7%   23.7%    2.0%
+5 yrs before (300)  btc      23.7%   28.8%   23.7%    2.3%
+5 yrs before (300)  joint    34.2%   37.4%   34.2%    3.8%
+1st year ret. (366) btc      23.7%   29.0%   23.7%    2.3%
+1st year ret. (366) joint    35.0%   37.9%   35.0%    4.0%
+year 10 (480)       btc      23.7%   27.8%   23.7%    2.1%
+year 10 (480)       joint    29.5%   32.5%   29.5%    2.8%
+
+E, tax 0%: median wealth at retirement (med) and mean total shortfall (cum)
+  no shock            btc     0%: med  80.08  cum  2.47
+  no shock            btc     5%: med  82.26  cum  4.05
+  5 yrs before (300)  btc     0%: med  80.08  cum  2.47
+  5 yrs before (300)  btc     5%: med  79.57  cum  4.53
+  5 yrs before (300)  joint   0%: med  70.86  cum  4.30
+  5 yrs before (300)  joint   5%: med  70.52  cum  6.75
+  1st year ret. (366) btc     0%: med  80.08  cum  2.47
+  1st year ret. (366) btc     5%: med  82.26  cum  4.57
+  1st year ret. (366) joint   0%: med  80.08  cum  4.46
+  1st year ret. (366) joint   5%: med  82.26  cum  7.02
+  year 10 (480)       btc     0%: med  80.08  cum  2.47
+  year 10 (480)       btc     5%: med  82.26  cum  4.27
+  year 10 (480)       joint   0%: med  80.08  cum  3.28
+  year 10 (480)       joint   5%: med  82.26  cum  5.21
+
+In every cell, 'lives with a shortfall' = 'lives that ran out': True
+Portfolio return in month 366 (first 2,000 lives, 10%/50%/90% quantiles):
+  no shock       -3.36%   0.80%   4.10%
+  bitcoin only   -6.67%  -2.77%  -0.34%
+  with stocks   -15.84% -14.90% -14.04%
+  change from the shock (median): bitcoin only -3.43 points,
+  with stocks -15.52 points
+End (163 s)

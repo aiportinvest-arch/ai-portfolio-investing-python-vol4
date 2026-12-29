@@ -1,0 +1,45 @@
+[0] Muestras
+    BTC: 142 meses,  2014-09 ~ 2026-06
+    ETH: 126 meses,  2016-01 ~ 2026-06
+    volatilidad anual: 60/40 0.0934, bitcoin 0.7191 (razón 7.70x), correlación bitcoin-60/40 0.3094
+
+[1] Veredictos repetidos (misma semilla, B=1999) contra los guardados
+  V1  vara 0.15  valor crítico de la familia c = 2.502
+    BTC-EQ   +0.340 [+0.130, +0.549] etiqueta +0 | guardada +0
+    BTC-BOND -0.064 [-0.289, +0.161] etiqueta +0 | guardada +0
+    ETH-EQ   +0.190 [-0.094, +0.475] etiqueta +0 | guardada +0
+    ETH-BOND +0.086 [-0.138, +0.311] etiqueta +0 | guardada +0
+    mayor diferencia con lo guardado 0.00e+00
+  V2  vara 0.15  valor crítico de la familia c = 2.434
+    BTC-EQ   +0.251 [-0.100, +0.601] etiqueta +0 | guardada +0
+    BTC-BOND +0.002 [-0.428, +0.432] etiqueta +0 | guardada +0
+    ETH-EQ   +0.513 [+0.195, +0.831] etiqueta +1 | guardada +1
+    ETH-BOND -0.021 [-0.473, +0.431] etiqueta +0 | guardada +0
+    mayor diferencia con lo guardado 0.00e+00
+  V3  vara 0.005  valor crítico de la familia c = 2.242
+    w0.5   +0.071pp [+0.019, +0.123] etiqueta +0 | guardada +0
+    w1     +0.154pp [+0.052, +0.256] etiqueta +0 | guardada +0
+    w2     +0.355pp [+0.158, +0.552] etiqueta +0 | guardada +0
+    w3     +0.601pp [+0.312, +0.890] etiqueta +0 | guardada +0
+    w5     +1.215pp [+0.735, +1.694] etiqueta +1 | guardada +1
+    w7.5   +2.174pp [+1.426, +2.922] etiqueta +1 | guardada +1
+    w10    +3.301pp [+2.247, +4.355] etiqueta +1 | guardada +1
+    w15    +5.904pp [+4.166, +7.643] etiqueta +1 | guardada +1
+    mayor diferencia con lo guardado 0.00e+00
+
+[2] Las dos mitades de V2 (primeros h meses, últimos h meses)
+    BTC: 1a 2014-09~2020-07, 2a  2020-08~2026-06 (71 meses c/u)
+        corr. acciones +0.233 -> +0.484, corr. bonos -0.082 -> -0.080
+    ETH: 1a 2016-01~2021-03, 2a  2021-04~2026-06 (63 meses c/u)
+        corr. acciones +0.061 -> +0.575, corr. bonos +0.078 -> +0.057
+
+[3] Peso de mínima varianza (descripción)
+    muestra -2.49%  bootstrap 2.5%~97.5% [-5.43, -0.36]  | guardado -2.49% [-5.43, -0.36]
+    con correlación 0, vb/(vb+vc) =  1.66%
+    parte de la varianza que aporta bitcoin al 5%  0.205 (con correlación 1: 0.288)
+    (nota) peso de mínima varianza, muestra de éter -0.92%
+
+[4] Correlación móvil de 36 meses (descripción)
+    acciones: 1a ventana termina 2017-08, min -0.040(2019-05), máx +0.603(2023-01), último +0.395
+    bonos: 1a ventana termina 2017-08, min -0.259(2021-11), máx +0.208(2024-05), último -0.243
+    guardado: acciones min -0.040 máx +0.603 último +0.395

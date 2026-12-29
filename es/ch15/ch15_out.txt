@@ -1,0 +1,28 @@
+[1] Tres números: de(60/40) 0.0934, de(bitcoin) 0.7191 (7.70x), corr 0.3094
+    peso     volatilidad portafolio  cambio vs 60/40
+      0.5%   0.0941             +0.07pp
+      1.0%   0.0949             +0.15pp
+      2.0%   0.0970             +0.36pp
+      3.0%   0.0994             +0.60pp
+      5.0%   0.1055             +1.21pp
+      7.5%   0.1151             +2.17pp
+     10.0%   0.1264             +3.30pp
+     15.0%   0.1524             +5.90pp
+
+[2] Peso de mínima varianza
+    correlación 0.3094: -2.49%
+    correlación 0     : +1.66%
+    una porción chica baja la volatilidad solo si corr < de(60/40)/de(btc) = 0.130
+
+[3] Cambio de volatilidad con 5% al variar la correlación
+    correlación -0.3000: -0.82pp
+    correlación +0.0000: +0.23pp
+    correlación +0.1000: +0.56pp
+    correlación +0.1300: +0.66pp
+    correlación +0.2000: +0.88pp
+    correlación +0.3094: +1.21pp
+    correlación +0.5000: +1.78pp
+    correlación +1.0000: +3.13pp
+
+[4] Sintético: 2,000 muestras de 142 meses, correlación verdadera 0.31
+    media 0.309, 2.5%~97.5% [0.151, 0.453] (normal, sin colas pesadas)

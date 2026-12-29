@@ -1,0 +1,15 @@
+(1) dollar +10%, yen 2% stronger (JPY/USD -2%) -> yen return 7.8%
+
+(2)(3) 125 synthetic months, bitcoin yearly volatility in dollars 68.5%
+   FX monthly sd  corr.  difference (points)  approx.
+     2.5%       -0.4     -3.28                -2.61
+     2.5%       -0.2     -1.47                -0.92
+     2.5%       +0.0     +0.30                +0.72
+     2.5%       +0.2     +2.05                +2.32
+     2.5%       +0.4     +3.77                +3.87
+    10.0%       -0.4     -6.29                -5.10
+    10.0%       -0.2     +0.75                +1.68
+    10.0%       +0.0     +7.25                +7.87
+    10.0%       +0.2    +13.37               +13.60
+    10.0%       +0.4    +19.19               +18.93
+   the yardstick is ±2 points

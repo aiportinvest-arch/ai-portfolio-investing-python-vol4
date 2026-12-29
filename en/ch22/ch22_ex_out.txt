@@ -1,0 +1,5 @@
+1) RMD = 500,000 / 26.5 = $18,867.92
+2) excise 25% = $4,716.98, corrected within two years 10% = $1,886.79
+3) age 81 (divisor 19.4, 5.15%)
+4) tax 0%: with rule 212.60, without 212.60, gap +0.00
+4) tax 22%: with rule 123.65, without 136.66, gap -13.01

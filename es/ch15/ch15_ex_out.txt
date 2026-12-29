@@ -1,0 +1,21 @@
+[Ej.1] menor peso cuyo cambio puntual llega a 0.5 pp (bisección)
+  w = 2.61%  (cambio en ese peso +0.500pp)
+
+[Ej.3] parte de la varianza que aporta bitcoin con 5%
+  (w²σc² + w(1-w)ρσbσc) / σp² = 0.205
+
+[Ej.2] veredictos con una vara de 1 pp al año (extremos guardados)
+  w0.5   extremo inf. +0.019pp -> vara 0.5: +0, vara 1.0: +0
+  w1     extremo inf. +0.052pp -> vara 0.5: +0, vara 1.0: +0
+  w2     extremo inf. +0.158pp -> vara 0.5: +0, vara 1.0: +0
+  w3     extremo inf. +0.312pp -> vara 0.5: +0, vara 1.0: +0
+  w5     extremo inf. +0.735pp -> vara 0.5: +1, vara 1.0: +0
+  w7.5   extremo inf. +1.426pp -> vara 0.5: +1, vara 1.0: +1
+  w10    extremo inf. +2.247pp -> vara 0.5: +1, vara 1.0: +1
+  w15    extremo inf. +4.166pp -> vara 0.5: +1, vara 1.0: +1
+
+[Ej.4] correlación bitcoin-acciones partida en 2020-03
+  2014-09~2020-02               66 meses  corr +0.132
+  2020-03~2026-06               76 meses  corr +0.539
+  2014-09~2020-07 (motor, 1a)   71 meses  corr +0.233
+  2020-08~2026-06 (motor, 2a)   71 meses  corr +0.484

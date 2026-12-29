@@ -1,0 +1,15 @@
+Ej 1) Peso donde un -70% solo de bitcoin iguala la caída conjunta con
+      0% de bitcoin (-12%)
+  w x 0.70 = 0.6 x 0.20 = 0.12 -> w = 17.1%
+  Extra de las acciones al mismo peso 0.6(1-w) x 0.20:
+  5% 11.4 puntos, 15% 10.2 puntos
+
+Ej 2) Datos sintéticos (400 vidas), peso 5%: tamaño del choque del primer año
+  bitcoin -50%: 23.2% (sin choque 22.2%)
+  bitcoin -70%: 24.2% (sin choque 22.2%)
+  bitcoin -90%: 25.0% (sin choque 22.2%)
+  -70% tres meses seguidos: 30.0%
+
+Ej 3) ¿'faltante en algún mes' = 'saldo final en 0' (peso 5%)?
+  Vidas en que los dos eventos coinciden: 400/400
+  Por qué: con saldo 0, (0 - 0) x (1 + r) = 0; nunca vuelve a subir.

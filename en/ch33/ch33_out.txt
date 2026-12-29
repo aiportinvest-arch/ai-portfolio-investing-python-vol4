@@ -1,0 +1,26 @@
+(1) Total: cells 270, non-default verdicts 32  -> assert(270, 32) passes
+    by chapter (cells, verdicts): 2:(24,0), 3:(8,4), 4:(42,0), 5:(4,0), 6:(20,0), 10:(15,0)
+                     13:(4,0), 15:(16,5), 16:(6,0), 17:(113,23), 19:(18,0)
+    source of the 32 verdicts: Q3 12%, V2 3%, V3 12%, V6 72%
+    share of verdicts: all 11.9%, without V6 of chapter 17 5.5%
+
+(2) Screen colour for each pair of sample labels
+    S1=+1 S2=+1 | default blue, S1 chosen blue, S2 chosen blue, no sample empty
+    S1=+1 S2=+0 | default blue, S1 chosen blue, S2 chosen gray, no sample empty
+    S1=+1 S2=-1 | default gray, S1 chosen blue, S2 chosen orange, no sample empty
+    S1=+0 S2=+1 | default gray, S1 chosen gray, S2 chosen blue, no sample empty
+    S1=+0 S2=+0 | default gray, S1 chosen gray, S2 chosen gray, no sample empty
+
+(3) One synthetic world (true effects 0, 0.4, 0.8, 1.6 points,
+    yardstick 0.4 points, 60 months, B=199)
+    c = 2.662  (max-T 95% quantile of 4 cells, above 1.96 for one cell)
+    cell 1: d=+0.47  interval [-0.95, +1.89]  label +0
+    cell 2: d=+0.16  interval [-1.19, +1.51]  label +0
+    cell 3: d=+0.48  interval [-0.69, +1.66]  label +0
+    cell 4: d=+2.22  interval [+1.05, +3.38]  label +1
+    all true effects 0:
+        worlds with any verdict 0/60, share of cells with a verdict 0.0%
+    all true effects = yardstick (0.4):
+        worlds with any verdict 1/60, share of cells with a verdict 0.4%
+    all true effects 4x yardstick (1.6):
+        worlds with any verdict 56/60, share of cells with a verdict 49.6%

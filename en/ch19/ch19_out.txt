@@ -1,0 +1,24 @@
+(1) Break-even excess return (points a year) from sP, sb, rho
+   sP 9.34%, sb 71.9%, sample corr. 0.3094, observed excess 55.9 pts
+   risk av.   corr. 0    sample     corr. 0.6
+       0.5    -0.44     +0.60      +1.58
+         1    -0.87     +1.21      +3.16
+         2    -1.74     +2.41      +6.32
+         4    -3.49     +4.82     +12.63
+       6.5    -5.67     +7.84     +20.52
+        10    -8.72    +12.06     +31.58
+   the bar is negative when corr. is below sP/sb = 0.130
+(2) Source: slope at w=0 of U(w) = mu(w) - (g/2) sigma^2(w)
+   excess  4.82 pts: dU/dw(0) = -0.000001, U(5%) − U(0) = -0.2422%p
+   excess  5.82 pts: dU/dw(0) = +0.009999, U(5%) − U(0) = -0.1922%p
+   to raise U at 5%, add g*w/2*Var(b-P) = 4.84 pts
+(3) Synthetic, normal, 6,000 months: σP 9.3%, σb 70.7%, ρ 0.312
+   risk av.   formula(w->0) CE w=1%  CE w=5%
+         2      +2.37     +2.87     +4.80
+         4      +4.73     +5.76     +9.70
+        10     +11.83    +14.69    +24.91
+(4) Synthetic, with crashes, 6,000 months: σP 9.3%, σb 57.9%, ρ 0.276
+   risk av.   formula(w->0) CE w=1%  CE w=5%
+         2      +1.24     +1.28     +2.52
+         4      +2.48     +2.56     +5.03
+        10      +6.20     +7.45    +13.84

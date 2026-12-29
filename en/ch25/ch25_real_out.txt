@@ -1,0 +1,21 @@
+sample 142 months, real monthly mean: bitcoin 5.1551%, stocks 0.9275%
+glide10 weight: m0 0.100 | m239 0.100 | m300 0.050 | m359 0.00083 | m360 0.000
+
+[history] path      out t0 out t22    p10    med avg fall f>30%
+  none         1.74%  10.96%    52.5   80.1  -13.8%    3.1%
+  5% held      0.39%   2.77%    77.1  135.8  -15.0%    4.6%
+  5%→0         1.74%  10.96%    70.6  119.8  -14.0%    3.3%
+  10% held     0.24%   1.34%   108.9  233.7  -17.2%    8.7%
+  10%→0        1.74%  10.96%    92.8  182.3  -14.3%    3.7%
+
+[equal_mean] path      out t0 out t22    p10    med avg fall f>30%
+  none         1.74%  10.96%    52.5   80.1  -13.8%    3.1%
+  5% held      4.12%  15.52%    48.3   82.3  -16.7%    8.4%
+  5%→0         1.74%  10.96%    50.0   81.9  -14.4%    3.9%
+  10% held     8.77%  22.30%    42.2   82.8  -21.0%   20.1%
+  10%→0        1.74%  10.96%    45.9   82.5  -15.2%    5.2%
+
+largest gap to the stored X_vh.json: 0.00e+00
+history: glide10 wealthier than fixed0 in 99.9% of lives, median ratio 2.27x
+vh8.check() (stored JSON vs stored JSON, read only): mismatches 0
+elapsed 50 s

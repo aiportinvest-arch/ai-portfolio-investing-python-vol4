@@ -1,0 +1,44 @@
+[1] Verdicts rerun (same seed, B=1999) against saved results
+  V4  yardstick 0.1  family critical value c = 2.557
+    BTC-ret  +0.1580 [-0.0271, +0.3431] label +0 | saved label +0
+    BTC-abs  +0.0706 [-0.1605, +0.3017] label +0 | saved label +0
+    ETH-ret  +0.2665 [-0.0031, +0.5361] label +0 | saved label +0
+    ETH-abs  +0.2925 [-0.0413, +0.6263] label +0 | saved label +0
+    largest gap to saved result 0.00e+00
+  V5  yardstick 0.1  family critical value c = 2.454
+    MV       +0.0067 [-0.0275, +0.0408] label +0 | saved label +0
+    F5       +0.1128 [-0.2121, +0.4377] label +0 | saved label +0
+    largest gap to saved result 0.00e+00
+
+[2] Months when walk-forward set the weight (after 36 months, then January)
+    2017-09 (window 2014-09~2017-08): min-var  -1.64% -> chosen 0.00%
+    2018-01 (window 2015-01~2017-12): min-var  -1.68% -> chosen 0.00%
+    2019-01 (window 2016-01~2018-12): min-var  -0.50% -> chosen 0.00%
+    2020-01 (window 2017-01~2019-12): min-var  +0.53% -> chosen 0.53%
+    2021-01 (window 2018-01~2020-12): min-var  -1.90% -> chosen 0.00%
+    2022-01 (window 2019-01~2021-12): min-var  -1.81% -> chosen 0.00%
+    2023-01 (window 2020-01~2022-12): min-var  -7.47% -> chosen 0.00%
+    2024-01 (window 2021-01~2023-12): min-var  -5.20% -> chosen 0.00%
+    2025-01 (window 2022-01~2024-12): min-var  -7.64% -> chosen 0.00%
+    2026-01 (window 2023-01~2025-12): min-var  -3.59% -> chosen 0.00%
+    10 decisions, zero in 9, same as saved path: True
+
+[3] Out-of-sample Sharpe (2017-09~2026-06, 106 months, after costs)
+    MV: rule - 60/40 = +0.0067
+    F5: rule - 60/40 = +0.1128
+
+[4] Year-to-year rank persistence (description): 12-month periods
+    2014-09~2015-08: monthly vol 0.154, return   -52.0%, stock corr +0.62
+    2015-09~2016-08: monthly vol 0.150, return  +148.3%, stock corr +0.30
+    2016-09~2017-08: monthly vol 0.246, return  +729.5%, stock corr -0.01
+    2017-09~2018-08: monthly vol 0.307, return   +48.2%, stock corr +0.12
+    2018-09~2019-08: monthly vol 0.249, return   +36.7%, stock corr -0.08
+    2019-09~2020-08: monthly vol 0.190, return   +21.5%, stock corr +0.62
+    2020-09~2021-08: monthly vol 0.242, return  +304.6%, stock corr +0.42
+    2021-09~2022-08: monthly vol 0.205, return   -57.5%, stock corr +0.70
+    2022-09~2023-08: monthly vol 0.156, return   +29.3%, stock corr +0.41
+    2023-09~2024-08: monthly vol 0.163, return  +127.4%, stock corr +0.29
+    2024-09~2025-08: monthly vol 0.135, return   +83.6%, stock corr +0.53
+    last 10 months dropped: 2025-09~2026-06
+    Spearman (adjacent periods): {'n_pairs': 10, 'vol': 0.43, 'return': -0.164, 'sharpe': -0.224, 'corr_eq': 0.176}
+    saved: {'n_pairs': 10, 'vol': 0.43, 'return': -0.164, 'sharpe': -0.224, 'corr_eq': 0.176}

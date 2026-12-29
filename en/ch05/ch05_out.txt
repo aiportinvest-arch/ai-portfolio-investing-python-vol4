@@ -1,0 +1,16 @@
+Synthetic data, 142 months: stress months 26, episodes 9 (in-sample peak only: 21, 7)
+999 resamples, NaN 0.0%, simultaneous multiplier c = 2.10
+  BTC-stock: stress +0.15, other +0.16, gap -0.01 [-0.38, +0.36]  label +0
+  BTC-bond: stress -0.25, other +0.10, gap -0.35 [-0.82, +0.13]  label +0
+  stocks           max draw. -19.4%  longest UW  39 mo.  unrecovered False
+  bitcoin          max draw. -86.8%  longest UW  62 mo.  unrecovered False
+  95% stk + 5% BTC max draw. -20.8%  longest UW  39 mo.  unrecovered False
+  toy series: [-0.3, 0.1, 0.1, 0.1, 0.2, 0.01, 0.01, 0.01, -0.05, 0.01] -> (-0.30000000000000004, 4, False)
+Book: stress months 16, episodes 3, c = 2.92
+  BTC-US_EQ    gap +0.40 [-0.14, +0.94]
+  BTC-US_BOND  gap +0.21 [-0.84, +1.26]
+  ETH-US_EQ    gap +0.55 [-0.19, +1.30]
+  ETH-US_BOND  gap +0.05 [-1.10, +1.20]
+  BTC_daily    max draw. -83.4%  longest UW 1079 days
+  60_40        max draw. -20.4%  longest UW 26 months
+  60_40+BTC5%  max draw. -22.2%  longest UW 25 months

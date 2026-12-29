@@ -1,0 +1,46 @@
+Muestra S1_BTC: 2014-09 a 2026-06, 142 meses
+Últimos 12 meses (2025-07 a 2026-06), rendimiento compuesto tb12 = 0.038080
+Rendimientos mensuales, 12 últimos (%):
+  0.346 0.347 0.337 0.321 0.313 0.310 0.294 0.293 0.295 0.296 0.296 0.295
+Con S1_ETH: 0.038080 (igual, las muestras terminan juntas)
+
+Celdas Q7 en DESC_CELLS: 12, archivos en la carpeta: 12
+celda              p       L     pxL guard.  pxL ahora  =tb12  > tb12
+p0.5_L3             0.005   0.03   0.00015     0.00015      True   False
+p0.5_L10            0.005   0.10   0.00050     0.00050      True   False
+p0.5_L30            0.005   0.30   0.00150     0.00150      True   False
+p0.5_L90            0.005   0.90   0.00450     0.00450      True   False
+p2_L3               0.020   0.03   0.00060     0.00060      True   False
+p2_L10              0.020   0.10   0.00200     0.00200      True   False
+p2_L30              0.020   0.30   0.00600     0.00600      True   False
+p2_L90              0.020   0.90   0.01800     0.01800      True   False
+p5_L3               0.050   0.03   0.00150     0.00150      True   False
+p5_L10              0.050   0.10   0.00500     0.00500      True   False
+p5_L30              0.050   0.30   0.01500     0.01500      True   False
+p5_L90              0.050   0.90   0.04500     0.04500      True   True
+Celdas iguales a las guardadas: 12/12
+
+Formato de nombres:
+  0.005*100 = 0.5 -> '0.5',
+  0.02*100 = 2.0 -> '2',
+  0.1*100 = 10.0 -> '10',
+  0.07*100 = 7.000000000000001 -> '7'
+
+Columna de letras: 1934-02 a 2026-06, 1109 meses
+  12 meses, último mes de 1981: 14.40%
+  12 meses, último mes de 2000: 5.77%
+  12 meses, último mes de 2008: 1.61%
+  12 meses, último mes de 2015: 0.04%
+  12 meses, último mes de 2019: 2.13%
+  12 meses, último mes de 2021: 0.05%
+  12 meses, último mes de 2023: 4.99%
+  12 meses, último mes de 2024: 5.05%
+  12 meses, último mes de 2025: 4.12%
+  12 meses, último mes de 2026: 3.81%
+  máximo 14.65% (1981-11), mínimo 0.02% (2015-07)
+  Muestra bitcoin (2014-09 a 2026-06): 0.02% a 5.26%, mediana 1.19%
+  Meses con rendimiento de 12 meses bajo 0.5%: 54 / 142
+  pérdida 3%: equilibrio tb12/L = 126.9%, con el de 2021-12 = 1.56%
+  pérdida 10%: equilibrio tb12/L = 38.1%, con el de 2021-12 = 0.47%
+  pérdida 30%: equilibrio tb12/L = 12.7%, con el de 2021-12 = 0.16%
+  pérdida 90%: equilibrio tb12/L = 4.2%, con el de 2021-12 = 0.05%

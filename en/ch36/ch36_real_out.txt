@@ -1,0 +1,18 @@
+panel KE1: 125 months 2016-02~2026-06,
+columns ['BTC', 'KRW', 'JPY', 'TWD', 'SGD']
+simultaneous critical value c = 2.3959 (stored 2.3959), yardstick ±2 pts
+
+cur  diff(pts)  interval(pts)  label same inside  max fall local/USD
+KRW   -0.67  [-2.60, +1.27]  +0  yes       -74.4 / -75.4
+JPY   -0.25  [-1.75, +1.26]  +0  yes  yes  -76.2 / -75.4
+TWD   -0.15  [-1.17, +0.88]  +0  yes  yes  -74.5 / -75.4
+SGD   -0.37  [-1.30, +0.55]  +0  yes  yes  -75.2 / -75.4
+cells that differ from the stored value: 0
+
+bitcoin yearly volatility in dollars 73.2%
+cur  FX monthly sd  corr. with bitcoin  yearly vol. in local currency
+KRW     2.59%        -0.12                 72.6%
+JPY     2.76%        -0.10                 73.0%
+TWD     1.60%        -0.07                 73.1%
+SGD     1.40%        -0.09                 72.9%
+elapsed 0.4 s

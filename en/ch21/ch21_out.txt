@@ -1,0 +1,40 @@
+1) pre-tax 100, doubles by retirement, 22% tax
+   traditional 156.0, Roth-type 156.0, taxable (gain taxed at end) 138.84
+2) 22% when saving, another rate at withdrawal
+   at withdrawal 12%: traditional 176, Roth-type 156
+   at withdrawal 22%: traditional 156, Roth-type 156
+   at withdrawal 32%: traditional 136, Roth-type 156
+3) longer horizons (2x, 4x, 8x): gap to the taxable account
+   2x: Roth-type 156.0, taxable 138.8, gap 17.2 (11.0%)
+   4x: Roth-type 312.0, taxable 260.5, gap 51.5 (16.5%)
+   8x: Roth-type 624.0, taxable 503.9, gap 120.1 (19.2%)
+4) taxed every year: 7.2% for 10 years (about 2x), 22% tax
+   once at the end 139.1, every year 134.7, Roth-type 156.3
+5) gross rate from a deferred account for 4% net = 4% / (1 - tax)
+   tax   0%: gross 4.00%, of which tax 0.00%
+   tax  10%: gross 4.44%, of which tax 0.44%
+   tax  22%: gross 5.13%, of which tax 1.13%
+   tax  32%: gross 5.88%, of which tax 1.88%
+6) seven system names -> data-region
+   United States — 401(k) → us
+   United States — IRA → us
+   Korea — DC and IRP → kr
+   Chile — AFP → la
+   Mexico — Afore → la
+   Colombia, Peru → la
+   Brazil — closed pension entities → la
+7) made-up names (where the patterns are weak)
+   Washington DC — public plan → kr
+   Puerto Rico — IRA → us
+   Korean American 401(k) → us
+   IRAN — pension → la
+   Brasil — PGBL → la
+   IRP fund → kr
+   Canada — RRSP → la
+8) chip all: rows shown 7
+8) chip us: rows shown 2
+8) chip kr: rows shown 1
+8) chip la: rows shown 4
+9) pressed state after clicking kr
+   buttons inside the box: ['kr']
+   buttons in the side panel: ['all']

@@ -1,0 +1,31 @@
+[A] How large can a 10-pair Spearman be by chance? (20,000 shuffles)
+    shuffled order: 95th pct 0.406, 97.5th pct 0.491
+    share at or above volatility persistence 0.430: 0.044
+
+[B] Other start months for the 12-month periods (engine: 2014-09)
+    start 2014-09: pairs 10, volatility +0.430, return -0.164
+    start 2014-12: pairs 10, volatility +0.188, return -0.333
+    start 2015-01: pairs 10, volatility +0.079, return -0.309
+    start 2015-03: pairs 10, volatility +0.285, return -0.115
+    start 2015-06: pairs 10, volatility +0.455, return +0.030
+
+[C] Other training windows (MV rule, point and verdict)
+    window 24: 11 decisions, nonzero in 1, max 1.78% | MV +0.0197 [-0.0399, +0.0793] F5 +0.205 [-0.148, +0.558]
+    window 36: 10 decisions, nonzero in 1, max 0.53% | MV +0.0067 [-0.0275, +0.0408] F5 +0.113 [-0.212, +0.438]
+    window 60: 8 decisions, nonzero in 0, max 0.00% | MV +0.0000 [-0.0208, +0.0208] F5 +0.077 [-0.287, +0.441]
+
+[D] Fixed weights of 1, 3, 5, 10% (106 months, Sharpe gap after costs)
+       1%: rule Sharpe 0.729, 60/40 Sharpe 0.699, gap +0.030
+       3%: rule Sharpe 0.778, 60/40 Sharpe 0.699, gap +0.079
+       5%: rule Sharpe 0.812, 60/40 Sharpe 0.699, gap +0.113
+      10%: rule Sharpe 0.850, 60/40 Sharpe 0.699, gap +0.151
+    (check) is 5% the engine's F5: +0.1128
+
+[E] Coin trading cost from 0.2% to 1% (point estimates)
+    cost 0.2%: MV +0.0067, F5 +0.1128
+    cost 1.0%: MV +0.0065, F5 +0.1067
+
+[F] V4 block length (bitcoin monthly return autocorrelation [interval])
+    L=   3: BTC-ret +0.158 [-0.049, +0.365]  ETH-abs +0.293 [-0.003, +0.588]  labels [0, 0, 0, 0]
+    L=   6: BTC-ret +0.158 [-0.027, +0.343]  ETH-abs +0.293 [-0.041, +0.626]  labels [0, 0, 0, 0]
+    L=  12: BTC-ret +0.158 [-0.017, +0.333]  ETH-abs +0.293 [-0.084, +0.669]  labels [0, 0, 0, 0]

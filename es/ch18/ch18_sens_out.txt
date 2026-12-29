@@ -1,0 +1,21 @@
+(a) rendimiento real de bitcoin por creencia: aritm. (x12) / geom.
+    history    arit.   61.86%   geom.    45.87%
+    half       arit.   36.50%   geom.    13.24%
+    equal_mean arit.   11.13%   geom.   -12.59%
+    equal_geo  arit.   33.00%   geom.    10.50%
+    acciones:  arit. 11.13%  geom. 10.50%
+(b) 4 creencias x peso: ruina (%, 5,000 vidas, retiro de 4%)
+    creencia    w=0%    5%   10%   15%
+    history      1.76  0.50  0.34  0.32
+    half         1.76  1.48  1.68  2.36
+    equal_mean   1.76  4.12  8.56 15.18
+    equal_geo    1.76  1.64  2.06  3.04
+(c) ruina según la tasa de retiro (%, pesos 0/5/10/15%)
+    retiro 3%: history   0.12  0.08  0.08  0.08 | equal_mean  0.12  0.64  2.30  6.06
+    retiro 4%: history   1.76  0.50  0.34  0.32 | equal_mean  1.76  4.12  8.56 15.18
+    retiro 5%: history   9.50  2.48  1.16  0.92 | equal_mean  9.50 13.64 20.60 27.32
+(d) ruina según el bloque medio (%, índice nuevo, misma semilla)
+    L=   3: history  1.58  0.28  0.16  0.16 | equal_mean  1.58  3.62  8.32 14.20
+    L=   6: history  1.32  0.32  0.10  0.14 | equal_mean  1.32  3.84  8.56 14.74
+    L=  12: history  1.26  0.36  0.16  0.18 | equal_mean  1.26  3.14  7.62 13.48
+tiempo 64 s

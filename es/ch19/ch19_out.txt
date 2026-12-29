@@ -1,0 +1,24 @@
+(1) Exceso de equilibrio (puntos al año) a partir de sP, sb, rho
+   sP 9.34%, sb 71.9%, corr. muestral 0.3094, exceso observado 55.9 pts
+   aversión   corr. 0    muestral   corr. 0.6
+       0.5    -0.44     +0.60      +1.58
+         1    -0.87     +1.21      +3.16
+         2    -1.74     +2.41      +6.32
+         4    -3.49     +4.82     +12.63
+       6.5    -5.67     +7.84     +20.52
+        10    -8.72    +12.06     +31.58
+   la barra es negativa si la corr. es menor que sP/sb = 0.130
+(2) Origen: pendiente en w=0 de U(w) = mu(w) - (g/2) sigma^2(w)
+   exceso  4.82 pts: dU/dw(0) = -0.000001, U(5%) − U(0) = -0.2422%p
+   exceso  5.82 pts: dU/dw(0) = +0.009999, U(5%) − U(0) = -0.1922%p
+   para subir U con 5%, sume g*w/2*Var(b-P) = 4.84 pts
+(3) Sintético, normal, 6,000 meses: σP 9.3%, σb 70.7%, ρ 0.312
+   aversión   fórmula(w->0) EC w=1%  EC w=5%
+         2      +2.37     +2.87     +4.80
+         4      +4.73     +5.76     +9.70
+        10     +11.83    +14.69    +24.91
+(4) Sintético, con desplomes, 6,000 meses: σP 9.3%, σb 57.9%, ρ 0.276
+   aversión   fórmula(w->0) EC w=1%  EC w=5%
+         2      +1.24     +1.28     +2.52
+         4      +2.48     +2.56     +5.03
+        10      +6.20     +7.45    +13.84

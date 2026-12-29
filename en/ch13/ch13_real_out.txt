@@ -1,0 +1,49 @@
+[1] sample: 2016-02 to 2026-06, 125 months
+    (START=2016-01 is the first FX level; returns start at 2016-02)
+    actual column order of panel13(): ['BTC', 'AR', 'CO', 'BR', 'MX']
+    order assumed by vol_diff and COUNTRIES: ['BTC'] + ['AR', 'BR', 'MX', 'CO']
+    order matches: False  -> engine label<-actual column: AR<-AR, BR<-CO, MX<-BR, CO<-MX
+
+[2] inputs (actual names): yearly volatility of BTC in dollars 0.732
+    cc    FX monthly sd    FX yearly vol  corr with BTC    mean FX change
+    AR    0.1220           0.423          -0.058           +0.0428
+    BR    0.0418           0.145          -0.124           +0.0028
+    MX    0.0352           0.122          -0.078           +0.0003
+    CO    0.0370           0.128          -0.149           +0.0010
+
+[3] approximation vs engine formula (actual names, points per year)
+    AR: vol_diff  +10.75   approx.   +9.18   gap (product term)  +1.57
+    BR: vol_diff   +0.30   approx.   -0.37   gap (product term)  +0.68
+    MX: vol_diff   +0.20   approx.   +0.06   gap (product term)  +0.14
+    CO: vol_diff   -0.79   approx.   -0.79   gap (product term)  -0.00
+
+[4] main run again: rng_for(13,0,0,0), B=1,999, L=6, yardstick 0.02
+    family critical value c = 2.4772
+    label(column) d [simultaneous int.]     s     p_maxT  lab | saved d, label
+    AR(AR)  +10.75 [ -7.89, +29.39]  7.52  0.3800  +0  | +10.75, +0
+    BR(CO)   -0.79 [ -3.59,  +2.00]  1.13  0.9110  +0  |  -0.79, +0
+    MX(BR)   +0.30 [ -2.43,  +3.04]  1.10  0.9945  +0  |  +0.30, +0
+    CO(MX)   +0.20 [ -2.60,  +3.00]  1.13  0.9990  +0  |  +0.20, +0
+    largest absolute gap to saved d, s, c: 0.00e+00
+    corrected labels (read again by actual column name):
+    AR Argentina +10.75 [ -7.89, +29.39]  label +0
+    CO Colombia   -0.79 [ -3.59,  +2.00]  label +0
+    BR Brazil     +0.30 [ -2.43,  +3.04]  label +0
+    MX Mexico     +0.20 [ -2.60,  +3.00]  label +0
+
+[5] description only: max drawdown (actual names) and saved value
+    AR: local -0.605   dollar -0.754   | local drawdown in saved AR.json -0.605
+    BR: local -0.747   dollar -0.754   | local drawdown in saved BR.json -0.739
+    MX: local -0.761   dollar -0.754   | local drawdown in saved MX.json -0.747
+    CO: local -0.739   dollar -0.754   | local drawdown in saved CO.json -0.761
+
+[6] largest monthly moves of the peso price of a dollar (Argentina)
+    2024-01: FX +1.245, BTC that month (USD) +0.007, in pesos +1.261
+    2018-09: FX +0.359, BTC that month (USD) -0.060, in pesos +0.278
+    2023-09: FX +0.268, BTC that month (USD) +0.040, in pesos +0.318
+    2019-09: FX +0.262, BTC that month (USD) -0.135, in pesos +0.092
+    2018-06: FX +0.178, BTC that month (USD) -0.148, in pesos +0.004
+
+[7] saved null test (null8/null_Q13.json, read only)
+    world raw      : 1 false verdicts in 500 (limit 33), pass True
+    world fx_indep : 4 false verdicts in 500 (limit 33), pass True

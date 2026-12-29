@@ -1,0 +1,70 @@
+1) Registration hashes (sorted keys, ensure_ascii=False, 16 digits)
+   doc    recomputed        book meta         match  file-bytes hash
+   design a7792827d4924c9b  a7792827d4924c9b  True   3bdbbab4d7aac4bf
+   A      7442e0478bebfe7b  7442e0478bebfe7b  True   541639afbdcd8c06
+   A0     bc3c7841dc33d5b1  bc3c7841dc33d5b1  True   f3b9848b030286a5
+   A2     7ee3b88c9d9377a2  7ee3b88c9d9377a2  True   67e0d6de6b0f124a
+   B      fd04956dc2b89082  fd04956dc2b89082  True   dee059519f81f2f9
+   B2     a7efaea1d7d13c10  a7efaea1d7d13c10  True   2d39cc280cbfcd0a
+   TC     a1654535de7199ce  (none)            -      ecbb7872d12abde0
+   TC2    21ad34ebdc171dcc  (none)            -      800bbfc6f7a529a6
+
+2) engine8 code now vs code_sha256_now in registration B2
+   core8.py               match True   B2 6f3e1ff8f8c5  at A 771833bcc296  <- changed after A
+   data8.py               match True   B2 f7c01cefc3b2  at A f7c01cefc3b2
+   desc8.py               match True   B2 e6b23e56700b  at A e6b23e56700b
+   fetch_bitstamp.py      match True   B2 c1ca0f1b075b  at A c1ca0f1b075b
+   fetch_kraken_range.py  match True   B2 4119090fcda6  at A 4119090fcda6
+   fetch_latam.py         match True   B2 8ef56365b1bf  at A (none)      
+   latam8.py              match True   B2 28fca6a67a24  at A (none)      
+   questions8.py          match True   B2 27f0076e3824  at A 27f0076e3824
+   run8.py                match True   B2 321828e66d3f  at A 321828e66d3f
+   tax8.py                match True   B2 79faa8c71d84  at A 79faa8c71d84
+   tests8.py              match True   B2 7fe1d0643f9f  at A 6eab6e21167a  <- changed after A
+
+3) run8.QS and sample lengths
+   Q2a  qi= 1 yardstick=0.1     samples=['S1_BTC', 'S2']
+   Q2b  qi= 2 yardstick=0.05    samples=['S1_ETH', 'S2']
+   Q3   qi= 3 yardstick=0.5     samples=['S1_BTC', 'S2']
+   Q4   qi= 4 yardstick=0.05    samples=['S1_BTC', 'S2']
+   Q5a  qi= 5 yardstick=0.15    samples=['S1_BTC']
+   Q6a  qi= 7 yardstick=0.02    samples=['S1_BTC']
+   Q6b  qi= 8 yardstick=0.1     samples=['S1']
+   Q10  qi=10 yardstick=0.0025  samples=['S1_BTC']
+   S1_BTC  2014-09~2026-06  142 months  first month index 8 (0=Jan)
+   S1_ETH  2016-01~2026-06  126 months  first month index 0 (0=Jan)
+   S2      2018-01~2026-06  102 months  first month index 0 (0=Jan)
+   stress months (stocks -10% or more below peak) in S1_BTC: 16
+
+4) Expected-cell check (results8/main is only read)
+   run8.expected_cells(): 211  latam8.expected(): 12  total: 223
+   run8.aggregate('main') stopped: EXPECTED-CELL CHECK FAILED: missing 0 extra 12
+      first extra cell: Q11/none/h12_loss0_cost0.5
+   latam8.aggregate('main') -> 12
+   both lists vs folder: 223 vs 223  missing 0  extra 0
+   by group: Q10 15, Q11 8, Q13 4, Q2a 36, Q2b 12, Q3 16, Q4 84
+           Q5a 4, Q5b 6, Q6a 4, Q6b 16, Q7 12, Q9 6
+
+5) Stored final labels (final_label in first-sample files)
+   Q2a  cells  18  up 0  down 0   book count: cells 18 up 0 down 0
+   Q2b  cells   6  up 0  down 0   book count: cells 6 up 0 down 0
+   Q3   cells   8  up 4  down 0   book count: cells 8 up 4 down 0
+   Q4   cells  42  up 0  down 0   book count: cells 42 up 0 down 0
+   Q5a  cells   4  up 0  down 0   book count: cells 4 up 0 down 0
+   Q6a  cells   4  up 0  down 0   book count: cells 4 up 0 down 0
+   Q6b  cells  16  up 0  down 0   book count: cells 16 up 0 down 0
+   Q10  cells  15  up 0  down 0   book count: cells 15 up 0 down 0
+   Q13  cells   4  up 0  down 0   book count: cells 4 up 0 down 0
+   total: cells 117  up 4  down 0   (book meta s1tests = 117)
+
+6) Null acceptance test (stored): max share of synthetic histories with any false verdict
+   Q10  R= 500  max 20 = 0.040  pass limit 33
+   Q13  R= 500  max  4 = 0.008  pass limit 33
+   Q2a  R=1000  max  0 = 0.000  pass limit 62
+   Q2b  R=1000  max  0 = 0.000  pass limit 62
+   Q3   R= 500  max  6 = 0.012  pass limit 33
+   Q4   R= 500  max  0 = 0.000  pass limit 33
+   Q5a  R= 500  max 13 = 0.026  pass limit 33
+   Q6a  R= 500  max  8 = 0.016  pass limit 33
+   Q6b  R= 500  max  0 = 0.000  pass limit 33
+   nullmax: {'R': 500, 'all': 0.04, 'family': 'Q10', 'hi': 0.061, 'k': 20, 'lo': 0.026}

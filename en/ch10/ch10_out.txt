@@ -1,0 +1,17 @@
+Part 1: a lot ledger by hand
+  Year 1 realised: {'ST': 17.5, 'LT': 0.0} lots left: [[30.0, 37.5, 6]]
+  T0: tax 0.00, loss carried 0.00
+  T1: tax 4.20, loss carried 0.00
+  T2: tax 7.14, loss carried 0.00
+  T2, year with ST -15, LT +10 -> tax 0.00, carry -5.00
+  T2, next year LT +8 -> tax 0.714, carry 0.00
+Part 2: one synthetic path of 142 months; after-tax yearly growth of 60/40 + 5% bitcoin minus 60/40 (pp)
+  regime           M        Q        A   BAND50       BH
+  T0          1.98     1.66     1.20     2.08     1.79
+  T1          1.65     1.44     1.07     1.79     1.64
+  T2          1.42     1.29     0.99     1.59     1.54
+  After-tax yearly growth of 60/40 alone (%):
+  T0          6.02     5.98     5.96     5.70     5.70
+  T1          5.26     5.26     5.25     5.04     5.04
+  T2          4.79     4.81     4.81     4.62     4.62
+  At w=0, is BAND50 the same as BH: True

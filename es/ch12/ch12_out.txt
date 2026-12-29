@@ -1,0 +1,33 @@
+1) Fechas de la tabla de hechos, contadas al 2026-10-08
+  2021-09-01  Ley de bitcoin en vigor (sep 2021) hace  1863 días
+  2025-01-29  Reforma de 2025 (55 a 2)           hace   617 días
+  2025-02-26  Programa del FMI (40 meses)        hace   589 días
+  2026-10-01  Revisiones 2a y 3a completadas     hace     7 días
+  Fin del programa (aprobación + 40 meses): 2028-06-26
+  19 meses transcurridos, 21 restantes
+  De la reforma a la aprobación: 28 días
+2) Encuesta: 8.1% de uso, muestra 1,266, margen 2.75 puntos
+  margen 95% con p=8.1% (uso informado): ±1.50 pp
+  margen 95% con p=50.0% (50%, el más prudente): ±2.75 pp
+  ±2.75 pp aplicado tal cual: 5.4% a 10.8%
+  8.1% vs 25.7%: brecha -17.6 pp, error estándar (igual n) 1.45 pp
+  8.1% vs 21.0%: brecha -12.9 pp, error estándar (igual n) 1.38 pp
+  8.1% vs 12.0%: brecha -3.9 pp, error estándar (igual n) 1.19 pp
+  8.1% vs 7.5%: brecha +0.6 pp, error estándar (igual n) 1.07 pp
+3) Grupos de la pestaña de apéndice (build_digitallab.py)
+  risk    Capítulo 2, 3, 5, 15
+  last    Capítulo 16, 17, 19, 20
+  rules   Capítulo 4, 6, 7, 8, 9, 10
+  latam   Capítulo 11, 12, 13, 14, 23
+  accts   Capítulo 18, 21, 22, 24, 25
+  spend   Capítulo 26–29
+  law     Capítulo 30–31
+  limits  Capítulo 1, 32, 33
+  capítulos en grupos: 33, faltan: []
+4) Tipo de fila según la segunda celda de la tabla final
+  facts     Tabla de hechos; sin prueba
+  notshown  No se mostró más allá de la vara en las 15 celdas
+  facts     Resultados de escenarios al tipo oficial; sin prueba
+  verdict   Mayor para ether–acciones; no se mostró en los otros 3
+  verdict   Véanse 33.1 y 33.2
+  notshown  No se mostró; tabla de hechos (oración inventada)

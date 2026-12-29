@@ -1,0 +1,7 @@
+Ej 1  saldo 7.6 | a mano 10 − 0.1×24 = 7.6 | faltante 0.0
+      con ingreso 0.6, saldo 8.8 | a mano 10 − 0.05×24 = 8.8
+Ej 2  {'p_short': 1.0, 'months_short': 3.0, 'max_run': 2.0, 'cum_short': 4.0}
+Ej 3  vidas con faltante 0.760, sin dinero 0.760,
+      toda vida con faltante quedó sin dinero: True
+Ej 4  imp. 22%: meses sin faltante 234 | a mano 80 ÷ (3.2/12/0.78) = 234.0
+      sin imp.: meses sin faltante 300 | a mano 80 ÷ (3.2/12) = 300

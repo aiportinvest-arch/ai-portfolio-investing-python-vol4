@@ -1,0 +1,148 @@
+"""Chapter 12 figures: (1) timeline of the fact-table dates, (2) row
+types by appendix group (chapter-end tables of the main book)."""
+
+import datetime as dt
+import os
+import sys
+
+sys.dont_write_bytecode = True
+ROOT_ENV = os.environ.get("DIGITAL_ROOT")
+if not ROOT_ENV or not os.path.isdir(
+    os.path.join(ROOT_ENV, "writing", "build_en")
+):
+    print(
+        "Without the original engine, read the saved output. (Set"
+        " DIGITAL_ROOT to the book8_digital_asset folder.)"
+    )
+    sys.exit(0)
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+
+import matplotlib  # noqa: E402
+
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt  # noqa: E402
+import ch12_real as R  # noqa: E402
+
+plt.rcParams.update(
+    {
+        "font.family": ["Segoe UI", "DejaVu Sans"],
+        "font.size": 11,
+        "axes.titlesize": 13.5,
+        "axes.titleweight": "bold",
+        "axes.unicode_minus": False,
+        "figure.dpi": 200,
+    }
+)
+BLUE, GRAY, RED, GREEN, OCHRE = (
+    "#1f4e9c",
+    "#6b7280",
+    "#c0392b",
+    "#2e8b57",
+    "#b8860b",
+)
+OUT = os.path.join(os.path.dirname(HERE), "figs")
+
+# (1) timeline: colour = source kind (blue primary, ochre secondary,
+# grey not confirmed)
+EV = [
+    (dt.date(2021, 9, 1), "Bitcoin law in force (2021-09)", GRAY),
+    (dt.date(2024, 6, 30), "8.1% use survey (2024)", OCHRE),
+    (dt.date(2025, 1, 29), "Amendment 2025-01-29", OCHRE),
+    (dt.date(2025, 2, 26), "IMF programme 2025-02-26", BLUE),
+    (dt.date(2025, 11, 15), "~7,474 BTC reported (2025-11)", OCHRE),
+    (dt.date(2026, 10, 1), "Reviews done 2026-10-01", BLUE),
+    (dt.date(2028, 6, 26), "40-month end", BLUE),
+]
+fig, ax = plt.subplots(figsize=(6.4, 3.9))
+ax.axhline(0, color=GRAY, lw=1)
+ax.axvspan(
+    dt.date(2025, 2, 26),
+    dt.date(2028, 6, 26),
+    color=BLUE,
+    alpha=0.07,
+)
+ax.axvline(dt.date(2026, 10, 8), color=RED, lw=1, ls="--")
+ax.text(
+    dt.date(2026, 10, 8),
+    -3.05,
+    " reference 2026-10-08",
+    color=RED,
+    fontsize=8.5,
+)
+lv = [1.0, 1.3, 2.2, -2.2, -1.0, 2.6, -1.9]
+for (d, lab, c), y in zip(EV, lv):
+    ax.plot([d, d], [0, y], color=c, lw=1)
+    ax.plot(d, 0, "o", color=c, ms=5)
+    ha = (
+        "right"
+        if (
+            d > dt.date(2027, 1, 1)
+            or lab.startswith(("8.1%", "IMF", "Reviews"))
+        )
+        else "left"
+    )
+    ax.text(
+        d,
+        y + (0.12 if y > 0 else -0.12),
+        lab,
+        color=c,
+        fontsize=8.5,
+        ha=ha,
+        va="bottom" if y > 0 else "top",
+    )
+ax.set_ylim(-3.2, 3.3)
+ax.set_yticks([])
+ax.set_xlim(dt.date(2021, 3, 1), dt.date(2028, 12, 31))
+for s in ("left", "right", "top"):
+    ax.spines[s].set_visible(False)
+ax.set_title("El Salvador and bitcoin: fact-table dates")
+fig.tight_layout()
+fig.savefig(os.path.join(OUT, "ch12_1.png"))
+plt.close(fig)
+
+# (2) row types by group
+kinds = {}
+for n in range(1, 34):
+    kinds[n] = [R.kind_of(r[1]) for r in R.md_tables(n)[-1][2]]
+NAMES = {
+    "risk": "Risk and diversification",
+    "last": "Does it last?",
+    "rules": "Rules, cycles, costs",
+    "latam": "Latin America",
+    "accts": "Retirement accounts",
+    "spend": "Spending, withdrawals",
+    "law": "Law and location",
+    "limits": "Limits and verdict",
+}
+labs, v, ns, fa = [], [], [], []
+for g, nums in R.GROUPS:
+    labs.append(NAMES[g])
+    v.append(sum(kinds[x].count("verdict") for x in nums))
+    ns.append(sum(kinds[x].count("notshown") for x in nums))
+    fa.append(sum(kinds[x].count("facts") for x in nums))
+fig, ax = plt.subplots(figsize=(6.4, 3.8))
+y = list(range(len(labs)))[::-1]
+ax.barh(y, v, color=BLUE, label="verdict (no pattern matched)")
+ax.barh(y, ns, left=v, color=GRAY, label="not shown")
+ax.barh(
+    y,
+    fa,
+    left=[a + b for a, b in zip(v, ns)],
+    color=OCHRE,
+    label="facts, scenarios, descriptions",
+)
+ax.set_yticks(y)
+ax.set_yticklabels(labs)
+ax.set_xlabel("Rows in chapter-end tables")
+ax.set_title("Row types by appendix group")
+ax.legend(
+    frameon=False,
+    fontsize=9,
+    loc="lower right",
+    bbox_to_anchor=(1.0, 0.0),
+)
+fig.tight_layout()
+fig.savefig(os.path.join(OUT, "ch12_2.png"))
+plt.close(fig)
+print("ok")

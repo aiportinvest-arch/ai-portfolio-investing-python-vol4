@@ -1,0 +1,22 @@
+vk8.tests(): the original's own tests
+  test 1: PASS
+  test 2: PASS
+  test 3: PASS
+  test 4: PASS
+  test 5: PASS
+  test 6: PASS
+
+spending S = 3.2033 (years of contributions), start 80.0, 142 months, 20000 lives, RMD age 73
+
+case          forced  moved(net)  lives short  wealth at 94 (none / RMD)
+E, w0, t0      96.0%      74.00         1.8%    182.78 /  182.78
+E, w0, t22     79.9%      33.88        11.1%    110.14 /  100.55
+E, w5, t0      93.3%      85.00         4.1%    189.86 /  189.86
+E, w5, t22     76.8%      42.62        15.6%    115.03 /  104.69
+H, w0, t0      96.0%      74.00         1.8%    182.78 /  182.78
+H, w0, t22     79.9%      33.88        11.1%    110.14 /  100.55
+H, w5, t0      99.2%     198.65         0.4%    531.30 /  531.30
+H, w5, t22     95.3%     121.94         2.8%    406.82 /  353.01
+
+largest gap to the stored result (X_vk.json, rmd): 4.44e-16
+elapsed 46 s

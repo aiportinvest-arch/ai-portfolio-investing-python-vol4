@@ -1,0 +1,13 @@
+20000 trayectorias x 720 meses, 2 escenarios x 8 pesos, 104 s
+mayor diferencia con lo guardado (X_accounts.json): 0.00e+00
+imp. 0 y mediana al jubilarse = V8_retire.json del capítulo 18: True
+prob. de quedarse sin dinero con otras tasas (%)
+      5%    15%    25%    30%    35%    40%   <- impuesto
+     2.7    6.2   14.1   21.1   31.1   44.0   history 0%
+     0.6    1.5    3.7    5.7    8.7   14.0   history 5%
+     0.4    0.8    1.7    2.6    4.4    6.4   history 10%
+     0.3    0.6    1.3    1.9    2.8    4.4   history 15%
+     2.7    6.2   14.1   21.1   31.1   44.0   equal_mean 0%
+     5.5   10.0   18.7   25.2   33.9   44.4   equal_mean 5%
+    10.9   16.5   25.5   31.7   38.8   47.3   equal_mean 10%
+    17.7   23.9   32.4   37.7   44.0   50.6   equal_mean 15%

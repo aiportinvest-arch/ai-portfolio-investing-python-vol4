@@ -1,0 +1,17 @@
+Published design hash: a7792827d4924c9b
+sort_keys ensure_ascii  separators  hash              match
+True      False         default     a7792827d4924c9b  True
+True      False         tight       912490906bad8f0d  False
+True      True          default     a7792827d4924c9b  True
+True      True          tight       912490906bad8f0d  False
+False     False         default     1c456042955faedd  False
+False     False         tight       2fddd51f09327fdd  False
+False     True          default     1c456042955faedd  False
+False     True          tight       2fddd51f09327fdd  False
+
+File bytes as they are: 3bdbbab4d7aac4bf
+Bytes plus one newline: fc364fbe74f95de5
+Top-level keys in design: 14  characters (serialized): 17827
+Top keys: common, compute_estimate, data, default_verdict, drafted
+          expected_cell_formula, expected_cell_total, order, questions, state_at_seal
+          study, title_en, version, wording_rules

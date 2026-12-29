@@ -1,0 +1,16 @@
+1) bruto necesario para 4% neto (parte de la riqueza al jubilarse)
+   imp.   0%: 4.00%
+   imp.  10%: 4.44%
+   imp.  22%: 5.13%
+   imp.  32%: 5.88%
+2) sintéticos, 1,000 personas: vidas sin dinero (%) y gasto más bajo / primer año
+   escenario  peso    imp0 imp22 imp32 | regla, peor 10%  mediana al jubilarse
+   history      0%    0.3   2.3   8.1 |        91.8%         113.1
+   history     10%    0.0   0.0   1.2 |        92.7%         190.5
+   equal_mean   0%    0.3   2.3   8.1 |        91.8%         113.1
+   equal_mean  10%    0.1   3.1   9.3 |        88.3%         117.6
+3) resultados del libro original (datos reales, 20,000 personas; rehechos en 24.5)
+   history    w0   imp0  1.7%  imp22 11.0%  regla, peor 10% 86.4%
+   history    w10  imp0  0.2%  imp22  1.3%  regla, peor 10% 85.7%
+   equal_mean w0   imp0  1.7%  imp22 11.0%  regla, peor 10% 86.4%
+   equal_mean w10  imp0  8.8%  imp22 22.3%  regla, peor 10% 70.0%

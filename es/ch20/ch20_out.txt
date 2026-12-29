@@ -1,0 +1,26 @@
+(1) parte = [w²sc² + w(1-w)cov] / var. mezcla, vol. 60/40 9.34%
+   vol. moneda   corr 0.0  corr 0.1  corr 0.2  corr 0.3
+         70%      13.5     15.8     17.9     19.7
+        100%      24.1     26.1     27.9     29.4
+        150%      41.7     42.4     43.0     43.6
+        290%      72.8     70.9     69.3     68.0
+        360%      80.5     78.2     76.3     74.6
+   tipo bitcoin (72%, 0.31) 20.5%  tipo XRP (288%, 0.10) 70.6%
+(2) Correlación necesaria para la misma parte (20.5%) por vol.
+   vol.   72%: requiere corr. +0.310 para esa parte
+   vol.   85%: requiere corr. +0.080 para esa parte
+   vol.  100%: requiere corr. -0.143 para esa parte
+   vol.  120%: requiere corr. -0.397 para esa parte
+(3) 120 meses sintéticos: ¿las dos partes de Euler suman 1?
+   moneda 0.4475 + 60/40 0.5525 = 1.000000000000
+   corr. muestral 0.335, vol. de la moneda 148%
+   volatilidad añadida 4.05 pts, múltiplo de riesgo 8.95
+(4) Sintético: canasta de siete monedas, cada una 150% de vol.
+   corr. 0.3: teoría 0.632 -> canasta 95%, parte 27.0%
+   corr. 0.5: teoría 0.756 -> canasta 113%, parte 32.9%
+   corr. 0.7: teoría 0.862 -> canasta 129%, parte 37.6%
+   400 sorteos, corr. 0.5: razón media 0.754, 5~95% 0.672~0.835
+(5) Sintético: media mensual 4%, crecimiento compuesto mediano
+   volatilidad   70%: mediana    26.3%, 5~95%  -15.7~   81.8%
+   volatilidad  150%: mediana   -64.6%, 5~95%  -87.5~    8.9%
+   volatilidad  300%: mediana   -98.9%, 5~95%  -99.9~  -93.6%

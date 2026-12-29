@@ -1,0 +1,31 @@
+1) Seal
+   original plan       : acc226bc839f7afe
+   yardstick 0.10->0.05: 7f617db69b7b3a08 same: False
+   key order changed   : acc226bc839f7afe same: True
+   ensure_ascii=True   : 08629bccd6c82b5b
+   separators (',',':'): c7c8f3733784a362
+   digits changed of 16: 14
+
+2) Seeds
+   Q2a (qi=1) first eight positions: [1, 2, 3, 4, 112, 113, 114, 115]
+   same seed again                 : [1, 2, 3, 4, 112, 113, 114, 115] same: True
+   Q3 (qi=3) first eight positions : [41, 42, 43, 44, 45, 46, 47, 48]
+   mean block length (target 6): 5.98  blocks: 33434
+
+3) Expected cells
+   test cells (both samples): 187  first sample: 113  second sample: 74
+   Q2a  cells 18 x samples 2
+   Q2b  cells  6 x samples 2
+   Q3   cells  8 x samples 2
+   Q4   cells 42 x samples 2
+   Q5a  cells  4 x samples 1
+   Q6a  cells  4 x samples 1
+   Q6b  cells 16 x samples 1
+   Q10  cells 15 x samples 1
+   all present       : 187
+   one removed:
+       EXPECTED-CELL CHECK FAILED: missing 1 ['Q3/S1_BTC/w5'] extra 0 []
+   one added:
+       EXPECTED-CELL CHECK FAILED: missing 0 [] extra 1 ['Q3/S1_BTC/w20']
+   one name changed:
+       EXPECTED-CELL CHECK FAILED: missing 1 ['Q4/S2/BH_w10'] extra 1 ['Q4/S2/BH_w10b']

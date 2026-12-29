@@ -1,0 +1,106 @@
+Reglas copiadas frente al código del sitio
+  build_digitallab.py: notshown True, facts True, grupos True
+Última tabla de cada capítulo: título y tipos de fila
+  Cap  1: 'Tabla de veredictos', filas 1:
+          verdict
+  Cap  2: 'Tabla de veredictos', filas 2:
+          notshown notshown
+  Cap  3: 'Tabla de veredictos', filas 1:
+          verdict
+  Cap  4: 'Tabla de veredictos', filas 1:
+          notshown
+  Cap  5: 'Tabla de veredictos', filas 1:
+          notshown
+  Cap  6: 'Tabla de veredictos', filas 2:
+          notshown notshown
+  Cap  7: 'Lo que muestra esta comparación', filas 1:
+          facts
+  Cap  8: 'Lo que muestra esta comparación', filas 1:
+          facts
+  Cap  9: 'Lo que muestra esta comparación', filas 1:
+          facts
+  Cap 10: 'Tabla de veredictos', filas 1:
+          notshown
+  Cap 11: 'Lo que muestra esta comparación', filas 1:
+          facts
+  Cap 12: 'Lo que muestra esta comparación', filas 1:
+          facts
+  Cap 13: 'Tabla de veredictos', filas 1:
+          notshown
+  Cap 14: 'Lo que muestra esta comparación', filas 1:
+          facts
+  Cap 15: 'Lo que muestra esta comparación', filas 3:
+          notshown verdict verdict
+  Cap 16: 'Lo que muestra esta comparación', filas 3:
+          notshown facts notshown
+  Cap 17: 'Lo que muestra esta comparación', filas 2:
+          verdict notshown
+  Cap 18: 'Lo que muestra esta comparación', filas 1:
+          facts
+  Cap 19: 'Lo que muestra esta comparación', filas 2:
+          verdict notshown
+  Cap 20: 'Lo que muestra esta comparación', filas 1:
+          facts
+  Cap 21: 'Lo que muestra esta comparación', filas 1:
+          facts
+  Cap 22: 'Lo que muestra esta comparación', filas 1:
+          facts
+  Cap 23: 'Lo que muestra esta comparación', filas 1:
+          facts
+  Cap 24: 'Lo que muestra esta comparación', filas 1:
+          facts
+  Cap 25: 'Lo que muestra esta comparación', filas 1:
+          facts
+  Cap 26: 'Lo que muestra esta comparación', filas 1:
+          facts
+  Cap 27: 'Lo que muestra esta comparación', filas 1:
+          facts
+  Cap 28: 'Lo que muestra esta comparación', filas 1:
+          facts
+  Cap 29: 'Lo que muestra esta comparación', filas 1:
+          facts
+  Cap 30: 'Lo que muestra esta comparación', filas 1:
+          facts
+  Cap 31: 'Lo que muestra esta comparación', filas 1:
+          facts
+  Cap 32: 'Lo que muestra esta comparación', filas 1:
+          facts
+  Cap 33: 'Lo que muestra esta comparación', filas 1:
+          verdict
+Filas por grupo (verdict/notshown/facts) y tarjetas vacías
+  risk     3 /  4 /  0   vacías 2/4 [2, 5]
+  last     2 /  4 /  2   vacías 2/4 [16, 20]
+  rules    0 /  4 /  3   vacías 6/6 [4, 6, 7, 8, 9, 10]
+  latam    0 /  1 /  4   vacías 5/5 [11, 12, 13, 14, 23]
+  accts    0 /  0 /  5   vacías 5/5 [18, 21, 22, 24, 25]
+  spend    0 /  0 /  4   vacías 4/4 [26, 27, 28, 29]
+  law      0 /  0 /  2   vacías 2/2 [30, 31]
+  limits   2 /  0 /  1   vacías 1/3 [32]
+  Total 41 filas: verdict 7, notshown 13, facts 21
+Filas tipo 'verdict' (ningún patrón las atrapa)
+  Cap  1: Los capítulos 2 a 13 responden cada uno una pregunta ...
+  Cap  3: Más del doble de su peso en 4 de 8 pesos (5%, 7.5%, 1...
+  Cap 15: Mayor en la segunda mitad para ether–acciones; no se ...
+  Cap 15: Mayor volatilidad en 4 de 8 pesos (5% y más); no se m...
+  Cap 17: Ganancia más allá de la vara en 23 de 105 celdas, tod...
+  Cap 19: Descripción: la necesidad va de -1.7 puntos a 31.6 pu...
+  Cap 33: Véanse 33.1 y 33.2
+Tabla de hechos del capítulo 12: tipo de fuente
+  no confirmado Ley de bitcoin
+  secundaria    Reforma de 2025
+  primaria      Programa del FMI
+  primaria      Revisiones
+  primaria      Condiciones sobre bitcoin
+  secundaria    Tenencias de bitcoin del gobierno
+  secundaria    Uso por el público, encuesta de 2024
+  secundaria    Uso por el público, años anteriores
+  primaria      Billetera Chivo
+  primaria      Perspectiva macroeconómica en el comunicado del FMI
+  Total: no confirmado 1, secundaria 4, primaria 5
+Tabla de fuentes del capítulo 12: 4 filas, leídas el
+  ['2026-10-08', '2026-10-09']
+Reglas alteradas (verdict/notshown/facts, tarjetas vacías)
+  reglas actuales           7 / 13 / 21   vacías 27/33
+  'no se mostró' donde sea  3 / 17 / 21   vacías 30/33
+  hechos donde sea          7 / 13 / 21   vacías 27/33
+  sin '^Solo descripci'     8 / 13 / 20   vacías 26/33

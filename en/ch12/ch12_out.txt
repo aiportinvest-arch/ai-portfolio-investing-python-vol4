@@ -1,0 +1,32 @@
+1) Fact-table dates counted to 2026-10-08
+  2021-09-01  Bitcoin law in force (Sep 2021)     1863 days ago
+  2025-01-29  2025 amendment passed (55 to 2)      617 days ago
+  2025-02-26  IMF programme approved (40 months)   589 days ago
+  2026-10-01  2nd and 3rd reviews completed          7 days ago
+  Programme end (approval + 40 months): 2028-06-26, 19 months gone, 21 left
+  Amendment to IMF approval: 28 days
+2) Reported survey: 8.1% use, sample 1,266, margin 2.75 points
+  95% margin at p=8.1% (reported use): ±1.50 pp
+  95% margin at p=50.0% (most cautious 50%): ±2.75 pp
+  Reported ±2.75 pp applied as is: 5.4% to 10.8%
+  8.1% vs 25.7%: gap -17.6 pp, standard error at equal sample size 1.45 pp
+  8.1% vs 21.0%: gap -12.9 pp, standard error at equal sample size 1.38 pp
+  8.1% vs 12.0%: gap -3.9 pp, standard error at equal sample size 1.19 pp
+  8.1% vs 7.5%: gap +0.6 pp, standard error at equal sample size 1.07 pp
+3) Chapter groups of the appendix tab (build_digitallab.py)
+  risk    Chapter 2, 3, 5, 15
+  last    Chapter 16, 17, 19, 20
+  rules   Chapter 4, 6, 7, 8, 9, 10
+  latam   Chapter 11, 12, 13, 14, 23
+  accts   Chapter 18, 21, 22, 24, 25
+  spend   Chapter 26–29
+  law     Chapter 30–31
+  limits  Chapter 1, 32, 33
+  chapters in groups: 33, missing: []
+4) Row type from the second cell of the chapter-end table
+  facts     Fact table; no test
+  notshown  Not shown beyond the yardstick in all 15 cells
+  facts     Scenario results under the official rate; no test
+  verdict   Higher for ether–stocks; not shown beyond the yardstick in 3
+  verdict   See 33.1 and 33.2
+  notshown  Not shown; fact table (made-up sentence)

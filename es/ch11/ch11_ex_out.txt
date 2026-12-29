@@ -1,0 +1,22 @@
+Ej. 1  ventanas: 115 meses (2016-12 a 2026-06), s=1..n-h-1
+  12 meses: 102
+  36 meses: 78
+Ej. 2  una prima paralela k constante se cancela en la razón
+  k=0.0: venta/compra = 1.800
+  k=0.5: venta/compra = 1.800
+  k=1.0: venta/compra = 1.800
+  con k=1.0 al comprar, k=0.2 al vender: 1.08
+Ej. 3  BADLAR 20.25% compuesta 12 meses, precios +25%
+  nominal x1.2224, real -2.2%
+Ej. 4  100,000 pesos, depósito a 3 años, mediana real -25.97%
+  poder de compra a los 3 años: 74,030 pesos
+Ej. 5  múltiplo de equilibrio 1/((1-c)^2 (1-L))
+  L=0% c=0.0%: 1.0000
+  L=0% c=0.5%: 1.0101
+  L=0% c=3.0%: 1.0628
+  L=2% c=0.0%: 1.0204
+  L=2% c=0.5%: 1.0307
+  L=2% c=3.0%: 1.0845
+  L=10% c=0.0%: 1.1111
+  L=10% c=0.5%: 1.1223
+  L=10% c=3.0%: 1.1809

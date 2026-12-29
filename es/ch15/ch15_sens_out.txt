@@ -1,0 +1,28 @@
+[A] V3 con otras longitudes de bloque (pp/año [intervalo] etiqueta)
+                     w1%                   w3%                   w5%                   w10%
+    bloque medio 3   +0.15[+0.05,+0.26]+0  +0.60[+0.29,+0.91]+0  +1.21[+0.71,+1.72]+1  +3.30[+2.26,+4.34]+1
+    bloque medio 6   +0.15[+0.05,+0.26]+0  +0.60[+0.31,+0.89]+0  +1.21[+0.74,+1.69]+1  +3.30[+2.25,+4.35]+1
+    bloque medio 12  +0.15[+0.06,+0.25]+0  +0.60[+0.33,+0.87]+0  +1.21[+0.76,+1.67]+1  +3.30[+2.22,+4.38]+1
+
+[B] V1 con otros bloques (corr. bitcoin-acciones [intervalo])
+    L=   3: BTC-EQ +0.340 [+0.140, +0.539] etiqueta +0   ETH-EQ +0.190 [-0.069, +0.450]
+    L=   6: BTC-EQ +0.340 [+0.130, +0.549] etiqueta +0   ETH-EQ +0.190 [-0.094, +0.475]
+    L=  12: BTC-EQ +0.340 [+0.101, +0.579] etiqueta +0   ETH-EQ +0.190 [-0.142, +0.523]
+
+[C] Rebalanceo: cambio de volatilidad vs 60/40 (pp, solo estimación)
+    v3 del motor: pesos meta mensuales (rebalanceo mensual).
+    cada           w1%     w3%     w5%    w10%
+    mes        +0.15   +0.60   +1.21   +3.30
+    año        +0.24   +1.21   +2.58   +6.61
+    nunca      +7.68  +18.45  +24.65  +33.39
+    (control) rebalanceo mensual w5% = +0.01215, v3 = +0.01215
+
+[D] Periodos partidos: V3 en los primeros y últimos 71 meses
+    2014-09~2020-07  +0.13[-0.04,+0.30]+0  +0.60[+0.12,+1.08]+0  +1.31[+0.53,+2.09]+1  +3.83[+2.15,+5.50]+1
+        peso mín. var. -1.25%, vol anual bitcoin 0.799 / 60/40 0.082 (razón 9.8x), correlación 0.220
+    2020-08~2026-06  +0.17[+0.07,+0.28]+0  +0.61[+0.28,+0.94]+0  +1.16[+0.59,+1.72]+1  +2.89[+1.70,+4.07]+1
+        peso mín. var. -4.71%, vol anual bitcoin 0.631 / 60/40 0.105 (razón 6.0x), correlación 0.418
+
+[E] Con éter (2016-01~2026-06, 126 meses)
+    éter             +0.31[+0.10,+0.53]+0  +1.51[+0.66,+2.35]+1  +3.27[+1.42,+5.12]+1  +9.01[+4.08,+13.95]+1
+    bitcoin, igual   +0.14[+0.04,+0.25]+0  +0.58[+0.27,+0.89]+0  +1.18[+0.67,+1.69]+1  +3.27[+2.14,+4.40]+1

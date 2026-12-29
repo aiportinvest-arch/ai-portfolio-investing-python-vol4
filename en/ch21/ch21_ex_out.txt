@@ -1,0 +1,10 @@
+1) traditional 156.0 Roth-type 136.0
+2) gross rate 6.00%
+3) United States — 401(k)       now us  fixed us
+3) Korea — DC and IRP           now kr  fixed kr
+3) Washington DC — public plan  now kr  fixed la
+3) Puerto Rico — IRA            now us  fixed la
+3) Uruguay — AFAP               now la  fixed la
+3) Colombia, Peru               now la  fixed la
+4) tables[0] header now: ['Fund', 'Equities, minimum', 'Equities, maximum']
+   without the Chile table: ['What was compared', 'What the evidence says', 'The yardstick this verdict relies on']

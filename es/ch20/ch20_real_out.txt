@@ -1,0 +1,48 @@
+[1] incluidas / excluidas (MIN_MONTHS = 72 )
+    incluidas: LTC(129) XRP(108) ADA(92) BCH(106) XLM(99) LINK(80) DOGE(77)
+    excluidas: {'DOT': 69, 'SOL': 59}
+[2] inicio tras meses delgados (<20 cierres o hueco >3 días)
+    LTC  primero 2013-10  delgados 12, último 2015-08
+    XRP  primero 2017-05  delgados  1, último 2017-05
+    ADA  primero 2018-09  delgados  1, último 2018-09
+    BCH  primero 2017-08  delgados  0, último -
+    XLM  primero 2017-01  delgados  2, último 2018-02
+    LINK primero 2019-09  delgados  1, último 2019-09
+    DOGE primero 2019-12  delgados  1, último 2019-12
+    DOT  primero 2020-08  delgados  1, último 2020-08
+    SOL  primero 2021-06  delgados  1, último 2021-06
+[3] vs X_coins.json: campos 540 dif. máx. 0.00e+00
+    ventana común 2020-02 2026-06 77 guardado ['2020-02', '2026-06', 77]
+[4] moneda (sus meses) | bitcoin en los mismos; vol., crec., parte %
+    mon. meses  vol.    crec.  cor60/40 p5%[rango 95%]    | BTCvol   BTCcr    BTCpt
+    BTC   142    71.9   50.1     0.31   20.5 [16.2, 27.0]
+    ETH   126   148.1  102.6     0.20   41.6 [25.4, 61.0]
+    LTC   129   104.1   27.6     0.23   28.8 [18.6, 43.7]  |   73.0    67.0   20.0
+    XRP   108   288.0   17.5     0.10   67.4 [24.3, 86.4]  |   73.6    42.2   19.2
+    ADA    92   162.5    9.9     0.26   41.4 [22.5, 58.8]  |   66.8    33.7   17.1
+    BCH   106   137.7  -11.6     0.23   36.3 [23.3, 50.8]  |   71.3    32.9   18.5
+    XLM    99   199.0   -0.9     0.21   50.0 [18.9, 71.3]  |   66.6    29.5   17.2
+    LINK   80   102.2   15.6     0.33   26.2 [16.9, 35.1]  |   63.8    32.1   17.4
+    DOGE   77   356.5   70.3     0.12   72.1 [22.8, 90.0]  |   63.6    33.1   17.3
+    canasta 77 meses: parte 33.1% [17.7, 48.3], BTC mismos meses 17.3%
+    monedas con menor crecimiento que BTC: 6 / 7
+[5] caída y corr. por mitades (%, corr. 1.ª -> 2.ª mitad)
+    mon. caída máx. peor12 mejor m. corr. 60/40  corr. BTC
+    LTC    -87.1  -87.1  162.9   0.14->0.44   0.66->0.68
+    XRP    -91.3  -82.5  729.2   0.07->0.18   0.32->0.53
+    ADA    -94.8  -83.9  281.1   0.26->0.28   0.48->0.66
+    BCH    -96.0  -93.8  207.6   0.15->0.32   0.71->0.56
+    XLM    -90.3  -76.5  469.0   0.29->0.17   0.57->0.46
+    LINK   -85.4  -76.4  100.8   0.41->0.19   0.51->0.69
+    DOGE   -82.9  -78.0  689.9   0.11->0.31   0.14->0.76
+[6] múltiplo de riesgo en ventana común (parte/0.05) vs X_tc.json
+    ETH  calc.   4.89  guardado   4.89
+    LTC  calc.   3.89  guardado   3.89
+    XRP  calc.   8.54  guardado   8.54
+    ADA  calc.   8.51  guardado   8.51
+    BCH  calc.   5.72  guardado   5.72
+    XLM  calc.  10.28  guardado  10.28
+    LINK calc.   5.13  guardado   5.13
+    DOGE calc.  14.43  guardado  14.43
+    dif. máx. 0.00e+00
+[7] tiempo 3.8 s

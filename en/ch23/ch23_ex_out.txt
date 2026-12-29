@@ -1,0 +1,11 @@
+1) Marta: pension 90 + outside 10 (bitcoin q=25%), fund A→E
+   fund A: bitcoin 2.5% of total, risk share 8.1%, total volatility 9.8%
+   fund E: bitcoin 2.5% of total, risk share 11.4%, total volatility 5.7%
+2) the same 2.5% held three ways (fund C, assumed)
+   pension 90% + outside 10% (q=25.0%): share 13.1%, volatility 6.48%
+   pension 80% + outside 20% (q=12.5%): share 15.2%, volatility 5.86%
+   pension 95% + outside 5% (q=50.0%): share 12.2%, volatility 6.80%
+3) bitcoin monthly returns in local currency (2014-09 to 2026-06, real data)
+   dollar: 142 months, annual volatility 71.9%, annual geometric return 50.1%
+   peso (MXN): 142 months, annual volatility 71.7%, annual geometric return 53.8%, exchange-rate volatility 11.9%
+   real (BRL): 142 months, annual volatility 72.0%, annual geometric return 61.1%, exchange-rate volatility 15.2%

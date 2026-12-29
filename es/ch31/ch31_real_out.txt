@@ -1,0 +1,25 @@
+Costo de vida S = 3.2033 (guardado), 0.2669 al mes después de impuestos
+
+Bitcoin 0%, nivel E, 20,000 vidas — esta corrida
+  cuenta              con faltante  faltante medio
+  Trad. 0% (sin imp.)        9.5%           2.466
+  Tradicional 12%           15.9%           4.465
+  Tradicional 22%           23.7%           7.312
+  Tradicional 32%           35.6%          12.041
+  Roth (x0.78, 0%)          23.7%           7.312
+  Mayor brecha mensual, tradicional 22% y Roth: 5.92e-12
+  Resultados guardados (X_vi.json, experimento A):
+    impuesto 0% 9.5%, impuesto 22% 23.7%
+
+Bitcoin 5%, nivel E, 20,000 vidas — esta corrida
+  cuenta              con faltante  faltante medio
+  Trad. 0% (sin imp.)       13.1%           4.053
+  Tradicional 12%           19.2%           6.310
+  Tradicional 22%           26.7%           9.323
+  Tradicional 32%           36.2%          13.875
+  Roth (x0.78, 0%)          26.7%           9.323
+  Mayor brecha mensual, tradicional 22% y Roth: 6.27e-12
+  Resultados guardados (X_vi.json, experimento A):
+    impuesto 0% 13.1%, impuesto 22% 26.7%
+
+Fin (15 s)

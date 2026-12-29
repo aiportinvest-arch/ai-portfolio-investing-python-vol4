@@ -1,0 +1,55 @@
+RX_NOTSHOWN (build_digitallab.py:99-99)
+  ko: '\uc785\uc99d \uc548 \ub428'  flag -
+  en: '^Not shown'  flag I
+  es: '^No se mostr[o\xf3]|^No demostrad'  flag I
+RX_FACTS (build_digitallab.py:100-101)
+  ko: '\uac80\uc815 \uc5c6\uc74c|\uc0ac\uc2e4\ud45c|\uc2dc\ub098\ub9ac\uc624|\uc11c\uc220'  flag -
+  en: 'no test|^Fact table|^Scenario|^Description|^Arithmetic|^Disclosure'  flag I
+  es: 'sin prueba|^Tabla de hechos|^Resultados de escenarios|^Solo descripci|^Aritm|^Comparaci[o\xf3]n de divulg'  flag I
+
+ko: 36 chapters, 46 table rows: facts 25, notshown 17, verdict 4 / rows that the patterns class the same: 46
+
+en: 33 chapters, 41 table rows: facts 22, notshown 13, verdict 6 / rows that the patterns class the same: 41
+
+es: 33 chapters, 41 table rows: facts 21, notshown 13, verdict 7 / rows that the patterns class the same: 41
+
+Rows classed differently (chapter, row: ko / en / es)
+  ch.  3 row 0: notshown / verdict / verdict
+      en 'More than twice its weight at 4 of 8 weights ('
+      es 'Más del doble de su peso en 4 de 8 pesos (5%, '
+  ch. 15 row 1: notshown / verdict / verdict
+      en 'Higher in the second half for ether–stocks; no'
+      es 'Mayor en la segunda mitad para ether–acciones;'
+  ch. 15 row 2: notshown / verdict / verdict
+      en 'Higher volatility at 4 of 8 weights (5% and ab'
+      es 'Mayor volatilidad en 4 de 8 pesos (5% y más); '
+  ch. 17 row 0: notshown / verdict / verdict
+      en 'Gain beyond the yardstick in 23 of 105 cells, '
+      es 'Ganancia más allá de la vara en 23 de 105 celd'
+  ch. 19 row 0: facts / facts / verdict
+      en 'Description: the need ranges from -1.7 points '
+      es 'Descripción: la necesidad va de -1.7 puntos a '
+  ch. 34 row 0: facts / none / none
+      en ''
+      es ''
+  ch. 35 row 0: facts / none / none
+      en ''
+      es ''
+  ch. 35 row 1: verdict / none / none
+      en ''
+      es ''
+  ch. 36 row 0: facts / none / none
+      en ''
+      es ''
+  ch. 36 row 1: verdict / none / none
+      en ''
+      es ''
+Different rows: 10 of 46 row positions
+ko page, left under 'verdict': ch. 1, ch. 33, ch. 35, ch. 36
+en page, left under 'verdict': ch. 3, ch. 15, ch. 15, ch. 17, ch. 1, ch. 33
+
+ko notshown rows where the 'not shown' phrase is not at the start: 17 / e.g. chapter 2, row text ends in the phrase: True
+  ko '\uc785\uc99d \uc548 \ub428' -> notshown
+  ko '18\uce78 \uc911 18\uce78\uc5d0\uc11c \uc7a3\ub300 \uc774\uc0c1 \ucc28\uc774 \uc785\uc99d \uc548 \ub428' -> notshown
+  en 'Not shown in 18 of 18 cells' -> notshown
+  en 'In 18 of 18 cells: not shown' -> verdict

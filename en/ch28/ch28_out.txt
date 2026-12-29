@@ -1,0 +1,19 @@
+full         stocks +0.80%/mo, bitcoin +0.80%/mo
+first half   stocks +1.16%/mo, bitcoin +0.99%/mo
+second half  stocks +0.44%/mo, bitcoin +0.61%/mo
+S = median wealth without bitcoin (block 6, full sample)
+    86.62 × 4% = 3.46
+generator     short w0     short w5   wealth, no bitcoin
+block1            10.8%        12.2%           83.9
+block3             5.0%         9.8%           86.6
+block6             8.5%         8.2%           85.4
+block12            6.2%         8.0%           85.6
+first_half         0.0%         0.0%          133.7
+second_half       63.5%        63.2%           55.1
+main book (20,000 lives, bitcoin earns like stocks):
+  block1        11.35%  12.80%  wealth  79.8
+  block3         9.03%  12.36%  wealth  79.8
+  block6         9.07%  12.76%  wealth  80.7
+  block12        7.96%  11.51%  wealth  80.6
+  first_half     0.005%  0.00%  wealth 103.1
+  second_half   40.41%  58.37%  wealth  62.4

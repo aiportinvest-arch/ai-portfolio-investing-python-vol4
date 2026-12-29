@@ -1,0 +1,17 @@
+[Ex.1] dollar return +20%, local price of a dollar +30%
+  local return = +56.0%, plain sum = +50.0%, product = +6.0%
+  approx.: BTC monthly sd 0.211, FX sd 0.04, corr +0.00 -> gap +1.30pp
+  approx.: BTC monthly sd 0.211, FX sd 0.04, corr -0.15 -> gap -0.77pp
+
+[Ex.2] shuffle FX columns to cut dependence on BTC (corrected, 1,000x)
+  AR: actual +13.96   shuffled mean +15.86  (5%~95%: +6.58 ~ +29.31)
+  BR: actual  +0.30   shuffled mean  +1.76  (5%~95%: -0.83 ~ +4.47)
+  MX: actual  +0.20   shuffled mean  +1.18  (5%~95%: -0.99 ~ +3.70)
+  CO: actual  -0.79   shuffled mean  +1.32  (5%~95%: -0.96 ~ +3.66)
+
+[Ex.3] one line that checks column order
+  assert list(df.columns[1:]) == COUNTRIES -> fails: ['AR', 'CO', 'BR', 'MX'] vs ['AR', 'BR', 'MX', 'CO']
+
+[Ex.4] estimate Argentina needs for a verdict at 2pp (half-width c*s fixed)
+  main book: half-width 18.64pp -> needs 20.64pp, actual 10.75%p
+  corrected: half-width 25.77pp -> needs 27.77pp, actual 13.96%p

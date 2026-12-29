@@ -1,0 +1,30 @@
+[1] fecha de referencia 2026-10-08
+  2025-11-10  pasada      Res. 519, 520 adoptadas (autorización, negocio)
+  2026-02-02  pasada      Res. 519, 520 en vigor (519 art.28, 520 art.92)
+  2026-04-30  pasada      Res. 561 adoptada (eFX sin activos virtuales)
+  2026-09-23  pasada      Res. 589 adoptada (cambia fecha y alcance)
+  2026-10-01  pasada      Parte eFX de res. 561 en vigor; rige res. 589
+  2026-10-30  faltan 22d  Primera fecha (reemplazada) / registro eFX
+  2026-11-06  faltan 29d  Veto a proveedores no autorizados (589)
+[1] fecha de referencia 2026-12-19
+  2025-11-10  pasada      Res. 519, 520 adoptadas (autorización, negocio)
+  2026-02-02  pasada      Res. 519, 520 en vigor (519 art.28, 520 art.92)
+  2026-04-30  pasada      Res. 561 adoptada (eFX sin activos virtuales)
+  2026-09-23  pasada      Res. 589 adoptada (cambia fecha y alcance)
+  2026-10-01  pasada      Parte eFX de res. 561 en vigor; rige res. 589
+  2026-10-30  pasada      Primera fecha (reemplazada) / registro eFX
+  2026-11-06  pasada      Veto a proveedores no autorizados (589)
+  días que la res. 589 movió la fecha del veto: 7
+  res. 519/520, de adopción a vigor: 84 días
+  res. 561, de adopción a la parte eFX: 154 días
+
+[2] Leer tablas de un capítulo ficticio (table_rows)
+  tabla 0: 4 filas, encabezado ['País', 'Etapa', 'Estado de la fuente']
+  tabla 1: 2 filas, encabezado ['Afirmación', 'Documento']
+  tabla 2: 2 filas, encabezado ['Lo que se comparó', 'Lo que dice la evidencia', 'Vara']
+  cierre (última tabla) = tabla 2: ['Vías legales en cinco países', '<b>Tabla de hechos</b>; sin prueba', 'Fecha de referencia 2026-10-08']
+  sin etiquetas span, con b: 'primaria en parte', '<b>Tabla de hechos</b>; sin prueba'
+  imagen: [('fig_c14_brazil.png', '')]
+
+[3] Conteo del estado de la fuente (última celda)
+  primaria: 1 fila(s), primaria en parte: 1 fila(s), secundaria: 1 fila(s)

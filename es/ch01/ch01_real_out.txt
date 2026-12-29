@@ -1,0 +1,70 @@
+1) Hashes del registro (claves ordenadas, ensure_ascii=False, 16 díg.)
+   doc    recalculado       meta del libro    igual  hash de bytes
+   design a7792827d4924c9b  a7792827d4924c9b  True   3bdbbab4d7aac4bf
+   A      7442e0478bebfe7b  7442e0478bebfe7b  True   541639afbdcd8c06
+   A0     bc3c7841dc33d5b1  bc3c7841dc33d5b1  True   f3b9848b030286a5
+   A2     7ee3b88c9d9377a2  7ee3b88c9d9377a2  True   67e0d6de6b0f124a
+   B      fd04956dc2b89082  fd04956dc2b89082  True   dee059519f81f2f9
+   B2     a7efaea1d7d13c10  a7efaea1d7d13c10  True   2d39cc280cbfcd0a
+   TC     a1654535de7199ce  (no está)         -      ecbb7872d12abde0
+   TC2    21ad34ebdc171dcc  (no está)         -      800bbfc6f7a529a6
+
+2) Código engine8 actual vs. code_sha256_now del registro B2
+   core8.py               igual True   B2 6f3e1ff8f8c5  en A 771833bcc296  <- cambió tras A
+   data8.py               igual True   B2 f7c01cefc3b2  en A f7c01cefc3b2
+   desc8.py               igual True   B2 e6b23e56700b  en A e6b23e56700b
+   fetch_bitstamp.py      igual True   B2 c1ca0f1b075b  en A c1ca0f1b075b
+   fetch_kraken_range.py  igual True   B2 4119090fcda6  en A 4119090fcda6
+   fetch_latam.py         igual True   B2 8ef56365b1bf  en A (no está)   
+   latam8.py              igual True   B2 28fca6a67a24  en A (no está)   
+   questions8.py          igual True   B2 27f0076e3824  en A 27f0076e3824
+   run8.py                igual True   B2 321828e66d3f  en A 321828e66d3f
+   tax8.py                igual True   B2 79faa8c71d84  en A 79faa8c71d84
+   tests8.py              igual True   B2 7fe1d0643f9f  en A 6eab6e21167a  <- cambió tras A
+
+3) run8.QS y longitud de las muestras
+   Q2a  qi= 1 vara=0.1     muestras=['S1_BTC', 'S2']
+   Q2b  qi= 2 vara=0.05    muestras=['S1_ETH', 'S2']
+   Q3   qi= 3 vara=0.5     muestras=['S1_BTC', 'S2']
+   Q4   qi= 4 vara=0.05    muestras=['S1_BTC', 'S2']
+   Q5a  qi= 5 vara=0.15    muestras=['S1_BTC']
+   Q6a  qi= 7 vara=0.02    muestras=['S1_BTC']
+   Q6b  qi= 8 vara=0.1     muestras=['S1']
+   Q10  qi=10 vara=0.0025  muestras=['S1_BTC']
+   S1_BTC  2014-09~2026-06  142 meses  índice del 1.er mes 8 (0=ene)
+   S1_ETH  2016-01~2026-06  126 meses  índice del 1.er mes 0 (0=ene)
+   S2      2018-01~2026-06  102 meses  índice del 1.er mes 0 (0=ene)
+   meses de estrés (acciones 10% o más bajo el máximo) en S1_BTC: 16
+
+4) Verificación de celdas esperadas (results8/main solo se lee)
+   run8.expected_cells(): 211  latam8.expected(): 12  total: 223
+   run8.aggregate('main') se detuvo: EXPECTED-CELL CHECK FAILED: missing 0 extra 12
+      primera celda sobrante: Q11/none/h12_loss0_cost0.5
+   latam8.aggregate('main') -> 12
+   ambas listas vs. carpeta: 223 vs 223  faltan 0  sobran 0
+   por grupo: Q10 15, Q11 8, Q13 4, Q2a 36, Q2b 12, Q3 16, Q4 84
+              Q5a 4, Q5b 6, Q6a 4, Q6b 16, Q7 12, Q9 6
+
+5) Etiquetas finales guardadas (final_label, primera muestra)
+   Q2a  celdas  18  arriba 0  abajo 0   libro: celdas 18 arriba 0 abajo 0
+   Q2b  celdas   6  arriba 0  abajo 0   libro: celdas 6 arriba 0 abajo 0
+   Q3   celdas   8  arriba 4  abajo 0   libro: celdas 8 arriba 4 abajo 0
+   Q4   celdas  42  arriba 0  abajo 0   libro: celdas 42 arriba 0 abajo 0
+   Q5a  celdas   4  arriba 0  abajo 0   libro: celdas 4 arriba 0 abajo 0
+   Q6a  celdas   4  arriba 0  abajo 0   libro: celdas 4 arriba 0 abajo 0
+   Q6b  celdas  16  arriba 0  abajo 0   libro: celdas 16 arriba 0 abajo 0
+   Q10  celdas  15  arriba 0  abajo 0   libro: celdas 15 arriba 0 abajo 0
+   Q13  celdas   4  arriba 0  abajo 0   libro: celdas 4 arriba 0 abajo 0
+   total: celdas 117  arriba 4  abajo 0   (meta del libro s1tests = 117)
+
+6) Prueba de nulidad (guardada): máx. proporción de historias sintéticas con algún falso veredicto
+   Q10  R= 500  max 20 = 0.040  límite para pasar 33
+   Q13  R= 500  max  4 = 0.008  límite para pasar 33
+   Q2a  R=1000  max  0 = 0.000  límite para pasar 62
+   Q2b  R=1000  max  0 = 0.000  límite para pasar 62
+   Q3   R= 500  max  6 = 0.012  límite para pasar 33
+   Q4   R= 500  max  0 = 0.000  límite para pasar 33
+   Q5a  R= 500  max 13 = 0.026  límite para pasar 33
+   Q6a  R= 500  max  8 = 0.016  límite para pasar 33
+   Q6b  R= 500  max  0 = 0.000  límite para pasar 33
+   nullmax: {'R': 500, 'all': 0.04, 'family': 'Q10', 'hi': 0.061, 'k': 20, 'lo': 0.026}

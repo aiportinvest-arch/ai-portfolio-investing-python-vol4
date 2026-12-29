@@ -1,0 +1,19 @@
+46 filas, página ko             facts notshown verdict capítulos
+                                                       en verdict
+como está (sin ancla)             25       17       4
+    1,33,35,36
+^frase (solo al inicio)           25        0      21
+    2,2,3,5,15,15,15,16,16,17,17,19,4,6,6,10,13,1,33,35,36
+frase$ (solo al final)            25       15       6
+    15,4,1,33,35,36
+como está + 'principal'           25       19       2
+    1,33
+
+Filas que pierde el ancla final (la oración no termina en la
+frase); texto de la fila en inglés
+  cap. 15 … 4 of 4 (bitcoin–stocks: interval excludes zero)
+  cap.  4 …the yardstick in all 42 cells (two exclude zero)
+
+Patrón 'descripción' en español: ^Solo descripci y ^Descripci
+  ^Solo descripci                filas: 1
+  ^Solo descripci|^Descripci     filas: 4

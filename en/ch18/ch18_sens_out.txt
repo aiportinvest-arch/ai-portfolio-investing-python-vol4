@@ -1,0 +1,21 @@
+(a) bitcoin real return by belief: arithmetic (x12) / geometric
+    history    arith.   61.86%   geom.   45.87%
+    half       arith.   36.50%   geom.   13.24%
+    equal_mean arith.   11.13%   geom.  -12.59%
+    equal_geo  arith.   33.00%   geom.   10.50%
+    stocks:    arith. 11.13%  geom. 10.50%
+(b) 4 beliefs x weight: ruin (%, 5,000 lives, 4% withdrawal)
+    belief      w=0%    5%   10%   15%
+    history      1.76  0.50  0.34  0.32
+    half         1.76  1.48  1.68  2.36
+    equal_mean   1.76  4.12  8.56 15.18
+    equal_geo    1.76  1.64  2.06  3.04
+(c) ruin by withdrawal rate (%, weights 0/5/10/15%)
+    draw 3%: history  0.12  0.08  0.08  0.08 | equal_mean  0.12  0.64  2.30  6.06
+    draw 4%: history  1.76  0.50  0.34  0.32 | equal_mean  1.76  4.12  8.56 15.18
+    draw 5%: history  9.50  2.48  1.16  0.92 | equal_mean  9.50 13.64 20.60 27.32
+(d) ruin by mean block length (%, index redrawn with same seed)
+    L=   3: history  1.58  0.28  0.16  0.16 | equal_mean  1.58  3.62  8.32 14.20
+    L=   6: history  1.32  0.32  0.10  0.14 | equal_mean  1.32  3.84  8.56 14.74
+    L=  12: history  1.26  0.36  0.16  0.18 | equal_mean  1.26  3.14  7.62 13.48
+run time 69 s

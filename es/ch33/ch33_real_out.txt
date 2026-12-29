@@ -1,0 +1,50 @@
+celdas 270, veredictos 32  (coincide con el assert 270, 32 del sitio)
+
+[por grupo]  clave  cap  celdas  veredictos(+1/-1)
+  Q2a    2    18    0/0   muestras S1_BTC,S2
+  Q2b    2     6    0/0   muestras S1_ETH,S2
+  Q3     3     8    4/0   muestras S1_BTC,S2
+  Q4     4    42    0/0   muestras S1_BTC,S2
+  Q5a    5     4    0/0   muestras S1_BTC
+  Q6a    6     4    0/0   muestras S1_BTC
+  Q6b    6    16    0/0   muestras S1
+  Q10   10    15    0/0   muestras S1_BTC
+  Q13   13     4    0/0   muestras S_L2016
+  V1    15     4    0/0   muestras S
+  V2    15     4    1/0   muestras S
+  V3    15     8    4/0   muestras S
+  V4    16     4    0/0   muestras S
+  V5    16     2    0/0   muestras S
+  V6    17   105   23/0   muestras S
+  V7    17     8    0/0   muestras S
+  V10   19    18    0/0   muestras S
+
+[por capítulo] capítulo: (celdas, veredictos)
+  2: (24, 0), 3: (8, 4), 4: (42, 0), 5: (4, 0), 6: (20, 0), 10: (15, 0)
+  13: (4, 0), 15: (16, 5), 16: (6, 0), 17: (113, 23), 19: (18, 0)
+  Preguntas de la Parte 1 (cap. 2-13): 4 veredictos; refuerzos de cap. 15-19: 28
+
+celdas donde label de la 1.ª muestra difiere de final_label: 0
+celdas donde alguna muestra cambia la condición de veredicto: 0
+
+celdas 'no demostrado' más cercanas a un veredicto:
+  V6   g1p67_w7p5   d=+0.0500 int[+0.0024, +0.0975] vara 0.0025 margen -0.0001
+  V6   g1p67_w5     d=+0.0338 int[+0.0022, +0.0653] vara 0.0025 margen -0.0003
+  V6   g0p5_w2      d=+0.0148 int[+0.0022, +0.0274] vara 0.0025 margen -0.0003
+  V6   g0p66_w2     d=+0.0147 int[+0.0021, +0.0273] vara 0.0025 margen -0.0004
+  V6   g1p67_w10    d=+0.0657 int[+0.0020, +0.1295] vara 0.0025 margen -0.0005
+  V6   g1p5_w3      d=+0.0207 int[+0.0019, +0.0396] vara 0.0025 margen -0.0006
+veredictos con el margen más pequeño:
+  V6   g1p05_w3     d=+0.0215 int[+0.0025, +0.0404] vara 0.0025 margen +0.0000
+  V6   g1_w3        d=+0.0215 int[+0.0026, +0.0404] vara 0.0025 margen +0.0001
+  V6   g1p5_w5      d=+0.0343 int[+0.0027, +0.0659] vara 0.0025 margen +0.0002
+  V6   g0p66_w3     d=+0.0220 int[+0.0031, +0.0410] vara 0.0025 margen +0.0006
+  V6   g1p5_w10     d=+0.0672 int[+0.0032, +0.1312] vara 0.0025 margen +0.0007
+
+celdas con todo el intervalo dentro de +/-vara: 4
+  por grupo {'Q4': 1, 'V3': 2, 'V5': 1}
+
+celdas KE de los capítulos de Corea 12 (veredictos 0)
+  -> en total 282 celdas, 32 veredictos
+celdas KE con todo el intervalo dentro de +/-vara: 4
+  ['KE1:JPY', 'KE1:SGD', 'KE1:TWD', 'KE2:w15']

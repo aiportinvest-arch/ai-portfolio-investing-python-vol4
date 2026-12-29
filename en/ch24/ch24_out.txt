@@ -1,0 +1,16 @@
+1) gross amount needed for 4% net (share of wealth at retirement)
+   tax   0%: 4.00%
+   tax  10%: 4.44%
+   tax  22%: 5.13%
+   tax  32%: 5.88%
+2) synthetic data, 1,000 people: lives run out (%) and lowest spending / first year
+   scenario   weight  tax0 tax22 tax32 | rule, worst 10%  median at retirement
+   history      0%    0.3   2.3   8.1 |        91.8%         113.1
+   history     10%    0.0   0.0   1.2 |        92.7%         190.5
+   equal_mean   0%    0.3   2.3   8.1 |        91.8%         113.1
+   equal_mean  10%    0.1   3.1   9.3 |        88.3%         117.6
+3) main book results (real data, 20,000 people; recomputed in 24.5)
+   history    w0   tax0  1.7%  tax22 11.0%  rule, worst 10% 86.4%
+   history    w10  tax0  0.2%  tax22  1.3%  rule, worst 10% 85.7%
+   equal_mean w0   tax0  1.7%  tax22 11.0%  rule, worst 10% 86.4%
+   equal_mean w10  tax0  8.8%  tax22 22.3%  rule, worst 10% 70.0%

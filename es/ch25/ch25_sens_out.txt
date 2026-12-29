@@ -1,0 +1,17 @@
+sin impuesto, retiro fijo de 4% de la riqueza, 20,000 vidas
+
+[history] tray.              riq. med    p10   sin din.  c.>30%
+  10% fijo (ref)           233.7    108.9    0.24%      8.7%
+  10%→0, 5 años            206.4    100.4    1.74%      5.1%
+  10%→0, 10 años (libro)    182.3     92.8    1.74%      3.7%
+  10%→0, 15 años           162.0     86.4    1.74%      3.5%
+  10%→2%, 10 años          192.1     96.5    0.80%      4.2%
+
+[equal_mean] tray.              riq. med    p10   sin din.  c.>30%
+  10% fijo (ref)            82.8     42.2    8.77%     20.1%
+  10%→0, 5 años             82.7     44.1    1.74%     10.1%
+  10%→0, 10 años (libro)     82.5     45.9    1.74%      5.2%
+  10%→0, 15 años            82.4     47.4    1.74%      4.3%
+  10%→2%, 10 años           82.7     45.3    2.50%      7.0%
+
+tiempo 42 s

@@ -1,0 +1,15 @@
+[1] Q3 w5: d=2.0936, c=2.4411, s=0.5616 -> lo = d - c*s = 0.7227, yardstick 0.5
+    lo >= yardstick ? True (stored label 1); verdict vanishes above multiple 1.445
+    w0p5  risk mult. 2.63 [1.58, 3.68]  lo-2=-0.424  label 0  S2 label 0
+    w1    risk mult. 2.86 [1.82, 3.89]  lo-2=-0.175  label 0  S2 label 0
+    w2    risk mult. 3.27 [2.18, 4.35]  lo-2=+0.182  label 0  S2 label 0
+    w3    risk mult. 3.61 [2.41, 4.80]  lo-2=+0.415  label 0  S2 label 0
+    w5    risk mult. 4.09 [2.72, 5.46]  lo-2=+0.723  label 1  S2 label 1
+    w7p5  risk mult. 4.38 [2.99, 5.77]  lo-2=+0.986  label 1  S2 label 1
+    w10   risk mult. 4.41 [3.15, 5.67]  lo-2=+1.148  label 1  S2 label 1
+    w15   risk mult. 4.10 [3.20, 4.99]  lo-2=+1.202  label 1  S2 label 1
+[2] blue cells in two-sample groups (Q2a, Q2b, Q3, Q4): default 4, S2 chosen 4
+[3] 32/270 = 11.85%, 32/282 = 11.35%
+[4] margins of the 23 V6 verdicts: minimum 0.00004, median 0.00282,
+    maximum 0.01135 (yardstick 0.0025)
+    cells with margin under 10% of the yardstick (0.00025): 3

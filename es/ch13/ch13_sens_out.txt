@@ -1,0 +1,50 @@
+[0] ¿Están en orden de fecha los archivos diarios?
+    bcra_usd_daily.json: en orden False
+    banrep_trm_daily.json: en orden True
+    fred_DEXBZUS.csv: en orden True
+    fred_DEXMXUS.csv: en orden True
+    meses en que cambia el fin de mes de Argentina: 125 / 126
+      2023-11: motor   349.95   ordenado   360.50
+      2023-12: motor   361.10   ordenado   808.45
+      2024-01: motor   810.70   ordenado   826.40
+
+[A] Corrida principal por paso de corrección (B=1,999, L=6, 0.02)
+  A0 motor tal cual (sus etiquetas)  (c=2.477)
+    AR: +10.75 [  -7.89,  +29.39]  etiqueta +0
+    BR:  -0.79 [  -3.59,   +2.00]  etiqueta +0
+    MX:  +0.30 [  -2.43,   +3.04]  etiqueta +0
+    CO:  +0.20 [  -2.60,   +3.00]  etiqueta +0
+  A1 orden de columnas corregido  (c=2.477)
+    AR: +10.75 [  -7.89,  +29.39]  etiqueta +0
+    BR:  +0.30 [  -2.43,   +3.04]  etiqueta +0
+    MX:  +0.20 [  -2.60,   +3.00]  etiqueta +0
+    CO:  -0.79 [  -3.59,   +2.00]  etiqueta +0
+  A2 columnas + fechas del BCRA en orden  (c=2.448)
+    AR: +13.96 [ -11.81,  +39.72]  etiqueta +0
+    BR:  +0.30 [  -2.40,   +3.01]  etiqueta +0
+    MX:  +0.20 [  -2.57,   +2.97]  etiqueta +0
+    CO:  -0.79 [  -3.55,   +1.97]  etiqueta +0
+
+[B] Longitud media de bloque (muestra corregida)
+    L= 3.0: AR +14.0[-12.2,+40.1]+0  BR +0.3[-2.5,+3.2]+0  MX +0.2[-2.6,+3.0]+0  CO -0.8[-3.6,+2.0]+0
+    L= 6.0: AR +14.0[-11.8,+39.7]+0  BR +0.3[-2.4,+3.0]+0  MX +0.2[-2.6,+3.0]+0  CO -0.8[-3.6,+2.0]+0
+    L=12.0: AR +14.0[-10.8,+38.7]+0  BR +0.3[-2.1,+2.7]+0  MX +0.2[-2.6,+3.0]+0  CO -0.8[-3.6,+2.0]+0
+
+[C] Otras varas (mismos intervalos, solo cambian las etiquetas)
+    vara 0.5pp: etiquetas AR +0, BR +0, MX +0, CO +0
+    vara 1.0pp: etiquetas AR +0, BR +0, MX +0, CO +0
+    vara 2.0pp: etiquetas AR +0, BR +0, MX +0, CO +0
+    vara 3.0pp: etiquetas AR +0, BR +0, MX +0, CO +0
+    vara 5.0pp: etiquetas AR +0, BR +0, MX +0, CO +0
+    países con extremo inferior sobre 0: ninguno
+
+[D] Periodos partidos (muestra corregida)
+    2016-02~2020-12 (59 meses): AR +1.8[-3.6,+7.2]  BR -0.6[-4.6,+3.4]  MX +0.2[-4.6,+5.0]  CO -1.5[-5.7,+2.7]
+    2021-01~2026-06 (66 meses): AR +28.3[-14.6,+71.2]  BR +1.1[-3.2,+5.5]  MX -0.1[-2.3,+2.1]  CO +0.0[-3.4,+3.4]
+
+[E] Sin el mayor mes cambiario de Argentina (muestra corregida)
+    sin 2023-12 (tasa +1.243): AR +2.12 [-1.15, +5.38] etiqueta +0
+
+[F] Prueba de nulidad reducida (R=100, B=499, 120,000 meses)
+    mundo raw      : valor verdadero (pp/año) AR +13.9, BR +0.3, MX +0.2, CO -0.8 | falsos 0/100 (2s)
+    mundo fx_indep : valor verdadero (pp/año) AR +16.0, BR +2.0, MX +1.2, CO +1.4 | falsos 0/100 (4s)

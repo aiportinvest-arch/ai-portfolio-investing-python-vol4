@@ -1,0 +1,28 @@
+1) Los patrones del sitio tal cual
+  C21 Mapa y aritmética, sin prueba                        -> facts
+  C22 Tabla de hechos, sin prueba                          -> facts
+  C23 Tabla de hechos, sin prueba                          -> facts
+  C24 Resultados de escenarios; sin prueba                 -> facts
+  C25 Resultados de escenarios; sin prueba                 -> facts
+  C26 Resultados de escenarios; sin prueba                 -> facts
+  C27 Resultados de escenarios; sin prueba                 -> facts
+  C28 Sensibilidad, sin prueba                             -> facts
+  C29 Descripción de estrés, sin prueba y sin probabilidad -> facts
+  C30 Matriz, sin prueba                                   -> facts
+  C31 Aritmética, sin prueba                               -> facts
+  C32 Mapa, sin prueba                                     -> facts
+  C33 Véanse 33.1 y 33.2                                   -> verdict  <- botón Veredictos
+  Total: {'facts': 12, 'verdict': 1}
+  C29: coincide 'sin prueba' True / empieza 'Resultados' False
+
+2) Si el valor por defecto fuera facts y no verdict
+  Total: {'facts': 13}
+
+3) Si 'sin prueba' se atara también al inicio (^)
+  Total: {'verdict': 6, 'facts': 7}
+
+4) Hallazgo y 'no se mostró' en una fila (texto inventado)
+  Mayor volatilidad desde 5%; no se mostró bajo 5%     -> verdict
+  No se mostró bajo 5%; mayor volatilidad desde 5%     -> notshown
+  Tabla de hechos, sin prueba; una celda no se mostró  -> facts
+  No se mostró; tabla de hechos, sin prueba            -> notshown

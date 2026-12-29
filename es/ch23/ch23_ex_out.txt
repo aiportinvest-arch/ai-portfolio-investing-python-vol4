@@ -1,0 +1,11 @@
+1) Marta: pensión 90 + fuera 10 (bitcoin q=25%), fondo A→E
+   fondo A: bitcoin 2.5% del total, parte del riesgo 8.1%, volatilidad 9.8%
+   fondo E: bitcoin 2.5% del total, parte del riesgo 11.4%, volatilidad 5.7%
+2) el mismo 2.5% de tres formas (fondo C, supuesto)
+   pensión 90% + fuera 10% (q=25.0%): parte 13.1%, volatilidad 6.48%
+   pensión 80% + fuera 20% (q=12.5%): parte 15.2%, volatilidad 5.86%
+   pensión 95% + fuera 5% (q=50.0%): parte 12.2%, volatilidad 6.80%
+3) bitcoin en moneda local, rendimientos mensuales (2014-09 a 2026-06, datos reales)
+   dólar: 142 meses, volatilidad anual 71.9%, rend. geométrico anual 50.1%
+   peso (MXN): 142 meses, volatilidad anual 71.7%, rend. geométrico anual 53.8%, volatilidad cambiaria 11.9%
+   real (BRL): 142 meses, volatilidad anual 72.0%, rend. geométrico anual 61.1%, volatilidad cambiaria 15.2%

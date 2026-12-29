@@ -1,0 +1,37 @@
+1) first required-withdrawal age by birth year (both conditions as written)
+   born 1950: 72 (or an earlier rule)
+   born 1951: 73
+   born 1955: 73
+   born 1958: 73
+   born 1959: 73 or 75 (both conditions apply)
+   born 1960: 75
+   born 1961: 75
+   born 1964: 75
+2) 2026 limits and a 5% slice
+   Ana, 45, 401(k): contribution $24,500, 5% = $1,225.0
+   if Ana were 61: contribution $35,750, 5% = $1,787.5
+   if Ana were 52: contribution $32,500, 5% = $1,625.0
+   Ben, 62, IRA: contribution $8,600, 5% = $430.0
+3) balance 100 at 73, only the RMD comes out each year (start of year)
+   age   div.  RMD/bal.  | 0%:   RMD   bal. | real 4%: RMD  bal.
+    73  26.5   3.77%    |    3.77  100.0 |    3.77  100.0
+    75  24.6   4.07%    |    3.76   92.5 |    4.06  100.0
+    80  20.2   4.95%    |    3.66   73.9 |    4.81   97.2
+    85  16.0   6.25%    |    3.49   55.9 |    5.59   89.5
+    90  12.2   8.20%    |    3.19   39.0 |    6.22   75.9
+    95   8.9  11.24%    |    2.68   23.9 |    6.36   56.6
+4) missed $1,000: excise 25% = $ 250.0 , corrected within two years 10% = $ 100.0
+5) start 80, net spending 3.2 (4%), 30 years, several monthly returns
+   return   tax  RMD age  forced  moved(net)  shortfall  acct+pot at 94
+    0.0%    0%     73    no         0.00      16.00          0.00
+    0.0%    0%     75    no         0.00      16.00          0.00
+    0.0%   22%     73    no         0.00      33.60          0.00
+    0.0%   22%     75    no         0.00      33.60          0.00
+    0.3%    0%     73    yes       16.37       0.00         62.24
+    0.3%    0%     75    yes       16.37       0.00         62.24
+    0.3%   22%     73    no         0.00       0.00         13.46
+    0.3%   22%     75    no         0.00       0.00         13.46
+    0.5%    0%     73    yes       74.04       0.00        212.60
+    0.5%    0%     75    yes       74.55       0.00        212.60
+    0.5%   22%     73    yes       31.08       0.00        123.65
+    0.5%   22%     75    yes       31.08       0.00        123.65

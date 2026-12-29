@@ -1,0 +1,7 @@
+Ex 1  second-half index min 71, max 141
+Ex 2  L= 1.0: new blocks  715.0 (by hand about 720/L = 720)
+Ex 2  L= 3.0: new blocks  238.6 (by hand about 720/L = 240)
+Ex 2  L= 6.0: new blocks  120.1 (by hand about 720/L = 120)
+Ex 2  L=12.0: new blocks   60.6 (by hand about 720/L = 60)
+Ex 3  first half : stocks +0.820%, bonds +0.303%, btc(equal) +2.563%
+Ex 3  second half: stocks +1.035%, bonds -0.551%, btc(equal) -0.708%

@@ -1,0 +1,44 @@
+Muestra 2014-09 a 2026-06, 142 meses, 1999 remuestreos,
+vara ±0.25%p, c = 2.6515
+celda     estimado d  intervalo [d-cs, d+cs]  etiq.  dif. guard.
+T0_M          2.91%p  [ -0.92,   6.74]%p    0   0.0e+00
+T0_Q          3.89%p  [ -0.44,   8.22]%p    0   0.0e+00
+T0_A          6.46%p  [ -0.77,  13.68]%p    0   0.0e+00
+T0_BAND50     1.86%p  [ -1.83,   5.56]%p    0   0.0e+00
+T0_BH        10.23%p  [-46.01,  66.48]%p    0   0.0e+00
+T1_M          2.50%p  [ -0.82,   5.82]%p    0   0.0e+00
+T1_Q          3.42%p  [ -0.41,   7.26]%p    0   0.0e+00
+T1_A          5.70%p  [ -0.75,  12.15]%p    0   0.0e+00
+T1_BAND50     1.52%p  [ -1.80,   4.83]%p    0   0.0e+00
+T1_BH         9.79%p  [-45.40,  64.99]%p    0   0.0e+00
+T2_M          2.23%p  [ -0.75,   5.21]%p    0   0.0e+00
+T2_Q          3.13%p  [ -0.39,   6.65]%p    0   0.0e+00
+T2_A          5.22%p  [ -0.74,  11.19]%p    0   0.0e+00
+T2_BAND50     1.31%p  [ -1.78,   4.39]%p    0   0.0e+00
+T2_BH         9.49%p  [-44.99,  63.96]%p    0   0.0e+00
+Máx. dif. de d, s con lo guardado 0.0e+00; dif. en c 0.0e+00
+Crecimiento anual tras impuestos, trayectoria real (%):
+  60/40 -> +5% BTC
+  T0_M         8.85 →  11.76
+  T0_Q         8.92 →  12.81
+  T0_A         8.82 →  15.27
+  T0_BAND50   10.34 →  12.20
+  T0_BH       10.34 →  20.57
+  T1_M         7.79 →  10.29
+  T1_Q         7.90 →  11.32
+  T1_A         7.84 →  13.54
+  T1_BAND50    9.33 →  10.84
+  T1_BH        9.33 →  19.12
+  T2_M         7.13 →   9.36
+  T2_Q         7.26 →  10.39
+  T2_A         7.23 →  12.46
+  T2_BAND50    8.68 →   9.99
+  T2_BH        8.68 →  18.17
+Lo que T2 quita frente a T0 (pp): regla, 60/40, con BTC 5%
+  M        1.72   2.40
+  Q        1.66   2.42
+  A        1.59   2.82
+  BAND50   1.65   2.21
+  BH       1.65   2.40
+¿La base 60/40 de BAND50 es igual a la BH 60/40?: True (con w=0 la banda nunca actúa) [0. 3.] [0. 6.]
+Tiempo 4.3 s

@@ -1,0 +1,23 @@
+1) rango de acciones y punto medio por fondo (activos digitales fuera de lista: 0%)
+   A: 40%~80%, punto medio 60.0%
+   B: 25%~60%, punto medio 42.5%
+   C: 15%~40%, punto medio 27.5%
+   D: 5%~20%, punto medio 12.5%
+   E: 0%~5%, punto medio 2.5%
+   pasar de A a E recorta el máximo de acciones 80% → 5%
+2) pensión 90 + fuera 10: parte q del dinero de fuera en activos digitales
+   q =   5% → del total 0.5%
+   q =  25% → del total 2.5%
+   q =  50% → del total 5.0%
+   q = 100% → del total 10.0%
+3) supuesto: acciones 16%, bonos 6%, bitcoin 70%, correlaciones 0.1/0.3/0.05
+   fondo q=5%:parte vol | q=25%:parte vol | q=50%:parte vol
+   A      1.3%   9.2% |   8.1%   9.8% |  19.0%  10.7%
+   B      1.6%   7.2% |  10.7%   7.8% |  24.9%   8.8%
+   C      1.7%   5.9% |  13.1%   6.5% |  30.5%   7.5%
+   D      1.4%   5.3% |  13.4%   5.7% |  33.3%   6.7%
+   E      0.9%   5.3% |  11.4%   5.7% |  31.5%   6.6%
+4) q con la que bitcoin es 20% de la varianza (supuesto)
+   fondo A: q = 52.2%, bitcoin en el total 5.22%
+   fondo C: q = 35.0%, bitcoin en el total 3.50%
+   fondo E: q = 36.0%, bitcoin en el total 3.60%

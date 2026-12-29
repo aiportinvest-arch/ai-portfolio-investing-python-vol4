@@ -1,0 +1,17 @@
+Ej. 1  prob. de al menos una falla
+  0.5% al año: 10a   4.9%   20a   9.5%
+  1% al año: 10a   9.5%   20a  18.1%
+  2% al año: 10a  18.1%   20a  33.0%
+  5% al año: 10a  39.4%   20a  63.3%
+Ej. 2  fallas teóricas en 10 años con 2% al año
+  0x:  81.86%
+  1x:  16.40%
+  2x:   1.63%
+  3x:   0.11%
+Ej. 3  razón tras una falla = (1 - peso entonces) x 0.9983
+  porción 5.00%: 0.9484
+  porción 6.00%: 0.9384
+  porción 7.00%: 0.9284
+  porción 7.28%: 0.9256
+Ej. 4  estimación de E2/E1
+  1 + 0.05 x 0.0013 x 10 = 1.00065 (guardado 1.00070)

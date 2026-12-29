@@ -1,0 +1,18 @@
+panel KE1: 125 meses 2016-02~2026-06,
+columnas ['BTC', 'KRW', 'JPY', 'TWD', 'SGD']
+valor crítico simultáneo c = 2.3959 (guardado 2.3959), vara ±2 pts
+
+mon. dif.(pts)  intervalo(pts)  etiq igual dentro  caída máx. local/USD
+KRW   -0.67  [-2.60, +1.27]  +0  sí       -74.4 / -75.4
+JPY   -0.25  [-1.75, +1.26]  +0  sí  sí   -76.2 / -75.4
+TWD   -0.15  [-1.17, +0.88]  +0  sí  sí   -74.5 / -75.4
+SGD   -0.37  [-1.30, +0.55]  +0  sí  sí   -75.2 / -75.4
+celdas que difieren del valor guardado: 0
+
+volatilidad anual de bitcoin en dólares 73.2%
+mon.  desv. mens.  corr. con bitcoin  volat. anual en moneda local
+KRW     2.59%        -0.12                 72.6%
+JPY     2.76%        -0.10                 73.0%
+TWD     1.60%        -0.07                 73.1%
+SGD     1.40%        -0.09                 72.9%
+tiempo 0.3 s

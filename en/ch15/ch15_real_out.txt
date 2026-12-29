@@ -1,0 +1,45 @@
+[0] Samples
+    BTC: 142 months, 2014-09 ~ 2026-06
+    ETH: 126 months, 2016-01 ~ 2026-06
+    yearly volatility: 60/40 0.0934, bitcoin 0.7191 (ratio 7.70x), bitcoin-60/40 correlation 0.3094
+
+[1] Verdicts rerun (same seed, B=1999) against saved results
+  V1  yardstick 0.15  family critical value c = 2.502
+    BTC-EQ   +0.340 [+0.130, +0.549] label +0 | saved label +0
+    BTC-BOND -0.064 [-0.289, +0.161] label +0 | saved label +0
+    ETH-EQ   +0.190 [-0.094, +0.475] label +0 | saved label +0
+    ETH-BOND +0.086 [-0.138, +0.311] label +0 | saved label +0
+    largest gap to saved result 0.00e+00
+  V2  yardstick 0.15  family critical value c = 2.434
+    BTC-EQ   +0.251 [-0.100, +0.601] label +0 | saved label +0
+    BTC-BOND +0.002 [-0.428, +0.432] label +0 | saved label +0
+    ETH-EQ   +0.513 [+0.195, +0.831] label +1 | saved label +1
+    ETH-BOND -0.021 [-0.473, +0.431] label +0 | saved label +0
+    largest gap to saved result 0.00e+00
+  V3  yardstick 0.005  family critical value c = 2.242
+    w0.5   +0.071%p [+0.019, +0.123] label +0 | saved label +0
+    w1     +0.154%p [+0.052, +0.256] label +0 | saved label +0
+    w2     +0.355%p [+0.158, +0.552] label +0 | saved label +0
+    w3     +0.601%p [+0.312, +0.890] label +0 | saved label +0
+    w5     +1.215%p [+0.735, +1.694] label +1 | saved label +1
+    w7.5   +2.174%p [+1.426, +2.922] label +1 | saved label +1
+    w10    +3.301%p [+2.247, +4.355] label +1 | saved label +1
+    w15    +5.904%p [+4.166, +7.643] label +1 | saved label +1
+    largest gap to saved result 0.00e+00
+
+[2] The two halves of V2 (first h months, last h months)
+    BTC: first 2014-09~2020-07, second 2020-08~2026-06 (71 months each)
+        stock corr +0.233 -> +0.484, bond corr -0.082 -> -0.080
+    ETH: first 2016-01~2021-03, second 2021-04~2026-06 (63 months each)
+        stock corr +0.061 -> +0.575, bond corr +0.078 -> +0.057
+
+[3] Minimum-variance weight (description)
+    sample -2.49%  bootstrap 2.5%~97.5% [-5.43, -0.36]  | saved -2.49% [-5.43, -0.36]
+    had correlation been 0, vb/(vb+vc) = 1.66%
+    bitcoin share of portfolio variance at 5% 0.205 (if correlation were 1: 0.288)
+    (note) ether sample min-variance weight -0.92%
+
+[4] 36-month rolling correlation (description)
+    stocks: first window ends 2017-08, min -0.040(2019-05), max +0.603(2023-01), last +0.395
+    bonds: first window ends 2017-08, min -0.259(2021-11), max +0.208(2024-05), last -0.243
+    saved: stocks min -0.040 max +0.603 last +0.395

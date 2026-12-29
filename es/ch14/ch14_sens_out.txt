@@ -1,0 +1,16 @@
+[A] ¿La última tabla de cada capítulo tiene encabezado de 3 columnas?
+    ko: 36 capítulos, 36 cierres de 3 col., sin tabla [], otra []
+        primera celda: 1 redacción
+        44 figuras: pies que lee el sitio 0, con alt 44
+    en: 33 capítulos, 33 cierres de 3 col., sin tabla [], otra []
+        primera celda: ['What was compared']
+        40 figuras: pies que lee el sitio 0, con alt 40
+    es: 33 capítulos, 33 cierres de 3 col., sin tabla [], otra []
+        primera celda: ['Lo que se comparó', 'Qué se comparó']
+        40 figuras: pies que lee el sitio 0, con alt 40
+
+[B] Fechas de la tabla aún pendientes según la fecha de referencia
+    referencia 2026-10-08: 2 fechas pendientes ['2026-10-30', '2026-11-06']
+    referencia 2026-10-31: 1 fechas pendientes ['2026-11-06']
+    referencia 2026-11-07: 0 fechas pendientes []
+    referencia 2026-12-19: 0 fechas pendientes []

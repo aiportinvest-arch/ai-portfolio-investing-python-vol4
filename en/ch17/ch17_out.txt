@@ -1,0 +1,44 @@
+(1) By hand: CE of a 12-month return of +40% or -30% (50/50)
+   risk aversion 0.5     CE =  +2.00%
+   risk aversion 1       CE =  -1.01%
+   risk aversion 1.0001  CE =  -1.01%
+   risk aversion 2       CE =  -6.67%
+   risk aversion 4       CE = -15.20%
+   risk aversion 10      CE = -24.41%
+   (arithmetic mean +5.00%; higher risk aversion pulls CE to -30%)
+(2) Overflow: a window with ln total return -6 (-99.75%), RA 150
+   direct formula: OverflowError (math range error)
+   log-sum-exp: -99.75%
+(3) Synthetic 142 months: CE gain over 60/40 (points a year)
+   risk av.   w= 1.0%  w= 3.0%  w= 5.0%  w=10.0%  w=15.0%
+       0.5      +0.36    +1.06    +1.75    +3.44    +5.06
+         1      +0.35    +1.03    +1.70    +3.29    +4.77
+         2      +0.33    +0.98    +1.59    +2.98    +4.16
+         4      +0.30    +0.86    +1.35    +2.29    +2.80
+       6.5      +0.25    +0.68    +0.99    +1.28    +0.86
+        10      +0.17    +0.38    +0.40    -0.32    -2.09
+(4) Best weight in hindsight (grid 0-40%, step 0.5%)
+   risk aversion  0.5: w* = 40.0%  (CE +22.19%, vs 0% +12.03 pts)
+   risk aversion    1: w* = 40.0%  (CE +20.26%, vs 0% +10.31 pts)
+   risk aversion    2: w* = 38.0%  (CE +16.21%, vs 0% +6.67 pts)
+   risk aversion    4: w* = 18.5%  (CE +11.65%, vs 0% +2.90 pts)
+   risk aversion  6.5: w* =  9.5%  (CE +9.11%, vs 0% +1.28 pts)
+   risk aversion   10: w* =  4.5%  (CE +7.06%, vs 0% +0.41 pts)
+(5) Out of sample: pick 0-15% on the last 60 months, hold 12
+   risk av.    2: picks  0.0  0.0  0.0 15.0 15.0 15.0 15.0
+        -> chosen rule  +5.38, fixed 5%  +3.26 (pts)
+   risk av.    4: picks  0.0  0.0  0.0 15.0 15.0 15.0 15.0
+        -> chosen rule  +5.30, fixed 5%  +3.21 (pts)
+   risk av.  6.5: picks  0.0  0.0  0.0 10.5 15.0 15.0 15.0
+        -> chosen rule  +4.40, fixed 5%  +3.15 (pts)
+   risk av.   10: picks  0.0  0.0  0.0  4.5 15.0 15.0 15.0
+        -> chosen rule  +3.06, fixed 5%  +3.04 (pts)
+(6) Verdicts: 300 resamples, 30-cell max-T band, yardstick ±0.25
+   c = 2.313, verdicts 0 of 30 cells
+   (estimate [lower end]; * = lower end at or above 0.25)
+    0.5 +0.36[ -0.12] +1.06[ -0.36] +1.75[ -0.63] +3.44[ -1.39] +5.06[ -2.27] 
+      1 +0.35[ -0.12] +1.03[ -0.38] +1.70[ -0.67] +3.29[ -1.51] +4.77[ -2.52] 
+      2 +0.33[ -0.13] +0.98[ -0.43] +1.59[ -0.77] +2.98[ -1.81] +4.16[ -3.11] 
+      4 +0.30[ -0.17] +0.86[ -0.57] +1.35[ -1.04] +2.29[ -2.57] +2.80[ -4.59] 
+    6.5 +0.25[ -0.24] +0.68[ -0.81] +0.99[ -1.50] +1.28[ -3.81] +0.86[ -6.94] 
+     10 +0.17[ -0.36] +0.38[ -1.24] +0.40[ -2.32] -0.32[ -5.93] -2.09[-10.73] 

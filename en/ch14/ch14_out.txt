@@ -1,0 +1,30 @@
+[1] reference date 2026-10-08
+  2025-11-10  past      Res. 519, 520 adopted (authorisation, business rules)
+  2026-02-02  past      Res. 519, 520 in force (519 art.28, 520 art.92)
+  2026-04-30  past      Res. 561 adopted (no virtual assets in eFX payments)
+  2026-09-23  past      Res. 589 adopted (ban date and scope changed)
+  2026-10-01  past      Res. 561 eFX part in force; res. 589 takes effect
+  2026-10-30  22d left  First ban date (replaced) / eFX registration due
+  2026-11-06  29d left  Ban on dealing with unauthorised providers (589)
+[1] reference date 2026-12-19
+  2025-11-10  past      Res. 519, 520 adopted (authorisation, business rules)
+  2026-02-02  past      Res. 519, 520 in force (519 art.28, 520 art.92)
+  2026-04-30  past      Res. 561 adopted (no virtual assets in eFX payments)
+  2026-09-23  past      Res. 589 adopted (ban date and scope changed)
+  2026-10-01  past      Res. 561 eFX part in force; res. 589 takes effect
+  2026-10-30  past      First ban date (replaced) / eFX registration due
+  2026-11-06  past      Ban on dealing with unauthorised providers (589)
+  days by which res. 589 moved the ban date: 7
+  res. 519/520, adoption to force: 84 days
+  res. 561, adoption to eFX part in force: 154 days
+
+[2] Reading tables from a mock chapter file (table_rows)
+  table 0: 4 rows, header ['Country', 'Stage', 'Source status']
+  table 1: 2 rows, header ['Claim', 'Document']
+  table 2: 2 rows, header ['What was compared', 'What the evidence says', 'Yardstick']
+  ledger (last table) = table 2: ['Legal routes in five countries', '<b>Fact table</b>; no test', 'Reference date 2026-10-08']
+  span tags removed, b tags kept: 'primary in part', '<b>Fact table</b>; no test'
+  image: [('fig_c14_brazil.png', '')]
+
+[3] Source status count (last cell of the country table)
+  primary: 1 row(s), primary in part: 1 row(s), secondary: 1 row(s)

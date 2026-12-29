@@ -1,0 +1,47 @@
+[1] Chapter 14 — Legal Routes in Five Countries: 3 tables, rows [10, 5, 2]
+    table 0: 6 cols, first 'Country', last 'Source status'
+    table 1: 5 cols, first 'Claim', last 'Remaining limit'
+    table 2: 3 cols, first 'What was compared', last 'The yardstick this verdict relies on'
+
+[2] Country table (table 0): row / stage / source status
+    Brazil — individuals holding   | —                | secondary
+    Brazil — provider authorisatio | In force 2026-02 | primary
+    Brazil — banks dealing with un | From 2026-11-06  | primary (520 art
+    Brazil — international payment | In force 2026-10 | primary
+    Brazil — foreign-exchange trea | —                | not read
+    Mexico                         | In force (Fintec | primary in part 
+    Colombia                       | A bill has been  | secondary
+    Chile                          | In force (Law 21 | primary in part 
+    Peru                           | In force (Suprem | secondary
+
+[3] Dates in the country table, before/after 2026-10-08
+    2019-03-08  past      Mexico
+    2020-09-30  past      Mexico
+    2022-12-22  past      Chile
+    2023-01-04  past      Chile
+    2023-02-03  past      Chile
+    2024-01-12  past      Chile
+    2024-08-01  past      Peru
+    2024-11-30  past      Peru
+    2025-11-10  past      Brazil
+    2026-02-02  past      Brazil
+    2026-04-30  past      Brazil
+    2026-06-26  past      Chile
+    2026-08-02  past      Peru
+    2026-09-23  past      Brazil
+    2026-10-01  past      Brazil
+    2026-10-30  22d left  Brazil
+    2026-11-06  29d left  Brazil
+    17 dates, after the reference date: 2
+
+[4] Ledger (last table) and the appendix 'Show' class
+    ['Legal routes in five countries', 'Fact table; no test', 'Reference date 2026-10-08; primary texts where marked (Brazil, Chile), secondary otherwise']  -> data-kind=facts
+    appendix group holding chapter 14: ['latam'] (Latin America)
+
+[5] Figures: does the build's pattern read alt (the caption)?
+    img tag in the e-book: attribute order ['alt', 'src']
+    load() result imgs: [('i013.png', '')]  (alt is an empty string)
+    read independently of attribute order: (i013.png, 'Figure 14-1. Bra…' 71 chars)
+
+[6] Row count against the manuscript (build_en/14_ch14.md)
+    manuscript 9, e-book 9, same True

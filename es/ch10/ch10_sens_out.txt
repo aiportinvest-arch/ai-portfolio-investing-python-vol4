@@ -1,0 +1,24 @@
+(1) Variantes posteriores (como posthoc8.py:77-97): celdas con
+veredicto, máx. cambio de d (pp), d e intervalo de T2_Q
+  main                         veredictos  0
+    máx. 0.000%p (T0_M)  T2_Q 3.13 [-0.39, 6.65]
+  a_terminal_split             veredictos  0
+    máx. 0.014%p (T2_M)  T2_Q 3.12 [-0.40, 6.64]
+  b_dividends_interest_taxed   veredictos  0
+    máx. 0.259%p (T2_BH)  T2_Q 3.14 [-0.34, 6.63]
+  c_loss_deduction_cap         veredictos  0
+    máx. 0.007%p (T2_M)  T2_Q 3.13 [-0.38, 6.65]
+  all_three                    veredictos  0
+    máx. 0.259%p (T2_BH)  T2_Q 3.14 [-0.34, 6.62]
+(2) Otros pesos (trayectoria real; brecha tras impuestos, pp)
+  peso    2%  Q T0   1.58   Q T2   1.27   impuesto  0.31
+  peso    5%  Q T0   3.89   Q T2   3.13   impuesto  0.76
+  peso   10%  Q T0   7.57   Q T2   6.10   impuesto  1.47
+(3) Cambiar la base de la regla de banda (trayectoria real)
+  T0: banda+5% 12.20%
+    base 60/40 sin rebalanceo 10.34% -> brecha 1.86%p
+    base 60/40 trimestral 8.92% -> brecha 3.28%p
+  T2: banda+5% 9.99%
+    base 60/40 sin rebalanceo 8.68% -> brecha 1.31%p
+    base 60/40 trimestral 7.26% -> brecha 2.73%p
+Tiempo 16.5 s

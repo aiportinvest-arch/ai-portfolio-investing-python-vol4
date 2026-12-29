@@ -1,0 +1,44 @@
+[1] Veredictos repetidos (misma semilla, B=1999) contra los guardados
+  V4  vara 0.1  valor crítico de la familia c = 2.557
+    BTC-ret  +0.1580 [-0.0271, +0.3431] etiqueta +0 | guardada +0
+    BTC-abs  +0.0706 [-0.1605, +0.3017] etiqueta +0 | guardada +0
+    ETH-ret  +0.2665 [-0.0031, +0.5361] etiqueta +0 | guardada +0
+    ETH-abs  +0.2925 [-0.0413, +0.6263] etiqueta +0 | guardada +0
+    mayor diferencia con lo guardado 0.00e+00
+  V5  vara 0.1  valor crítico de la familia c = 2.454
+    MV       +0.0067 [-0.0275, +0.0408] etiqueta +0 | guardada +0
+    F5       +0.1128 [-0.2121, +0.4377] etiqueta +0 | guardada +0
+    mayor diferencia con lo guardado 0.00e+00
+
+[2] Meses en que se fijó el peso (tras 36 meses, luego cada enero)
+    2017-09 (ventana 2014-09~2017-08): mín. var.  -1.64% -> elegido 0.00%
+    2018-01 (ventana 2015-01~2017-12): mín. var.  -1.68% -> elegido 0.00%
+    2019-01 (ventana 2016-01~2018-12): mín. var.  -0.50% -> elegido 0.00%
+    2020-01 (ventana 2017-01~2019-12): mín. var.  +0.53% -> elegido 0.53%
+    2021-01 (ventana 2018-01~2020-12): mín. var.  -1.90% -> elegido 0.00%
+    2022-01 (ventana 2019-01~2021-12): mín. var.  -1.81% -> elegido 0.00%
+    2023-01 (ventana 2020-01~2022-12): mín. var.  -7.47% -> elegido 0.00%
+    2024-01 (ventana 2021-01~2023-12): mín. var.  -5.20% -> elegido 0.00%
+    2025-01 (ventana 2022-01~2024-12): mín. var.  -7.64% -> elegido 0.00%
+    2026-01 (ventana 2023-01~2025-12): mín. var.  -3.59% -> elegido 0.00%
+    10 decisiones, cero en 9, igual a la trayectoria guardada: True
+
+[3] Sharpe fuera de muestra (2017-09~2026-06, 106 meses, con costos)
+    MV: regla - 60/40 =  +0.0067
+    F5: regla - 60/40 =  +0.1128
+
+[4] Persistencia de rangos año a año (descripción): periodos de 12 meses
+    2014-09~2015-08: vol mensual 0.154, rend.    -52.0%, corr. acc.  +0.62
+    2015-09~2016-08: vol mensual 0.150, rend.   +148.3%, corr. acc.  +0.30
+    2016-09~2017-08: vol mensual 0.246, rend.   +729.5%, corr. acc.  -0.01
+    2017-09~2018-08: vol mensual 0.307, rend.    +48.2%, corr. acc.  +0.12
+    2018-09~2019-08: vol mensual 0.249, rend.    +36.7%, corr. acc.  -0.08
+    2019-09~2020-08: vol mensual 0.190, rend.    +21.5%, corr. acc.  +0.62
+    2020-09~2021-08: vol mensual 0.242, rend.   +304.6%, corr. acc.  +0.42
+    2021-09~2022-08: vol mensual 0.205, rend.    -57.5%, corr. acc.  +0.70
+    2022-09~2023-08: vol mensual 0.156, rend.    +29.3%, corr. acc.  +0.41
+    2023-09~2024-08: vol mensual 0.163, rend.   +127.4%, corr. acc.  +0.29
+    2024-09~2025-08: vol mensual 0.135, rend.    +83.6%, corr. acc.  +0.53
+    se descartan los últimos 10 meses:  2025-09~2026-06
+    Spearman (periodos vecinos): {'n_pairs': 10, 'vol': 0.43, 'return': -0.164, 'sharpe': -0.224, 'corr_eq': 0.176}
+    guardado: {'n_pairs': 10, 'vol': 0.43, 'return': -0.164, 'sharpe': -0.224, 'corr_eq': 0.176}

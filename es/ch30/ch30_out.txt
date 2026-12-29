@@ -1,0 +1,35 @@
+Supuesto del libro: 'no nombrado' en lista cerrada = cerrada
+  EE. UU. 401(k)  TUUTT  abiertas 3/5, cadena desconocida
+      primer alto: 2. Menú del plan o proveedor (depende)
+  EE. UU. IRA     TUUTT  abiertas 3/5, cadena desconocida
+      primer alto: 2. Menú del plan o proveedor (depende)
+  Corea DC, IRP   FUFTU  abiertas 1/5, cadena cerrada
+      primer alto: 1. Ley y regulación (no nombrado)
+  Chile, México   FFUTU  abiertas 1/5, cadena cerrada
+      primer alto: 1. Ley y regulación (no nombrado)
+  Brasil cerradas FUUTU  abiertas 1/5, cadena cerrada
+      primer alto: 1. Ley y regulación (cerrada)
+  Cuentas abiertas en las cinco puertas: ninguna
+
+Supuesto cambiado: 'no nombrado' = desconocida
+  EE. UU. 401(k)  TUUTT  abiertas 3/5, cadena desconocida
+      primer alto: 2. Menú del plan o proveedor (depende)
+  EE. UU. IRA     TUUTT  abiertas 3/5, cadena desconocida
+      primer alto: 2. Menú del plan o proveedor (depende)
+  Corea DC, IRP   UUUTU  abiertas 1/5, cadena desconocida
+      primer alto: 1. Ley y regulación (no nombrado)
+  Chile, México   UFUTU  abiertas 1/5, cadena cerrada
+      primer alto: 1. Ley y regulación (no nombrado)
+  Brasil cerradas FUUTU  abiertas 1/5, cadena cerrada
+      primer alto: 1. Ley y regulación (cerrada)
+  Cuentas abiertas en las cinco puertas: ninguna
+
+Puerta 1 de IRA leída 'sin prohibición = desconocida':
+  primer alto: 1. Ley y regulación / cadena: desconocida
+
+Alternativa descartada: multiplicar 'probabilidades'
+  (401(k); puertas 1, 4 y 5 puestas en 1)
+  puerta 2 0.5, puerta 3 0.5 -> cadena 0.25
+  puertas 2 y 3 elegidas de [0.3, 0.5, 0.7, 0.9]
+  la cadena va de 0.09 a 0.81, 10 valores
+  mismos textos, pero 9.0 veces de diferencia según las cifras elegidas

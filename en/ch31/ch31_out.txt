@@ -1,0 +1,46 @@
+31.1 The same pre-tax 100, doubled
+  12% at withdrawal: traditional 176.0, Roth 156.0, taxable 144.30
+  22% at withdrawal: traditional 156.0, Roth 156.0, taxable 144.30
+  32% at withdrawal: traditional 136.0, Roth 156.0, taxable 144.30
+  taxable = 156 - gain 78 x 15% = 156 - 11.70 = 144.30
+  chapter 21 taxable (22% on gain): 156 - 78 x 22% = 138.84
+
+31.2 Doubled / halved (traditional pays 22% at withdrawal)
+  x2.0: traditional 156.00, Roth 156.00, taxable 144.30,
+        taxable + loss deduction 144.30
+  x0.5: traditional 39.00, Roth 39.00, taxable 39.00,
+        taxable + loss deduction 44.85
+
+Wider multiples (traditional 22% out, taxable 15% on gain):
+  multiple  trad.    Roth  taxable  tax+ded  taxable-Roth
+    0.25    19.50   19.50    19.50    28.27      0.00
+     0.5    39.00   39.00    39.00    44.85      0.00
+     0.8    62.40   62.40    62.40    64.74      0.00
+     1.0    78.00   78.00    78.00    78.00      0.00
+    1.25    97.50   97.50    94.58    94.58     -2.92
+     2.0   156.00  156.00   144.30   144.30    -11.70
+     4.0   312.00  312.00   276.90   276.90    -35.10
+    10.0   780.00  780.00   674.70   674.70   -105.30
+  Taxable leaves less than Roth by 0.15 x 78 x (g-1) when g>1
+
+Wider withdrawal rates (doubled): traditional - Roth
+     0%:   +44.0
+    10%:   +24.0
+    15%:   +14.0
+    22%:    +0.0
+    30%:   -16.0
+    40%:   -36.0
+  The two are equal at a withdrawal rate of 22%, the rate paid in
+  (whatever the multiple)
+
+31.3 Korean example (national tax only: 15% credit rate and 5%
+     pension income tax, chapter 34)
+  contribution 9,000,000, tax credit 1,350,000, net cost 7,650,000
+  doubled 18,000,000, 5% national tax 900,000, left 17,100,000
+  2.24 times the net cost
+  (doubled outside the account: 2.00 times, before that tax)
+  pension tax 5% (under 70): left 17,100,000, 2.235 times
+  pension tax 4% (70 to under 80): left 17,280,000, 2.259 times
+  pension tax 3% (80 and over): left 17,460,000, 2.282 times
+  12% credit (another income band): net cost 7,920,000,
+  2.159 times

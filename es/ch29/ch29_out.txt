@@ -1,0 +1,25 @@
+1) Rendimiento del portafolio en el mes del choque (otros en 0):
+  peso    0%: solo bitcoin    0.0%   con acciones  -12.0%
+  peso    5%: solo bitcoin   -3.5%   con acciones  -14.9%
+  peso   10%: solo bitcoin   -7.0%   con acciones  -17.8%
+  peso   15%: solo bitcoin  -10.5%   con acciones  -20.7%
+
+2) Datos sintéticos, 800 vidas: riqueza mediana al jubilarse sin
+   bitcoin 60.96, costo de vida S = 2.438
+(proporción de vidas con faltante)
+choque tipo       peso 0%  peso 5%
+none   btc          17.5%     20.5%
+m300   btc          17.5%     23.1%
+m300   joint        28.0%     32.8%
+m366   btc          17.5%     23.5%
+m366   joint        29.1%     34.6%
+m480   btc          17.5%     21.9%
+m480   joint        24.4%     28.9%
+
+Aumento sobre sin choque (puntos):
+  m300  btc      +0.0   +2.6
+  m300  joint   +10.5  +12.3
+  m366  btc      +0.0   +3.0
+  m366  joint   +11.6  +14.1
+  m480  btc      +0.0   +1.4
+  m480  joint    +6.9   +8.4

@@ -1,0 +1,13 @@
+caso              c  w5_Q d         intervalo   et≠0  cercana  margen d media
+principal     2.510  +0.235  [-0.076, +0.547]    0     w1_A  -0.111  +0.199
+costo 0.10%   2.510  +0.236  [-0.076, +0.547]    0     w1_A  -0.111  +0.200
+costo 0.50%   2.509  +0.233  [-0.078, +0.544]    0     w1_A  -0.111  +0.198
+bloque 12     2.491  +0.235  [-0.069, +0.540]    0     w3_A  -0.105  +0.199
+media         2.485  +0.235  [-0.073, +0.544]    0     w1_A  -0.110  +0.199
+margen = máx(|d| - c*s - vara). 0 o más da veredicto. d media: 18 celdas.
+  costo 0.10% vs. 0.20%, cal. M, cambio medio de d (6 pesos): +0.0007
+  costo 0.10% vs. 0.20%, cal. Q, cambio medio de d (6 pesos): +0.0005
+  costo 0.10% vs. 0.20%, cal. A, cambio medio de d (6 pesos): +0.0003
+  costo 0.50% vs. 0.20%, cal. M, cambio medio de d (6 pesos): -0.0022
+  costo 0.50% vs. 0.20%, cal. Q, cambio medio de d (6 pesos): -0.0016
+  costo 0.50% vs. 0.20%, cal. A, cambio medio de d (6 pesos): -0.0008

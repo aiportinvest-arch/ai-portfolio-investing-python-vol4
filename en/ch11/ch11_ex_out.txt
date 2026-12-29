@@ -1,0 +1,22 @@
+Ex 1  windows: 115 months (2016-12 to 2026-06), s=1..n-h-1
+  12 months: 102
+  36 months: 78
+Ex 2  a constant parallel-market premium k cancels in the ratio
+  k=0.0: sale/purchase = 1.800
+  k=0.5: sale/purchase = 1.800
+  k=1.0: sale/purchase = 1.800
+  with k=1.0 at purchase, k=0.2 at sale: 1.08
+Ex 3  BADLAR 20.25% compounded 12 months, prices +25%
+  nominal x1.2224, real -2.2%
+Ex 4  100,000 pesos, 3-year deposit, median real -25.97%
+  purchasing power after 3 years: 74,030 pesos
+Ex 5  break-even multiple 1/((1-c)^2 (1-L))
+  L=0% c=0.0%: 1.0000
+  L=0% c=0.5%: 1.0101
+  L=0% c=3.0%: 1.0628
+  L=2% c=0.0%: 1.0204
+  L=2% c=0.5%: 1.0307
+  L=2% c=3.0%: 1.0845
+  L=10% c=0.0%: 1.1111
+  L=10% c=0.5%: 1.1223
+  L=10% c=3.0%: 1.1809

@@ -1,0 +1,17 @@
+Ex 1  chance of at least one failure
+  0.5% a year: 10y   4.9%   20y   9.5%
+  1% a year: 10y   9.5%   20y  18.1%
+  2% a year: 10y  18.1%   20y  33.0%
+  5% a year: 10y  39.4%   20y  63.3%
+Ex 2  theoretical failure counts in 10 years at 2% a year
+  0x:  81.86%
+  1x:  16.40%
+  2x:   1.63%
+  3x:   0.11%
+Ex 3  ratio after one failure = (1 - slice weight then) x 0.9983
+  slice 5.00%: 0.9484
+  slice 6.00%: 0.9384
+  slice 7.00%: 0.9284
+  slice 7.28%: 0.9256
+Ex 4  E2/E1 estimate
+  1 + 0.05 x 0.0013 x 10 = 1.00065 (saved result 1.00070)

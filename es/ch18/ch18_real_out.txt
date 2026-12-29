@@ -1,0 +1,49 @@
+[1] muestra de 142 meses, 2014-09 a 2026-06, reales
+    escenario  media anual(x12): acc.   bonos letras  bitcoin | volatilidad: acc. bitcoin
+    history    11.13% -1.48% -0.91%  61.86% | 14.9%  71.8%
+    equal_mean 11.13% -1.48% -0.91%  11.13% | 14.9%  71.8%
+    brecha de bitcoin entre escenarios: 4.228 pts cada mes
+    misma desv. (0.206443 = 0.206443), corr. con acciones 0.3404
+[2] índice (20000, 720), bloques medios por vida 120 (largo medio cerca de 6.0 meses)
+    cada mes original aparece 5.07 veces por vida
+[3] recálculo de 20,000 vidas
+    escenario  peso   ruina  riqueza al jubilarse(pct 10, mediana)  caída final(media, >30%)
+    history     0.0%  1.74%    52.5   80.1   -13.8%   3.1%
+    history     1.0%  1.11%    56.9   89.1   -14.0%   3.3%
+    history     2.0%  0.80%    61.5   98.9   -14.2%   3.6%
+    history     3.0%  0.63%    66.5  109.9   -14.4%   3.8%
+    history     5.0%  0.39%    77.1  135.8   -15.0%   4.6%
+    history     7.5%  0.30%    91.8  178.1   -16.0%   6.3%
+    history    10.0%  0.24%   108.9  233.7   -17.2%   8.7%
+    history    15.0%  0.24%   150.7  406.5   -20.0%  17.2%
+    equal_mean  0.0%  1.74%    52.5   80.1   -13.8%   3.1%
+    equal_mean  1.0%  2.02%    51.9   80.9   -14.3%   3.8%
+    equal_mean  2.0%  2.50%    51.2   81.3   -14.8%   4.5%
+    equal_mean  3.0%  2.96%    50.4   81.6   -15.4%   5.5%
+    equal_mean  5.0%  4.12%    48.3   82.3   -16.7%   8.4%
+    equal_mean  7.5%  6.23%    45.4   82.7   -18.7%  14.9%
+    equal_mean 10.0%  8.77%    42.2   82.8   -21.0%  20.1%
+    equal_mean 15.0% 15.17%    35.8   82.2   -26.4%  33.8%
+    diferencia máx. con V8_retire.json 0.0e+00
+[4] Nota: 1/12 al mes por 360 meses = 30.0 aportado (real).
+    Sin rendimiento la riqueza es 30; su 4% = 1.2 al año
+[5] ruina (%) y queda <25% (%) por impuesto; retiros según saldo
+    ruina (imp. 0/10/22/32%) | queda <25% (0/10/22/32%) | menor razón de retiro, pct 10
+    history     0.0%   1.74  4.13 10.96 24.63    4.05  7.85 17.20 32.99   0.864
+    history     1.0%   1.11  2.83  7.75 18.30    2.69  5.38 12.14 24.74   0.867
+    history     2.0%   0.80  2.07  5.83 13.71    1.90  3.82  8.74 18.59   0.868
+    history     3.0%   0.63  1.53  4.50 10.44    1.37  2.77  6.51 14.12   0.869
+    history     5.0%   0.39  0.94  2.77  6.73    0.76  1.66  4.11  8.67   0.870
+    history     7.5%   0.30  0.62  1.79  4.49    0.51  0.94  2.50  5.58   0.866
+    history    10.0%   0.24  0.52  1.34  3.19    0.40  0.73  1.77  4.04   0.857
+    history    15.0%   0.24  0.43  1.02  2.19    0.34  0.56  1.23  2.54   0.829
+    equal_mean  0.0%   1.74  4.13 10.96 24.63    4.05  7.85 17.20 32.99   0.864
+    equal_mean  1.0%   2.02  4.63 11.52 25.11    4.55  8.15 17.77 33.01   0.853
+    equal_mean  2.0%   2.50  5.17 12.16 25.76    5.12  8.86 18.50 33.37   0.840
+    equal_mean  3.0%   2.96  5.71 13.23 26.57    5.71  9.72 19.53 33.89   0.829
+    equal_mean  5.0%   4.12  7.38 15.52 28.57    7.38 11.88 21.65 35.41   0.799
+    equal_mean  7.5%   6.23 10.13 18.77 31.39   10.16 15.09 24.84 37.70   0.752
+    equal_mean 10.0%   8.77 13.38 22.30 34.41   13.48 18.68 28.27 40.04   0.700
+    equal_mean 15.0%  15.17 20.48 29.56 40.16   20.66 25.91 35.13 45.02   0.570
+    diferencia máx. con X_accounts.json 0.0e+00
+tiempo 135 s

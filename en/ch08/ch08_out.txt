@@ -1,0 +1,18 @@
+[weekends only]
+order time (Pacific)      trade day         cash arrives (2-3 business days)  to first
+2026-10-05 09:00(Mon)  2026-10-05(Mon)  2026-10-07(Wed)~2026-10-08(Thu)  about 39 h
+2026-10-05 14:30(Mon)  2026-10-06(Tue)  2026-10-08(Thu)~2026-10-09(Fri)  about 58 h
+2026-10-09 12:59(Fri)  2026-10-09(Fri)  2026-10-13(Tue)~2026-10-14(Wed)  about 83 h
+2026-10-09 13:00(Fri)  2026-10-12(Mon)  2026-10-14(Wed)~2026-10-15(Thu)  about 107 h
+2026-10-10 10:00(Sat)  2026-10-12(Mon)  2026-10-14(Wed)~2026-10-15(Thu)  about 86 h
+
+[2026-10-12 also closed]
+order time (Pacific)      trade day         cash arrives (2-3 business days)  to first
+2026-10-05 09:00(Mon)  2026-10-05(Mon)  2026-10-07(Wed)~2026-10-08(Thu)  about 39 h
+2026-10-05 14:30(Mon)  2026-10-06(Tue)  2026-10-08(Thu)~2026-10-09(Fri)  about 58 h
+2026-10-09 12:59(Fri)  2026-10-09(Fri)  2026-10-14(Wed)~2026-10-15(Thu)  about 107 h
+2026-10-09 13:00(Fri)  2026-10-13(Tue)  2026-10-15(Thu)~2026-10-16(Fri)  about 131 h
+2026-10-10 10:00(Sat)  2026-10-13(Tue)  2026-10-15(Thu)~2026-10-16(Fri)  about 110 h
+
+Friday 13:00 order: shares processed 2026-10-13(Tue); token transfer between approved wallets: same moment
+First cash arrival, 12:59 vs. 13:00 orders (weekends only): 1 day(s) apart

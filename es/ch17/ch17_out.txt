@@ -1,0 +1,44 @@
+(1) A mano: EC de un rendimiento a 12 meses de +40% o -30% (50/50)
+   aversión al riesgo 0.5     EC =   +2.00%
+   aversión al riesgo 1       EC =   -1.01%
+   aversión al riesgo 1.0001  EC =   -1.01%
+   aversión al riesgo 2       EC =   -6.67%
+   aversión al riesgo 4       EC =  -15.20%
+   aversión al riesgo 10      EC =  -24.41%
+   (media aritmética +5.00%; más aversión jala el EC hacia -30%)
+(2) Desborde: ventana con ln del rend. total -6 (-99.75%), AR 150
+   fórmula directa: OverflowError (math range error)
+   log-sum-exp: -99.75%
+(3) 142 meses sintéticos: ganancia de EC sobre 60/40 (puntos al año)
+   av. riesgo  w= 1.0%  w= 3.0%  w= 5.0%  w=10.0%  w=15.0%
+       0.5      +0.36    +1.06    +1.75    +3.44    +5.06
+         1      +0.35    +1.03    +1.70    +3.29    +4.77
+         2      +0.33    +0.98    +1.59    +2.98    +4.16
+         4      +0.30    +0.86    +1.35    +2.29    +2.80
+       6.5      +0.25    +0.68    +0.99    +1.28    +0.86
+        10      +0.17    +0.38    +0.40    -0.32    -2.09
+(4) Mejor peso en retrospectiva (cuadrícula 0-40%, paso 0.5%)
+   aversión  0.5: w* = 40.0%  (EC +22.19%, vs 0% +12.03 pts)
+   aversión    1: w* = 40.0%  (EC +20.26%, vs 0% +10.31 pts)
+   aversión    2: w* = 38.0%  (EC +16.21%, vs 0% +6.67 pts)
+   aversión    4: w* = 18.5%  (EC +11.65%, vs 0% +2.90 pts)
+   aversión  6.5: w* =  9.5%  (EC +9.11%, vs 0% +1.28 pts)
+   aversión   10: w* =  4.5%  (EC +7.06%, vs 0% +0.41 pts)
+(5) Fuera de muestra: elegir 0-15% con 60 meses, mantener 12
+   av. riesgo    2: elige  0.0  0.0  0.0 15.0 15.0 15.0 15.0
+        -> regla elegida  +5.38, fijo 5%  +3.26 (pts)
+   av. riesgo    4: elige  0.0  0.0  0.0 15.0 15.0 15.0 15.0
+        -> regla elegida  +5.30, fijo 5%  +3.21 (pts)
+   av. riesgo  6.5: elige  0.0  0.0  0.0 10.5 15.0 15.0 15.0
+        -> regla elegida  +4.40, fijo 5%  +3.15 (pts)
+   av. riesgo   10: elige  0.0  0.0  0.0  4.5 15.0 15.0 15.0
+        -> regla elegida  +3.06, fijo 5%  +3.04 (pts)
+(6) Veredictos: 300 remuestras, banda max-T de 30 celdas, vara ±0.25
+   c = 2.313, veredictos 0 de 30 celdas
+   (estimación [extremo inferior]; * = extremo inferior de 0.25 o más)
+    0.5 +0.36[ -0.12] +1.06[ -0.36] +1.75[ -0.63] +3.44[ -1.39] +5.06[ -2.27] 
+      1 +0.35[ -0.12] +1.03[ -0.38] +1.70[ -0.67] +3.29[ -1.51] +4.77[ -2.52] 
+      2 +0.33[ -0.13] +0.98[ -0.43] +1.59[ -0.77] +2.98[ -1.81] +4.16[ -3.11] 
+      4 +0.30[ -0.17] +0.86[ -0.57] +1.35[ -1.04] +2.29[ -2.57] +2.80[ -4.59] 
+    6.5 +0.25[ -0.24] +0.68[ -0.81] +0.99[ -1.50] +1.28[ -3.81] +0.86[ -6.94] 
+     10 +0.17[ -0.36] +0.38[ -1.24] +0.40[ -2.32] -0.32[ -5.93] -2.09[-10.73] 

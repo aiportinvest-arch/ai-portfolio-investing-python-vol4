@@ -1,0 +1,14 @@
+(a) three parts, mean block 6: lives short / median wealth without bitcoin
+part (months) stock mean  equal w0     equal w5      hist w5    wealth
+  0-46        +0.811%     0.19%        0.02%        0.00%      78.3
+ 47-93        +0.575%    77.39%       77.65%       39.65%      45.7
+ 94-141       +1.387%     0.00%        0.01%        0.00%     150.5
+
+(b) block 6, full sample, seed changed: equal w0 lives short
+  seed (43, 30, 0, 0): 9.43%
+  seed (43, 31, 0, 0): 9.19%
+  seed (43, 32, 0, 0): 9.55%
+  seed (43, 33, 0, 0): 9.10%
+  seed (43, 34, 0, 0): 9.68%
+  range over five seeds 9.10% to 9.68%
+elapsed 69 s

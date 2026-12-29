@@ -1,0 +1,10 @@
+1) tradicional 156.0 tipo Roth 136.0
+2) tasa bruta 6.00%
+3) Estados Unidos — 401(k)      hoy us  corregido us
+3) Corea — DC e IRP             hoy kr  corregido kr
+3) Washington DC — plan público hoy kr  corregido la
+3) Puerto Rico — IRA            hoy us  corregido la
+3) Uruguay — AFAP               hoy la  corregido la
+3) Colombia, Perú               hoy la  corregido la
+4) encabezado de tables[0] hoy: ['Fondo', 'Acciones, mínimo', 'Acciones, máximo']
+   sin la tabla de Chile: ['Lo que se comparó', 'Lo que dice la evidencia', 'La vara en que se apoya este veredicto']

@@ -1,0 +1,25 @@
+[1] Synthetic 142 months: lag-1 autocorrelation (mean of 200 paths)
+    constant vol : return +0.009, absolute -0.017 (absolute, path range -0.27~+0.23)
+    clustered vol: return -0.019, absolute +0.152 (absolute, path range -0.16~+0.60)
+
+[2] 11 periods, 10 adjacent pairs: how large by chance?
+    11 values shuffled: 95th pct 0.406, 97.5th pct 0.491
+    10 independent pairs (usual table): 97.5th pct 0.636
+
+[3] Synthetic walk-forward: 36-month min-variance weight, clipped 0-15%
+    decision month  36: window min-var  -2.84% -> chosen 0.00%
+    decision month  48: window min-var  -0.39% -> chosen 0.00%
+    decision month  60: window min-var  -2.70% -> chosen 0.00%
+    decision month  72: window min-var  -3.53% -> chosen 0.00%
+    decision month  84: window min-var  -4.75% -> chosen 0.00%
+    decision month  96: window min-var  -4.68% -> chosen 0.00%
+    decision month 108: window min-var  -7.10% -> chosen 0.00%
+    decision month 120: window min-var  -8.09% -> chosen 0.00%
+    decision month 132: window min-var  -7.15% -> chosen 0.00%
+    decisions clipped to 0: 9 / 9
+
+[4] Saved results of the main book
+    monthly autocorrelation BTC return +0.158 [-0.027, +0.343], BTC abs +0.071, ETH return +0.266, ETH abs +0.293 (all label 0)
+    rank persistence (volatility) 0.430, return -0.164 (10 pairs)
+    walk-forward: 0 in 9 of 10 decisions, largest weight 0.53%
+    out-of-sample Sharpe gap MV +0.007 [-0.028, +0.041], F5 +0.113 [-0.212, +0.438]

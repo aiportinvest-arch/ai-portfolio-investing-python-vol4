@@ -1,0 +1,13 @@
+case            c  w5_Q d          interval  lab≠0  nearest  margin  mean d
+main run    2.510  +0.235  [-0.076, +0.547]    0     w1_A  -0.111  +0.199
+cost 0.10%  2.510  +0.236  [-0.076, +0.547]    0     w1_A  -0.111  +0.200
+cost 0.50%  2.509  +0.233  [-0.078, +0.544]    0     w1_A  -0.111  +0.198
+block 12    2.491  +0.235  [-0.069, +0.540]    0     w3_A  -0.105  +0.199
+mean ctr    2.485  +0.235  [-0.073, +0.544]    0     w1_A  -0.110  +0.199
+margin = max(|d| - c*s - yardstick). 0 or more gives a verdict. mean d: 18 cells.
+  cost 0.10% vs 0.20%, M schedule, mean d change (6 weights): +0.0007
+  cost 0.10% vs 0.20%, Q schedule, mean d change (6 weights): +0.0005
+  cost 0.10% vs 0.20%, A schedule, mean d change (6 weights): +0.0003
+  cost 0.50% vs 0.20%, M schedule, mean d change (6 weights): -0.0022
+  cost 0.50% vs 0.20%, Q schedule, mean d change (6 weights): -0.0016
+  cost 0.50% vs 0.20%, A schedule, mean d change (6 weights): -0.0008
