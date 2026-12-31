@@ -1,0 +1,34 @@
+[1] Un mes a mano
+  en dólares +10%, precio local del $ +5% -> local +15.5%
+  en dólares -30%, precio local del $ +10% -> local -23.0%
+
+[2] Ejemplo de tres meses de la prueba del motor (latam8.tests)
+  cambio de tasa 0     -> brecha +0.0000
+  tasa +10% cada mes   -> brecha +0.0400  (depreciar parejo casi no suma varianza)
+
+[3] Volatilidad cambiaria x correlación (125 meses sintéticos, BTC 20%)
+     DE tasa     corr  simul.(pp)  aprox.(pp)  corr.real  aprox.(real)
+          1%     -0.3     -1.49        -0.96      -0.448        -1.54
+          1%     +0.0     -0.37        +0.09      -0.164        -0.48
+          1%     +0.3     +0.77        +1.12      +0.166        +0.61
+          3%     -0.3     -3.94        -2.38      -0.448        -4.14
+          3%     +0.0     -0.57        +0.78      -0.164        -0.96
+          3%     +0.3     +2.80        +3.79      +0.166        +2.25
+          8%     -0.3     -6.52        -2.83      -0.448        -7.51
+          8%     +0.0     +2.11        +5.34      -0.164        +0.72
+          8%     +0.3    +10.29       +12.69      +0.166        +8.56
+  Con correlación negativa la brecha puede ser chica o negativa.
+  Correlación con brecha 0 (aprox.): sf=3% -> rho = -0.075, sf=8% -> rho = -0.200
+
+[4] Cuatro países ficticios (sintéticos) + bootstrap(L=6, B=499) + max-T
+  valor crítico de la familia c = 2.515
+  AR:  +5.74 [ +0.94, +10.54]  s=1.91  etiqueta +0
+  BR:  -1.10 [ -4.16,  +1.97]  s=1.22  etiqueta +0
+  MX:  +0.23 [ -2.45,  +2.90]  s=1.06  etiqueta +0
+  CO:  -0.50 [ -3.93,  +2.93]  s=1.37  etiqueta +0
+
+[5] Resultados guardados del libro original (puntos por año)
+  AR: +10.75 [ -7.89, +29.39]  etiqueta +0
+  BR:  -0.79 [ -3.59,  +2.00]  etiqueta +0
+  MX:  +0.30 [ -2.43,  +3.04]  etiqueta +0
+  CO:  +0.20 [ -2.60,  +3.00]  etiqueta +0

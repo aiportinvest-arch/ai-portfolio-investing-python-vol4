@@ -1,0 +1,23 @@
+[Ej.1] Fechas pasadas y pendientes al 2026-11-01
+  2026-10-01 parte eFX en vigor, rige la 589: pasada
+  2026-10-30 primera fecha (reemplazada): pasada
+  2026-11-06 veto a proveedores no autorizados: faltan 5d
+
+[Ej.2] Sin la res. 589, ¿cuánto llevaría en vigor al 2026-11-01?
+  primera fecha 2026-10-30: 2 días en vigor (con la 589: faltan 5 días)
+
+[Ej.3] Leer src y alt sin importar el orden de atributos
+  <img alt="Fig 1" src="images/a.png"/>
+    sitio ('a.png', None)  corregido ('a.png', 'Fig 1')
+  <img src="images/a.png" alt="Fig 1"/>
+    sitio ('a.png', None)  corregido ('a.png', 'Fig 1')
+  <img src="images/a.png"/>
+    sitio ('a.png', None)  corregido ('a.png', '')
+
+[Ej.4] Clases 'Mostrar' del apéndice (patrones en español)
+  con ^     sin ^      frase
+  facts     facts      Tabla de hechos; sin prueba
+  notshown  notshown   No se mostró más allá de la vara en 4 de 4
+  facts     facts      Solo descripción (diez pares): la volatilidad persistió, el desempeño no
+  verdict   notshown   Mayor en la segunda mitad para ether–acciones; no se mostró más allá de la vara en los otros 3
+  verdict   notshown   Mayor volatilidad en 4 de 8 pesos (5% y más); no se mostró más allá de la vara por debajo de 5%

@@ -1,0 +1,16 @@
+[A] Does each chapter's last table have the 3-column ledger header?
+    ko: 36 chapters, 36 3-col ledgers, no table [], other last table []
+        first header cell: 1 wording
+        44 figures: captions read by the build 0, with alt 44
+    en: 33 chapters, 33 3-col ledgers, no table [], other last table []
+        first header cell: ['What was compared']
+        40 figures: captions read by the build 0, with alt 40
+    es: 33 chapters, 33 3-col ledgers, no table [], other last table []
+        first header cell: ['Lo que se comparó', 'Qué se comparó']
+        40 figures: captions read by the build 0, with alt 40
+
+[B] Dates in the country table still ahead of a reference date
+    reference 2026-10-08: 2 dates left ['2026-10-30', '2026-11-06']
+    reference 2026-10-31: 1 dates left ['2026-11-06']
+    reference 2026-11-07: 0 dates left []
+    reference 2026-12-19: 0 dates left []

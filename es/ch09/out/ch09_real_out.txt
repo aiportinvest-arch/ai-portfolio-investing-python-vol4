@@ -1,0 +1,21 @@
+Muestra S1_BTC: 2014-09 a 2026-06, 142 meses.
+20,000 trayectorias x 120 meses
+Escenario mediana    pct. 5    riqueza med.  p5  dif. máx.
+E1          1.0000    1.0000      3.173     1.789   0.0e+00
+E2          1.0007    1.0007      3.175     1.791   0.0e+00
+D1          0.9983    0.9974      3.167     1.787   0.0e+00
+D2          0.9982    0.9966      3.155     1.783   0.0e+00
+D3          0.9981    0.9629      3.148     1.777   0.0e+00
+D4          0.9981    0.9276      3.126     1.762   0.0e+00
+D2 según fallas (0.5% al año):
+  0x  tray. 95.17%  mediana 0.9983  mín. 0.9957
+  1x  tray.  4.71%  mediana 0.9464  mín. 0.8420
+  2x  tray.  0.11%  mediana 0.8842  mín. 0.8328
+D4 según fallas (2% al año):
+  0x  tray. 81.86%  mediana 0.9983  mín. 0.9957
+  1x  tray. 16.39%  mediana 0.9458  mín. 0.8420
+  2x  tray.  1.62%  mediana 0.8931  mín. 0.8070
+  3x  tray.  0.11%  mediana 0.8495  mín. 0.7891
+D4, razón bajo 0.95: 11.94%, bajo 0.90: 1.94%
+Medianas de D3 y D4 iguales: True
+Tiempo 2.7 s

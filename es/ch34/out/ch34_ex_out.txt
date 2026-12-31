@@ -1,0 +1,10 @@
+[1] computa KRW 8,000,000, crédito al 15% KRW 1,200,000,
+    al 12% KRW 960,000
+[2] ingreso  0%: retiro bruto mensual 0.3422, saldo a los 30 años   0.00,
+    primer mes con faltante 233
+[2] ingreso 50%: retiro bruto mensual 0.1711, saldo a los 30 años  18.40,
+    primer mes con faltante None
+[2] ingreso 80%: retiro bruto mensual 0.0684, saldo a los 30 años  55.36,
+    primer mes con faltante None
+[3] deducción KRW 2,500,000: impuesto en 10 años KRW 16,500,000
+[3] deducción KRW 50,000,000: impuesto en 10 años KRW 0

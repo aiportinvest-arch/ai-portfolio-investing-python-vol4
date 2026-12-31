@@ -1,0 +1,15 @@
+1) gross is 1/(1-tax) times; how many times is the chance (no bitcoin)
+   tax 10%: gross x1.111, chance 1.7% → 4.1% (x2.4)
+   tax 22%: gross x1.282, chance 1.7% → 11.0% (x6.3)
+   tax 32%: gross x1.471, chance 1.7% → 24.6% (x14.2)
+2) same tax cells: what 10% bitcoin changes (pp, 10% cell minus none)
+   tax          0%    5%   10%   15%   22%   25%   30%   32%   35%   40%
+   history    -1.5  -2.3  -3.6  -5.4  -9.7 -12.4 -18.5 -21.4 -26.7 -37.6
+   equal_mean +7.1  +8.2  +9.3 +10.3 +11.3 +11.4 +10.6  +9.8  +7.7  +3.3
+3) synthetic data, 1,000 people, 22%: traditional and a Roth with the same net spending
+   history      0%: traditional  2.3%  Roth  2.3%  (tax-0 cell 0.3%)
+   history     10%: traditional  0.0%  Roth  0.0%  (tax-0 cell 0.0%)
+   equal_mean   0%: traditional  2.3%  Roth  2.3%  (tax-0 cell 0.3%)
+   equal_mean  10%: traditional  3.1%  Roth  3.1%  (tax-0 cell 0.1%)
+4) no bitcoin: tax rate where the chance passes 20% (linear interpolation)
+   between 25% (14.1%) and 30% (21.1%), about 29.2%

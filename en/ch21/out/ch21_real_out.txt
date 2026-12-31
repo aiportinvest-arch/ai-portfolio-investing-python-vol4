@@ -1,0 +1,38 @@
+lines taken from build_digitallab.py: [(109, 115), (189, 189), (190, 190)]
+
+[ko] tables: ch21 5, ch22 3, ch23 2
+  rows per region: {'us': 2, 'kr': 1, 'la': 4}
+
+[en] tables: ch21 5, ch22 3, ch23 2
+  ch21 tables[0]: If your question is | Read | Kind of evidence
+  ch21 tables[1]: System | Tax treatment | Who picks the investmen
+  ch22 tables[0]: Rule | Value | Source (read 2026-10-10)
+  ch23 tables[0]: Fund | Equities, minimum | Equities, maximum
+    United States — 401(k) → us
+    United States — IRA → us
+    Korea — DC and IRP → kr
+    Chile — AFP → la
+    Mexico — Afore → la
+    Colombia, Peru → la
+    Brazil — closed pension entities → la
+  rows per region: {'us': 2, 'kr': 1, 'la': 4}
+
+[es] tables: ch21 5, ch22 3, ch23 2
+  ch21 tables[0]: Si su pregunta es | Lea | Tipo de evidencia
+  ch21 tables[1]: Sistema | Tratamiento tributario | Quién escoge 
+  ch22 tables[0]: Regla | Valor | Fuente (leída el 2026-10-10)
+  ch23 tables[0]: Fondo | Acciones, mínimo | Acciones, máximo
+    Estados Unidos — 401(k) → us
+    Estados Unidos — IRA → us
+    Corea — DC e IRP → kr
+    Chile — AFP → la
+    México — Afore → la
+    Colombia, Perú → la
+    Brasil — entidades cerradas de pensiones → la
+  rows per region: {'us': 2, 'kr': 1, 'la': 4}
+
+compare with captured screen text (English):
+  chip all: screen 7 rows, pattern 7 rows, same True
+  chip us: screen 2 rows, pattern 2 rows, same True
+  chip kr: screen 1 rows, pattern 1 rows, same True
+  chip la: screen 4 rows, pattern 4 rows, same True

@@ -1,0 +1,18 @@
+(a) Exceso de equilibrio (puntos al año): fórmula y cálculo de EC
+    observado 55.9 pts, fórmula = g(rho*sb*sP - sP^2)
+    aversión   fórmula EC w=1%   EC w=5%   EC w=10%
+         2   +2.41     -6.43     -3.95     -0.93
+         4   +4.82     +2.77     +8.27    +14.75
+       6.5   +7.84    +16.76    +25.80    +35.87
+        10  +12.06    +40.14    +52.57    +64.95
+(b) Mitades: vol., corr. y equilibrio con aversión al riesgo 4
+    1.ª mitad 2014-09~2020-07: σP  8.15% σb  79.9% ρ +0.220 -> barra  +3.08, visto   74.3
+    2.ª mitad 2020-08~2026-06: σP 10.45% σb  63.1% ρ +0.418 -> barra  +6.66, visto   37.5
+    completa 2014-09~2026-06: σP  9.34% σb  71.9% ρ +0.309 -> barra  +4.82, visto   55.9
+(c) Rango bootstrap 95% del exceso observado por bloque (1999)
+    L=   1: [ 15.2,   95.7], sobre barra av. 4:  99.2%
+    L=   3: [  9.3,  103.9], sobre barra av. 4:  98.6%
+    L=   6: [  6.6,  108.8], sobre barra av. 4:  98.2%
+    L=  12: [  9.5,  107.9], sobre barra av. 4:  98.5%
+    L=  24: [ 13.3,  105.4], sobre barra av. 4:  99.2%
+tiempo 1 s

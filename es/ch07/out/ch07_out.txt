@@ -1,0 +1,12 @@
+p \ pérd.         3%      10%      30%      90%
+   0.5%     0.015%   0.050%   0.150%   0.450%
+   2.0%     0.060%   0.200%   0.600%   1.800%
+   5.0%     0.150%   0.500%   1.500%   4.500%
+Celdas sobre las letras (3.81%): 1; peor celda 4.5% (118% de las letras)
+Prob. de equilibrio p* = letras / pérdida: pérdida 3% -> 126.9%, pérdida 10% -> 38.1%, pérdida 30% -> 12.7%, pérdida 90% -> 4.2%
+US$10,000, prob. 2%, pérdida 10%: pérdida esperada US$20 al año,
+  pérdida en un año de ruptura US$1000, interés de letras US$381
+p 2.0% L 10%: 10 años sin ruptura 81.7% (sim. 82.1%),
+  pérdida media 1.95%, pérdida del 1% peor 19%
+p 0.2% L 100%: 10 años sin ruptura 98.0% (sim. 98.0%),
+  pérdida media 2.04%, pérdida del 1% peor 100%

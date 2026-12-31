@@ -1,0 +1,17 @@
+[Ej.1] rendimiento en dólares +20%, precio local del dólar +30%
+  rend. local = +56.0%, suma simple = +50.0%, producto = +6.0%
+  aprox.: DE mensual BTC 0.211, DE tasa 0.04, corr +0.00 -> brecha +1.30pp
+  aprox.: DE mensual BTC 0.211, DE tasa 0.04, corr -0.15 -> brecha -0.77pp
+
+[Ej.2] revolver las tasas para cortar la dependencia (1,000 veces)
+  AR: real +13.96   media revuelta +15.86  (5%~95%: +6.58 ~ +29.31)
+  BR: real  +0.30   media revuelta  +1.76  (5%~95%: -0.83 ~ +4.47)
+  MX: real  +0.20   media revuelta  +1.18  (5%~95%: -0.99 ~ +3.70)
+  CO: real  -0.79   media revuelta  +1.32  (5%~95%: -0.96 ~ +3.66)
+
+[Ej.3] una línea que verifica el orden de las columnas
+  assert list(df.columns[1:]) == COUNTRIES -> falla: ['AR', 'CO', 'BR', 'MX'] vs ['AR', 'BR', 'MX', 'CO']
+
+[Ej.4] estimación que Argentina necesita para un veredicto (c*s fijo)
+  libro original: semiancho 18.64pp -> requiere 20.64pp, real 10.75pp
+  corregida: semiancho 25.77pp -> requiere 27.77pp, real 13.96pp

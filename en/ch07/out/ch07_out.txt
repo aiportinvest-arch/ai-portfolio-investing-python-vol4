@@ -1,0 +1,9 @@
+p \ loss          3%      10%      30%      90%
+   0.5%     0.015%   0.050%   0.150%   0.450%
+   2.0%     0.060%   0.200%   0.600%   1.800%
+   5.0%     0.150%   0.500%   1.500%   4.500%
+Cells above the T-bill 3.81%: 1; worst cell 4.5% (118% of the T-bill)
+Break-even chance p* = T-bill / loss: loss 3% -> 126.9%, loss 10% -> 38.1%, loss 30% -> 12.7%, loss 90% -> 4.2%
+USD 10,000, 2% chance, 10% loss: expected loss 20 USD a year, loss in a break year 1000 USD, T-bill income 381 USD
+p 2.0% L 10%: 10 yrs no break 81.7% (sim. 82.1%), mean loss 1.95%, worst 1% loss 19%
+p 0.2% L 100%: 10 yrs no break 98.0% (sim. 98.0%), mean loss 2.04%, worst 1% loss 100%

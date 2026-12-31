@@ -1,0 +1,47 @@
+31.1 Los mismos 100 antes de impuestos, duplicados
+  12% al retirar: tradicional 176.0, Roth 156.0, sujeta 144.30
+  22% al retirar: tradicional 156.0, Roth 156.0, sujeta 144.30
+  32% al retirar: tradicional 136.0, Roth 156.0, sujeta 144.30
+  sujeta = 156 - ganancia 78 x 15% = 156 - 11.70 = 144.30
+  sujeta del capítulo 21 (22% de la ganancia): 156 - 78 x 22%
+  = 138.84
+
+31.2 Duplicada / a la mitad (la tradicional paga 22% al retirar)
+  x2.0: tradicional 156.00, Roth 156.00, sujeta 144.30,
+        sujeta + deducción de pérdida 144.30
+  x0.5: tradicional 39.00, Roth 39.00, sujeta 39.00,
+        sujeta + deducción de pérdida 44.85
+
+Más múltiplos (tradicional 22% al salir, sujeta 15% de la ganancia):
+  múltiplo  trad.    Roth   sujeta  suj+ded  sujeta-Roth
+    0.25    19.50   19.50    19.50    28.27      0.00
+     0.5    39.00   39.00    39.00    44.85      0.00
+     0.8    62.40   62.40    62.40    64.74      0.00
+     1.0    78.00   78.00    78.00    78.00      0.00
+    1.25    97.50   97.50    94.58    94.58     -2.92
+     2.0   156.00  156.00   144.30   144.30    -11.70
+     4.0   312.00  312.00   276.90   276.90    -35.10
+    10.0   780.00  780.00   674.70   674.70   -105.30
+  La sujeta deja 0.15 x 78 x (g-1) menos que la Roth cuando g>1
+
+Más tasas de retiro (duplicada): tradicional - Roth
+     0%:   +44.0
+    10%:   +24.0
+    15%:   +14.0
+    22%:    +0.0
+    30%:   -16.0
+    40%:   -36.0
+  Las dos son iguales con una tasa de retiro de 22%, la pagada al
+  aportar (con cualquier múltiplo)
+
+31.3 Ejemplo coreano (solo impuesto nacional: crédito de 15% e impuesto
+     de 5% sobre la pensión, capítulo 34)
+  aporte 9,000,000, crédito tributario 1,350,000, costo neto 7,650,000
+  duplicado 18,000,000, impuesto nacional 5% 900,000, queda 17,100,000
+  2.24 veces el costo neto
+  (duplicado fuera de la cuenta: 2.00 veces, antes de ese impuesto)
+  impuesto 5% (menos de 70): queda 17,100,000, 2.235 veces
+  impuesto 4% (70 a menos de 80): queda 17,280,000, 2.259 veces
+  impuesto 3% (80 o más): queda 17,460,000, 2.282 veces
+  crédito de 12% (otro tramo de ingreso): costo neto 7,920,000,
+  2.159 veces

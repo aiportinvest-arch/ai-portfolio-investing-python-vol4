@@ -1,0 +1,23 @@
+[Ex.1] Dates past and still ahead on 2026-11-01
+  2026-10-01 eFX part in force, 589 takes effect: past
+  2026-10-30 first ban date (replaced): past
+  2026-11-06 ban on unauthorised providers: 5d left
+
+[Ex.2] Without res. 589, how long in force on 2026-11-01?
+  first date 2026-10-30: 2 days in force (under 589: 5 days left)
+
+[Ex.3] Read src and alt whatever the attribute order
+  <img alt="Fig 1" src="images/a.png"/>
+    build ('a.png', None)  fixed ('a.png', 'Fig 1')
+  <img src="images/a.png" alt="Fig 1"/>
+    build ('a.png', None)  fixed ('a.png', 'Fig 1')
+  <img src="images/a.png"/>
+    build ('a.png', None)  fixed ('a.png', '')
+
+[Ex.4] The appendix 'Show' classes (English patterns)
+  with ^    without ^  sentence
+  facts     facts      Fact table; no test
+  notshown  notshown   Not shown beyond the yardstick in 4 of 4
+  facts     facts      Description only (ten pairs): volatility persisted, performance did not
+  verdict   notshown   Higher in the second half for ether–stocks; not shown beyond the yardstick in the other 3
+  verdict   notshown   Higher volatility at 4 of 8 weights (5% and above); not shown beyond the yardstick below 5%

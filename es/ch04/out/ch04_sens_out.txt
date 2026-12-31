@@ -1,0 +1,11 @@
+caso              c   et excl0     intervalo M_w5     intervalo M_w3
+principal     3.379    0     2   [-0.144, -0.003]   [-0.114, -0.001]
+    margen hasta la vara (mejor celda): -0.047
+costo 0.10%   3.377    0     2   [-0.144, -0.003]   [-0.114, -0.001]
+    margen hasta la vara (mejor celda): -0.047
+    regla mensual, d con seis pesos: -0.029 -0.045 -0.057 -0.073 -0.082 -0.083
+costo 0.50%   3.373    0     3   [-0.144, -0.004]   [-0.114, -0.002]
+    margen hasta la vara (mejor celda): -0.046
+    regla mensual, d con seis pesos: -0.029 -0.045 -0.058 -0.074 -0.083 -0.084
+bloque 12     3.350    0     2   [-0.145, -0.003]   [-0.116, +0.001]
+    margen hasta la vara (mejor celda): -0.047

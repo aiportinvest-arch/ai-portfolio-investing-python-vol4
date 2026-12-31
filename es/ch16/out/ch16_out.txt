@@ -1,0 +1,25 @@
+[1] 142 meses sintéticos: autocorrelación de orden 1 (media de 200)
+    vol constante: rend. +0.009, absoluto -0.017 (absoluto, rango -0.27~+0.23)
+    vol agrupada : rend. -0.019, absoluto +0.152 (absoluto, rango -0.16~+0.60)
+
+[2] 11 periodos, 10 pares vecinos: ¿cuánto sale por azar?
+    11 valores revueltos: pct 95 0.406, pct 97.5 0.491
+    10 pares independientes (tabla usual): pct 97.5 0.636
+
+[3] Walk-forward sintético: peso de mínima varianza 36 m, 0-15%
+    mes de decisión  36: mín. var.  -2.84% -> elegido 0.00%
+    mes de decisión  48: mín. var.  -0.39% -> elegido 0.00%
+    mes de decisión  60: mín. var.  -2.70% -> elegido 0.00%
+    mes de decisión  72: mín. var.  -3.53% -> elegido 0.00%
+    mes de decisión  84: mín. var.  -4.75% -> elegido 0.00%
+    mes de decisión  96: mín. var.  -4.68% -> elegido 0.00%
+    mes de decisión 108: mín. var.  -7.10% -> elegido 0.00%
+    mes de decisión 120: mín. var.  -8.09% -> elegido 0.00%
+    mes de decisión 132: mín. var.  -7.15% -> elegido 0.00%
+    decisiones recortadas a 0: 9 / 9
+
+[4] Resultados guardados del libro original
+    autocorrelación mensual: rend. BTC +0.158 [-0.027, +0.343], BTC abs +0.071, rend. ETH +0.266, ETH abs +0.293 (etiqueta 0)
+    persistencia de rangos (volatilidad) 0.430, rend. -0.164 (10 pares)
+    walk-forward: 0 en 9 de 10 decisiones, mayor peso 0.53%
+    brecha de Sharpe fuera de muestra MV +0.007 [-0.028, +0.041], F5 +0.113 [-0.212, +0.438]

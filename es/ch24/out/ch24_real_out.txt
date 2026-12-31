@@ -1,0 +1,38 @@
+20000 trayectorias x 720 meses, 2 escenarios x 8 pesos, 75 s
+mayor diferencia con lo guardado (X_accounts.json): 0.00e+00
+imp. 0 y mediana al jubilarse = V8_retire.json del capítulo 18: True
+
+prob. de quedarse sin dinero (%), imp. 0 / 10 / 22 / 32
+  history     0.0%    1.7   4.1  11.0  24.6   mediana al jubilarse   80.1
+  history     1.0%    1.1   2.8   7.8  18.3   mediana al jubilarse   89.1
+  history     2.0%    0.8   2.1   5.8  13.7   mediana al jubilarse   98.9
+  history     3.0%    0.6   1.5   4.5  10.4   mediana al jubilarse  109.9
+  history     5.0%    0.4   0.9   2.8   6.7   mediana al jubilarse  135.8
+  history     7.5%    0.3   0.6   1.8   4.5   mediana al jubilarse  178.1
+  history    10.0%    0.2   0.5   1.3   3.2   mediana al jubilarse  233.7
+  history    15.0%    0.2   0.4   1.0   2.2   mediana al jubilarse  406.5
+  equal_mean  0.0%    1.7   4.1  11.0  24.6   mediana al jubilarse   80.1
+  equal_mean  1.0%    2.0   4.6  11.5  25.1   mediana al jubilarse   80.9
+  equal_mean  2.0%    2.5   5.2  12.2  25.8   mediana al jubilarse   81.3
+  equal_mean  3.0%    3.0   5.7  13.2  26.6   mediana al jubilarse   81.6
+  equal_mean  5.0%    4.1   7.4  15.5  28.6   mediana al jubilarse   82.3
+  equal_mean  7.5%    6.2  10.1  18.8  31.4   mediana al jubilarse   82.7
+  equal_mean 10.0%    8.8  13.4  22.3  34.4   mediana al jubilarse   82.8
+  equal_mean 15.0%   15.2  20.5  29.6  40.2   mediana al jubilarse   82.2
+
+regla de años restantes: gasto del año más bajo contra el primero (peor 10% / mediana)
+  history     0.0%  peor10% 86.4%  mediana 100.0%  bajo la mitad 0.02%
+  history     5.0%  peor10% 87.0%  mediana 100.0%  bajo la mitad 0.04%
+  history    10.0%  peor10% 85.7%  mediana 100.0%  bajo la mitad 0.10%
+  history    15.0%  peor10% 82.9%  mediana 100.0%  bajo la mitad 0.24%
+  equal_mean  0.0%  peor10% 86.4%  mediana 100.0%  bajo la mitad 0.02%
+  equal_mean  5.0%  peor10% 79.9%  mediana 100.0%  bajo la mitad 0.30%
+  equal_mean 10.0%  peor10% 70.0%  mediana 98.6%  bajo la mitad 1.88%
+  equal_mean 15.0%  peor10% 57.0%  mediana 92.6%  bajo la mitad 6.59%
+
+X_vh.json guardado: retiro neto 3, 4, 5%, prob. de quedarse sin dinero (%) con imp. 0/22
+  history     0.0%  3%  0.1/ 1.2  4%  1.7/11.0  5%  9.2/37.5
+  history    10.0%  3%  0.0/ 0.2  4%  0.2/ 1.3  5%  1.1/ 5.4
+  equal_mean  0.0%  3%  0.1/ 1.2  4%  1.7/11.0  5%  9.2/37.5
+  equal_mean 10.0%  3%  2.4/ 7.5  4%  8.8/22.3  5% 20.6/43.1
+  celdas de 4% = los valores recalculados arriba: True

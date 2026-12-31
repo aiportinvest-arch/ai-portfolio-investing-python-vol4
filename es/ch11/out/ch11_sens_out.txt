@@ -1,0 +1,37 @@
+(1) Plazo (pérdida 0, costo 0.5%)
+  6 meses  (n 108)
+    med.dep   -2.0%  estab>dep  51.9%  efec>dep  56.5%  dep<0  66.7%
+  12 meses  (n 102)
+    med.dep   -6.8%  estab>dep  54.9%  efec>dep  57.8%  dep<0  69.6%
+  24 meses  (n  90)
+    med.dep  -13.4%  estab>dep  60.0%  efec>dep  60.0%  dep<0  78.9%
+  36 meses  (n  78)
+    med.dep  -26.0%  estab>dep  65.4%  efec>dep  65.4%  dep<0  96.2%
+  48 meses  (n  66)
+    med.dep  -30.8%  estab>dep  77.3%  efec>dep  77.3%  dep<0 100.0%
+(2) Cuándo se aplica la tasa (12 meses, pérdida 0, costo 0.5%)
+  libro: tasa de fin de mes, mes siguiente  (n 102)
+    med.dep   -6.8%  estab>dep  54.9%  efec>dep  57.8%  dep<0  69.6%
+  cambio: el mismo mes  (n 102)
+    med.dep   -6.0%  estab>dep  52.0%  efec>dep  55.9%  dep<0  70.6%
+(3) Tasa de hogares = BADLAR − x pp (12 m, pérd. 0, costo 0.5%)
+  BADLAR − 0%p  (n 102)
+    med.dep   -6.8%  estab>dep  54.9%  efec>dep  57.8%  dep<0  69.6%
+  BADLAR − 2%p  (n 102)
+    med.dep   -8.6%  estab>dep  59.8%  efec>dep  64.7%  dep<0  74.5%
+  BADLAR − 5%p  (n 102)
+    med.dep  -11.2%  estab>dep  68.6%  efec>dep  72.5%  dep<0  81.4%
+  BADLAR − 10%p  (n 102)
+    med.dep  -15.5%  estab>dep  82.4%  efec>dep  84.3%  dep<0 100.0%
+(4) Con el primer mes de inicio, fin de 2016-12 (12 meses)
+  desde fin de 2017-01 (libro)  (n 102)
+    med.dep   -6.8%  estab>dep  54.9%  efec>dep  57.8%  dep<0  69.6%
+  desde fin de 2016-12  (n 103)
+    med.dep   -6.6%  estab>dep  54.4%  efec>dep  57.3%  dep<0  69.9%
+(5) Pérdida de paridad x costo (12 meses): proporción estab>dep
+       costo  0%    0.5%    1%     3%     5%
+  pérd.   0%   57.8   54.9   51.0   33.3   28.4
+  pérd.   2%   51.0   48.0   41.2   28.4   25.5
+  pérd.   5%   35.3   32.4   31.4   26.5   25.5
+  pérd.  10%   27.5   25.5   25.5   25.5   22.5
+  pérd.  20%   21.6   20.6   20.6   19.6   16.7

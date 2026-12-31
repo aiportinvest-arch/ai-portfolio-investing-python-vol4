@@ -48,7 +48,10 @@ def last_table(path):
     tabs, cur = [], []
     for line in open(path, encoding="utf-8").read().splitlines():
         if line.startswith("|"):
-            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            safe = re.sub(r"\{\{[^}]*\}\}",   # 자리 표시 안의 '|' 는 칸 경계가 아니다
+                          lambda m: m.group(0).replace("|", "\0"), line)
+            cells = [c.strip().replace("\0", "|")
+                     for c in safe.strip().strip("|").split("|")]
             if not all(re.fullmatch(r":?-{3,}:?", c) for c in cells):
                 cells = [re.sub(r"\*\*|\*|`", "", c) for c in cells]
                 cells = [re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", c)

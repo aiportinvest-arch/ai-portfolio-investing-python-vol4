@@ -1,0 +1,24 @@
+(1) Holding period (loss 0, cost 0.5%)
+  6 months                           n 108  dep med   -2.0%  stable>dep  51.9%  cash>dep  56.5%  dep<0  66.7%
+  12 months                          n 102  dep med   -6.8%  stable>dep  54.9%  cash>dep  57.8%  dep<0  69.6%
+  24 months                          n  90  dep med  -13.4%  stable>dep  60.0%  cash>dep  60.0%  dep<0  78.9%
+  36 months                          n  78  dep med  -26.0%  stable>dep  65.4%  cash>dep  65.4%  dep<0  96.2%
+  48 months                          n  66  dep med  -30.8%  stable>dep  77.3%  cash>dep  77.3%  dep<0 100.0%
+(2) When the deposit rate applies (12 months, loss 0, cost 0.5%)
+  book: month-end rate, next month   n 102  dep med   -6.8%  stable>dep  54.9%  cash>dep  57.8%  dep<0  69.6%
+  changed: same month                n 102  dep med   -6.0%  stable>dep  52.0%  cash>dep  55.9%  dep<0  70.6%
+(3) Household rate = BADLAR − x pp (12 months, loss 0, cost 0.5%)
+  BADLAR − 0%p                       n 102  dep med   -6.8%  stable>dep  54.9%  cash>dep  57.8%  dep<0  69.6%
+  BADLAR − 2%p                       n 102  dep med   -8.6%  stable>dep  59.8%  cash>dep  64.7%  dep<0  74.5%
+  BADLAR − 5%p                       n 102  dep med  -11.2%  stable>dep  68.6%  cash>dep  72.5%  dep<0  81.4%
+  BADLAR − 10%p                      n 102  dep med  -15.5%  stable>dep  82.4%  cash>dep  84.3%  dep<0 100.0%
+(4) Including the first start month, end of 2016-12 (12 months)
+  from end of 2017-01 (book)         n 102  dep med   -6.8%  stable>dep  54.9%  cash>dep  57.8%  dep<0  69.6%
+  from end of 2016-12                n 103  dep med   -6.6%  stable>dep  54.4%  cash>dep  57.3%  dep<0  69.9%
+(5) Peg loss x access cost grid (12 months): stable>deposit share
+        cost  0%    0.5%    1%     3%     5%
+  loss    0%   57.8   54.9   51.0   33.3   28.4
+  loss    2%   51.0   48.0   41.2   28.4   25.5
+  loss    5%   35.3   32.4   31.4   26.5   25.5
+  loss   10%   27.5   25.5   25.5   25.5   22.5
+  loss   20%   21.6   20.6   20.6   19.6   16.7

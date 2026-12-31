@@ -1,0 +1,53 @@
+1) Chapter groups of the appendix tab (build_digitallab.py:35-38):
+   risk    chapters 2, 3, 5, 15
+   last    chapters 16, 17, 19, 20
+   rules   chapters 4, 6, 7, 8, 9, 10
+   latam   chapters 11, 12, 13, 14, 23
+   accts   chapters 18, 21, 22, 24, 25
+   spend   chapters 26–29
+   law     chapters 30–31
+   limits  chapters 1, 32, 33
+   korea   (no chapter here: dropped)
+
+2) Chapter 21, second table (header 'System', 7 rows):
+   country of each row
+   United States — 401(k)             -> us
+   United States — IRA                -> us
+   Korea — DC and IRP                 -> kr
+   Chile — AFP                        -> la
+   Mexico — Afore                     -> la
+   Colombia, Peru                     -> la
+   Brazil — closed pension entities   -> la
+   Rows per chip: {'us': 2, 'kr': 1, 'la': 4}
+
+3) Chapter 30 matrix (5 gates x 5 accounts)
+   reduced by keyword rules:
+   United States 401(k)
+     auto open / depends / not surveyed / open / open
+     hit  Open / Depends / not surveyed / Deferred / scenario
+     differs from hand reading at gate(s) [3] (hand: depends)
+   United States IRA
+     auto not named / depends / not surveyed / open / open
+     hit  No bar found / Depends / Same (as left) / Same (as left) / Same (as left)
+     differs from hand reading at gate(s) [1, 3] (hand: open, depends)
+   Korea DC, IRP
+     auto not named / depends / not named / open / not surveyed
+     hit  Not named / Depends / fund found / Credit / Not computed
+   Chile AFP, Mexico Afore
+     auto not named / closed / n/a / open / not surveyed
+     hit  Not named / no asset choice / — / Deferred / Not computed
+   Brazil closed entities
+     auto closed / n/a / n/a / open / n/a
+     hit  Closed / — / — / Deferred / —
+   Cells differing from the hand reading: 3 of 25
+
+4) Tables per chapter and the table the appendix card carries
+   (the last one):
+   Chapter 29: 2 tables; card table header:
+       What was compared | What the evidence says | The yardstick this verdict relies on
+   Chapter 30: 2 tables; card table header:
+       What was compared | What the evidence says | The yardstick this verdict relies on
+   Chapter 31: 4 tables; card table header:
+       What was compared | What the evidence says | The yardstick this verdict relies on
+   Chapter 32: 2 tables; card table header:
+       What was compared | What the evidence says | The yardstick this verdict relies on

@@ -1,0 +1,17 @@
+Ej 1) Si los criptoactivos entran en la lista del decreto de Corea
+  primer alto / cadena: 2. Menú del plan o proveedor / cerrada
+  y además un fondo al contado en Corea: 2. Menú del plan o proveedor / desconocida
+
+Ej 2) Puertas que deben cambiar para que EE. UU. 401(k) quede abierta
+  2: ['2. Menú del plan o proveedor', '3. Producto y custodia']
+
+Ej 3) Cuentas donde el primer alto y la cadena difieren
+      ('no nombrado' = desconocida)
+  Chile, México: primer alto desconocida, cadena cerrada
+
+Ej 4) A dónde mandan los botones de país las filas nuevas
+  Japón — iDeCo                -> la
+  Hong Kong — MPF              -> la
+  Corea — IRP                  -> kr
+  Estados Unidos — 403(b)      -> us
+  Corea — ISA                  -> kr

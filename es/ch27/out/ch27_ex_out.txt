@@ -1,0 +1,7 @@
+Ej 1  faltante año uno 0.0033 (a mano S − 0.04×80 = 0.0033)
+      total 30 años 39.61, saldo que queda 23.51
+Ej 2  saldo 4.44e-16, cuenta como sin dinero (<=1e-12) True
+      faltante total 16.10 (a mano 30 × (S − 80/30) = 16.10)
+Ej 3  imp. 22%: primer mes sin pago 358, saldo final 0.00e+00
+Ej 4  gasto anual ÷ S: 1.00 1.00 1.00 1.00 1.00 0.90 0.90 0.81 0.81 0.73 0.73 0.66 ...
+      años con recorte [5, 7, 9, 11, 14], saldo final 11.79

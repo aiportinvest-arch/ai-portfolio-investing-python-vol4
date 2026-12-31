@@ -36,13 +36,20 @@ for line in read("ch24_sens_out.txt"):
         ruin[(m.group(2), float(m.group(3)))].update(
             zip((0.05, 0.15, 0.25, 0.30, 0.35, 0.40), v))
 
+# ratios use the unrounded values (Chapter 18 stored output, two decimals)
+P18 = next(p for p in (HERE / "ch18_real_out.txt", HERE.parent / "ch18" / "out" / "ch18_real_out.txt",
+                       HERE.parent / "ch18" / "ch18_real_out.txt") if p.exists())
+m = re.search(r"history\s+0\.0%\s+([\d.]+)\s+([\d.]+)\s+([\d.]+)\s+([\d.]+)",
+              P18.read_text(encoding="utf-8"))
+raw = dict(zip((0.0, 0.10, 0.22, 0.32), map(float, m.groups())))
+
 print("1) gross is 1/(1-tax) times; how many times is the chance"
       " (no bitcoin)")
 for t in (0.10, 0.22, 0.32):
     r0 = ruin[("history", 0.0)]
     print(f"   tax {t:.0%}: gross x{1 / (1 - t):.3f}, chance"
           f" {r0[0.0]:.1f}% → {r0[t]:.1f}%"
-          f" (x{r0[t] / r0[0.0]:.1f})")
+          f" (x{raw[t] / raw[0.0]:.1f})")
 
 print("2) same tax cells: what 10% bitcoin changes"
       " (pp, 10% cell minus none)")

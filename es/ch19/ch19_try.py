@@ -9,6 +9,9 @@ con desplomes), no datos de mercado.
 """
 import math
 import random
+import sys
+
+sys.stdout.reconfigure(encoding="utf-8")
 
 SP, SB, RHO = 0.09339815541657717, 0.7191454747022523, 0.3094349586643589
 GAP_OBS = 0.5591535507041989

@@ -1,0 +1,18 @@
+[1] Q3 w5: d=2.0936, c=2.4411, s=0.5616
+    -> lo = d - c*s = 0.7227, vara 0.5
+    lo >= vara ? True (etiqueta guardada 1);
+    el veredicto desaparece sobre el múltiplo 1.445
+    w0p5  múlt. 2.63 [1.58, 3.68]  lo-2=-0.424  etiq. 0  etiq. S2 0
+    w1    múlt. 2.86 [1.82, 3.89]  lo-2=-0.175  etiq. 0  etiq. S2 0
+    w2    múlt. 3.27 [2.18, 4.35]  lo-2=+0.182  etiq. 0  etiq. S2 0
+    w3    múlt. 3.61 [2.41, 4.80]  lo-2=+0.415  etiq. 0  etiq. S2 0
+    w5    múlt. 4.09 [2.72, 5.46]  lo-2=+0.723  etiq. 1  etiq. S2 1
+    w7p5  múlt. 4.38 [2.99, 5.77]  lo-2=+0.986  etiq. 1  etiq. S2 1
+    w10   múlt. 4.41 [3.15, 5.67]  lo-2=+1.148  etiq. 1  etiq. S2 1
+    w15   múlt. 4.10 [3.20, 4.99]  lo-2=+1.202  etiq. 1  etiq. S2 1
+[2] celdas azules en grupos de dos muestras (Q2a, Q2b, Q3, Q4):
+    por defecto 4, con S2 4
+[3] 32/270 = 11.85%, 32/282 = 11.35%
+[4] márgenes de los 23 veredictos de V6: mínimo 0.00004, mediana 0.00282,
+    máximo 0.01135 (vara 0.0025)
+    celdas con margen menor que 10% de la vara (0.00025): 3

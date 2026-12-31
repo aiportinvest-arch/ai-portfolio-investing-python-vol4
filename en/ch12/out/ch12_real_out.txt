@@ -1,0 +1,71 @@
+Copied rules against the site code
+  build_digitallab.py: not shown True, facts True, groups True
+Chapter-end (last) table: heading and row types
+  Ch  1: 'Verdict table', rows 1: verdict
+  Ch  2: 'Verdict table', rows 2: notshown notshown
+  Ch  3: 'Verdict table', rows 1: verdict
+  Ch  4: 'Verdict table', rows 1: notshown
+  Ch  5: 'Verdict table', rows 1: notshown
+  Ch  6: 'Verdict table', rows 2: notshown notshown
+  Ch  7: 'What this comparison shows', rows 1: facts
+  Ch  8: 'What this comparison shows', rows 1: facts
+  Ch  9: 'What this comparison shows', rows 1: facts
+  Ch 10: 'Verdict table', rows 1: notshown
+  Ch 11: 'What this comparison shows', rows 1: facts
+  Ch 12: 'What this comparison shows', rows 1: facts
+  Ch 13: 'Verdict table', rows 1: notshown
+  Ch 14: 'What this comparison shows', rows 1: facts
+  Ch 15: 'What this comparison shows', rows 3: notshown verdict verdict
+  Ch 16: 'What this comparison shows', rows 3: notshown facts notshown
+  Ch 17: 'What this comparison shows', rows 2: verdict notshown
+  Ch 18: 'What this comparison shows', rows 1: facts
+  Ch 19: 'What this comparison shows', rows 2: facts notshown
+  Ch 20: 'What this comparison shows', rows 1: facts
+  Ch 21: 'What this comparison shows', rows 1: facts
+  Ch 22: 'What this comparison shows', rows 1: facts
+  Ch 23: 'What this comparison shows', rows 1: facts
+  Ch 24: 'What this comparison shows', rows 1: facts
+  Ch 25: 'What this comparison shows', rows 1: facts
+  Ch 26: 'What this comparison shows', rows 1: facts
+  Ch 27: 'What this comparison shows', rows 1: facts
+  Ch 28: 'What this comparison shows', rows 1: facts
+  Ch 29: 'What this comparison shows', rows 1: facts
+  Ch 30: 'What this comparison shows', rows 1: facts
+  Ch 31: 'What this comparison shows', rows 1: facts
+  Ch 32: 'What this comparison shows', rows 1: facts
+  Ch 33: 'What this comparison shows', rows 1: verdict
+Rows by group (verdict / not shown / facts) and cards left empty
+  risk     3 /  4 /  0   empty 2/4 [2, 5]
+  last     1 /  4 /  3   empty 3/4 [16, 19, 20]
+  rules    0 /  4 /  3   empty 6/6 [4, 6, 7, 8, 9, 10]
+  latam    0 /  1 /  4   empty 5/5 [11, 12, 13, 14, 23]
+  accts    0 /  0 /  5   empty 5/5 [18, 21, 22, 24, 25]
+  spend    0 /  0 /  4   empty 4/4 [26, 27, 28, 29]
+  law      0 /  0 /  2   empty 2/2 [30, 31]
+  limits   2 /  0 /  1   empty 1/3 [32]
+  All 41 rows: verdict 6, not shown 13, facts 22
+Rows typed 'verdict' (anything no pattern catches)
+  Ch  1: Chapters 2 to 13 each answer one narrow question
+  Ch  3: More than twice its weight at 4 of 8 weights (5%, 7.5...
+  Ch 15: Higher in the second half for ether–stocks; not shown...
+  Ch 15: Higher volatility at 4 of 8 weights (5% and above); n...
+  Ch 17: Gain beyond the yardstick in 23 of 105 cells, all at ...
+  Ch 33: See 33.1 and 33.2
+Chapter 12 fact table: source kind of each item
+  not confirmed Bitcoin law
+  secondary     2025 amendment
+  primary       IMF programme
+  primary       Reviews
+  primary       Bitcoin conditions
+  secondary     Government bitcoin holdings
+  secondary     Use by the public, 2024 survey
+  secondary     Use by the public, earlier years
+  primary       Chivo wallet
+  primary       Macro outlook in the IMF release
+  Total: not confirmed 1, secondary 4, primary 5
+Chapter 12 source table: 4 rows, read on ['2026-10-08', '2026-10-09']
+Altered rules (verdict / not shown / facts, empty cards)
+  current rules             6 / 13 / 22   empty 28/33
+  'not shown' anywhere      2 / 17 / 22   empty 31/33
+  facts words anywhere      6 / 13 / 22   empty 28/33
+  without '^Description'    8 / 13 / 20   empty 26/33

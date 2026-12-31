@@ -1,0 +1,15 @@
+Synthetic data, 142 months; 3000 ten-year paths, seed 20261008
+Scenario  median     5th pct   share of paths with a failure
+E1          1.0000    1.0000      0.0%
+E2          1.0007    1.0007      0.0%
+D1          0.9986    0.9980      0.0%
+D2          0.9986    0.9977      4.5%
+D3          0.9985    0.9671     17.5%
+D4          0.9985    0.9357     17.5%
+D4 by failure count: count, share of paths, median ratio
+  0x   82.5%  0.9986
+  1x   16.2%  0.9475
+  2x    1.2%  0.8983
+  3x    0.1%  0.8145
+0.5% a year: chance of at least one failure in 10 years (theory): 4.9%
+2% a year: chance of at least one failure in 10 years (theory): 18.1%

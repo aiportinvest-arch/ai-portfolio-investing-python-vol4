@@ -1,0 +1,32 @@
+sample S1_BTC (142 months): c = 2.44107  (stored 2.44107)
+  cell      d        s      mult.   lo(d)   hi(d)  lab  p_maxT
+  w0.5    0.62713  0.43054   2.63   -0.42   +1.68    0  0.2915
+  w1      0.85677  0.42271   2.86   -0.18   +1.89    0  0.1125
+  w2      1.26740  0.44464   3.27   +0.18   +2.35    0  0.0215
+  w3      1.60987  0.48951   3.61   +0.41   +2.80    0  0.0110
+  w5      2.09360  0.56159   4.09   +0.72   +3.46    1  0.0050
+  w7.5    2.37613  0.56941   4.38   +0.99   +3.77    1  0.0030
+  w10     2.40730  0.51601   4.41   +1.15   +3.67    1  0.0015
+  w15     2.09841  0.36708   4.10   +1.20   +2.99    1  0.0005
+sample S2 (102 months): c = 2.37046  (stored 2.37046)
+  cell      d        s      mult.   lo(d)   hi(d)  lab  p_maxT
+  w0.5    0.41729  0.47932   2.42   -0.72   +1.55    0  0.6700
+  w1      0.57374  0.45722   2.57   -0.51   +1.66    0  0.4100
+  w2      0.85747  0.42120   2.86   -0.14   +1.86    0  0.1100
+  w3      1.10078  0.39629   3.10   +0.16   +2.04    0  0.0205
+  w5      1.46686  0.37175   3.47   +0.59   +2.35    1  0.0015
+  w7.5    1.72196  0.35803   3.72   +0.87   +2.57    1  0.0005
+  w10     1.80330  0.33792   3.80   +1.00   +2.60    1  0.0005
+  w15     1.66080  0.27237   3.66   +1.02   +2.31    1  0.0005
+largest absolute gap from stored values (d, s): 0.00e+00
+cells with final label 1: ['w5', 'w7.5', 'w10', 'w15']  notes: ['']
+
+S1_BTC bitcoin vol 0.7191, 60/40 vol 0.0934, correlation 0.3094
+  weight   5%: formula 4.0936  engine 4.0936  risk share 0.205
+  weight  10%: formula 4.4073  engine 4.4073  risk share 0.441
+  weight  15%: formula 4.0984  engine 4.0984  risk share 0.615
+
+5% cell resampled multiple: 2.5% 3.23, median 4.09, 97.5% 5.42  -> risk share 16.1% ~ 27.1%
+share of draws with multiple below 2.5: 0.000, below 2: 0.000
+quarterly rebalancing, bitcoin weight at month start: mean 0.053, max 0.105
+annual rebalancing, bitcoin weight at month start: mean 0.063, max 0.323

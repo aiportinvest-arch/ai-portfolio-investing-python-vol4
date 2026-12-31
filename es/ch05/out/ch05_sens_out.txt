@@ -1,0 +1,29 @@
+(a) Umbral e inicio del máximo: dif. BTC-acciones, intervalo y 4 etiquetas
+definición                    meses  epis.  d BTC-acciones [intervalo]     c      etiquetas
+máx. desde 1934, -5%          35    13   +0.094   [-0.392, +0.580]  2.41   [0, 0, 0, 0]
+máx. desde 1934, -10% *       16     3   +0.398   [-0.145, +0.940]  2.92   [0, 0, 0, 0]
+máx. desde 1934, -15%          7     5   +0.355   [-0.214, +0.925]  2.09   [0, 0, 0, 0]
+máx. desde 1934, -20%          1     1   +nan   [+nan, +nan]  1.47   [0, 0, 0, 0]
+máx. de muestra, -10%         16     3   +0.398   [-0.145, +0.940]  2.92   [0, 0, 0, 0]
+
+(b) Bloque medio (sellado: 6 meses), misma semilla, par BTC-acciones
+bloq. s       c      intervalo           prop. NaN
+   3  0.1729  2.69  [-0.067, +0.863]  0.0065
+   6  0.1857  2.92  [-0.145, +0.940]  0.0300
+  12  0.1858  2.90  [-0.141, +0.937]  0.0630
+  24  0.1784  2.94  [-0.126, +0.922]  0.0905
+
+(c) De dónde salen los NaN (1999 remuestreos, diseño sellado)
+Menos de 3 meses de estrés: 58 / 3 o más pero 1 solo mes distinto (var. 0): 2
+Remuestreos NaN: 60 = 0.0300
+
+(d) 60/40 por peso de bitcoin: caída máx. y tiempo bajo el agua (trim., costos, fin de mes)
+peso    caída máx  más largo  abajo al final
+ 0.0%    -20.4%     26 meses  False
+ 1.0%    -20.7%     25 meses  False
+ 2.0%    -21.1%     25 meses  False
+ 3.0%    -21.4%     25 meses  False
+ 5.0%    -22.2%     25 meses  False
+ 7.5%    -23.1%     25 meses  False
+10.0%    -24.6%     27 meses  False
+15.0%    -27.6%     27 meses  False

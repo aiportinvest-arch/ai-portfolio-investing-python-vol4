@@ -1,0 +1,34 @@
+[1] One month by hand
+  dollar +10%, local price of $ +5% -> local +15.5%
+  dollar -30%, local price of $ +10% -> local -23.0%
+
+[2] The three-month example of the engine test (latam8.tests)
+  FX change 0          -> gap +0.0000
+  FX +10% every month  -> gap +0.0400  (steady depreciation adds almost no variance)
+
+[3] FX volatility x correlation grid (synthetic 125 months, BTC sd 20%)
+       FX sd     corr  simul.(pp)  approx.(pp)  real.corr  approx.(real)
+          1%     -0.3     -1.49        -0.96      -0.448        -1.54
+          1%     +0.0     -0.37        +0.09      -0.164        -0.48
+          1%     +0.3     +0.77        +1.12      +0.166        +0.61
+          3%     -0.3     -3.94        -2.38      -0.448        -4.14
+          3%     +0.0     -0.57        +0.78      -0.164        -0.96
+          3%     +0.3     +2.80        +3.79      +0.166        +2.25
+          8%     -0.3     -6.52        -2.83      -0.448        -7.51
+          8%     +0.0     +2.11        +5.34      -0.164        +0.72
+          8%     +0.3    +10.29       +12.69      +0.166        +8.56
+  With negative correlation the gap can be small or negative at large sf.
+  Correlation giving gap 0 (approx.): sf=3% -> rho = -0.075, sf=8% -> rho = -0.200
+
+[4] Four mock countries (synthetic) + bootstrap(L=6, B=499) + max-T
+  family critical value c = 2.515
+  AR:  +5.74 [ +0.94, +10.54]  s=1.91  label +0
+  BR:  -1.10 [ -4.16,  +1.97]  s=1.22  label +0
+  MX:  +0.23 [ -2.45,  +2.90]  s=1.06  label +0
+  CO:  -0.50 [ -3.93,  +2.93]  s=1.37  label +0
+
+[5] Saved results of the main book (its values, points per year)
+  AR: +10.75 [ -7.89, +29.39]  label +0
+  BR:  -0.79 [ -3.59,  +2.00]  label +0
+  MX:  +0.30 [ -2.43,  +3.04]  label +0
+  CO:  +0.20 [ -2.60,  +3.00]  label +0

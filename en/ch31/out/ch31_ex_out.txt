@@ -1,0 +1,18 @@
+Ex 1) Withdrawal rate at which traditional equals taxable
+      (144.3) when doubled
+  200 x (1 - t) = 144.3 -> t = 27.85%
+
+Ex 2) Multiples where a taxable account with loss deduction
+      leaves more than Roth
+  0.05 to 0.95 (that is g < 1, only when the slice loses)
+
+Ex 3) Korean example: credit rate 12%, pension tax 4%
+  net cost 7,920,000, left 17,280,000, multiple 2.182
+
+Ex 4) Are shortfalls equal for traditional 22% and Roth
+      (balance x0.78, rate 0)? (5 synthetic paths)
+  path 0: start   63.8, total short   7.053 /   7.053, max gap 1.4e-12
+  path 1: start  117.1, total short   0.000 /   0.000, max gap 0.0e+00
+  path 2: start   46.0, total short  63.906 /  63.906, max gap 2.8e-14
+  path 3: start  113.8, total short   0.000 /   0.000, max gap 0.0e+00
+  path 4: start   80.2, total short  11.501 /  11.501, max gap 1.1e-12

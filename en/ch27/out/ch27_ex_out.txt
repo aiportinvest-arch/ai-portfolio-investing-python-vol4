@@ -1,0 +1,7 @@
+Ex 1  year-one short 0.0033 (by hand S − 0.04×80 = 0.0033)
+      30-year total 39.61, balance left 23.51
+Ex 2  balance 4.44e-16, counted as ran out (<=1e-12) True
+      total short 16.10 (by hand 30 × (S − 80/30) = 16.10)
+Ex 3  tax 22%: first month with no pay 358, final balance 0.00e+00
+Ex 4  yearly spending ÷ S: 1.00 1.00 1.00 1.00 1.00 0.90 0.90 0.81 0.81 0.73 0.73 0.66 ...
+      years with a cut [5, 7, 9, 11, 14], final balance 11.79

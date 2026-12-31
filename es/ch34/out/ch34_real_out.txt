@@ -1,0 +1,93 @@
+panel mensual de 142 meses, 20000 vidas x 720 meses,
+costo de vida S = 3.2033 (guardado), rendimiento extra mensual histórico 0.0423
+S recalculado: 3.203294  guardado 3.203294  diferencia 0.00e+00
+
+Vidas con faltante (de 20,000: número, parte)  recalculado/guardado
+exp. A ingreso i0  impuesto t0 
+   b0  1902 vidas  9.510% /  9.510%
+   b5  7134 vidas 35.670% / 35.670%
+   e0  1902 vidas  9.510% /  9.510%
+   e5  2626 vidas 13.130% / 13.130%
+   h0  1902 vidas  9.510% /  9.510%
+   h5   122 vidas  0.610% /  0.610%
+exp. A ingreso i0  impuesto t22
+   b0  4738 vidas 23.690% / 23.690%
+   b5 11046 vidas 55.230% / 55.230%
+   e0  4738 vidas 23.690% / 23.690%
+   e5  5334 vidas 26.670% / 26.670%
+   h0  4738 vidas 23.690% / 23.690%
+   h5   396 vidas  1.980% /  1.980%
+exp. A ingreso i50 impuesto t0 
+   b0    44 vidas  0.220% /  0.220%
+   b5   859 vidas  4.295% /  4.295%
+   e0    44 vidas  0.220% /  0.220%
+   e5   155 vidas  0.775% /  0.775%
+   h0    44 vidas  0.220% /  0.220%
+   h5     3 vidas  0.015% /  0.015%
+exp. A ingreso i50 impuesto t22
+   b0   210 vidas  1.050% /  1.050%
+   b5  2124 vidas 10.620% / 10.620%
+   e0   210 vidas  1.050% /  1.050%
+   e5   496 vidas  2.480% /  2.480%
+   h0   210 vidas  1.050% /  1.050%
+   h5     9 vidas  0.045% /  0.045%
+exp. A ingreso i80 impuesto t0 
+   b0     0 vidas  0.000%   (no guardado)
+   b5     5 vidas  0.025%   (no guardado)
+   e0     0 vidas  0.000% /  0.000%
+   e5     1 vidas  0.005% /  0.005%
+   h0     0 vidas  0.000% /  0.000%
+   h5     0 vidas  0.000% /  0.000%
+exp. A ingreso i80 impuesto t22
+   b0     0 vidas  0.000%   (no guardado)
+   b5    38 vidas  0.190%   (no guardado)
+   e0     0 vidas  0.000% /  0.000%
+   e5     3 vidas  0.015% /  0.015%
+   h0     0 vidas  0.000% /  0.000%
+   h5     0 vidas  0.000% /  0.000%
+exp. B ingreso i0  impuesto t0 
+   b0   350 vidas  1.750% /  1.750%
+   b5  2017 vidas 10.085% / 10.085%
+   e0   350 vidas  1.750% /  1.750%
+   e5   829 vidas  4.145% /  4.145%
+   h0   350 vidas  1.750% /  1.750%
+   h5    78 vidas  0.390% /  0.390%
+exp. B ingreso i0  impuesto t22
+   b0  2210 vidas 11.050% / 11.050%
+   b5  6027 vidas 30.135% / 30.135%
+   e0  2210 vidas 11.050% / 11.050%
+   e5  3117 vidas 15.585% / 15.585%
+   h0  2210 vidas 11.050% / 11.050%
+   h5   557 vidas  2.785% /  2.785%
+exp. B ingreso i50 impuesto t0 
+   b0     0 vidas  0.000% /  0.000%
+   b5    24 vidas  0.120% /  0.120%
+   e0     0 vidas  0.000% /  0.000%
+   e5     9 vidas  0.045% /  0.045%
+   h0     0 vidas  0.000% /  0.000%
+   h5     0 vidas  0.000% /  0.000%
+exp. B ingreso i50 impuesto t22
+   b0     4 vidas  0.020% /  0.020%
+   b5   134 vidas  0.670% /  0.670%
+   e0     4 vidas  0.020% /  0.020%
+   e5    38 vidas  0.190% /  0.190%
+   h0     4 vidas  0.020% /  0.020%
+   h5     1 vidas  0.005% /  0.005%
+exp. B ingreso i80 impuesto t0 
+   b0     0 vidas  0.000%   (no guardado)
+   b5     0 vidas  0.000%   (no guardado)
+   e0     0 vidas  0.000% /  0.000%
+   e5     0 vidas  0.000% /  0.000%
+   h0     0 vidas  0.000% /  0.000%
+   h5     0 vidas  0.000% /  0.000%
+exp. B ingreso i80 impuesto t22
+   b0     0 vidas  0.000%   (no guardado)
+   b5     0 vidas  0.000%   (no guardado)
+   e0     0 vidas  0.000% /  0.000%
+   e5     0 vidas  0.000% /  0.000%
+   h0     0 vidas  0.000% /  0.000%
+   h5     0 vidas  0.000% /  0.000%
+
+celdas que difieren del valor guardado: 0
+(b=por debajo, e=igual que acciones, h=historia; 0/5=% bitcoin)
+tiempo 62 s

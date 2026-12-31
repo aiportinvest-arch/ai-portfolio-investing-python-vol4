@@ -1,0 +1,15 @@
+Datos sintéticos, 142 meses; 3000 trayectorias de diez años, semilla 20261008
+Escenario mediana    pct. 5    trayectorias con alguna falla
+E1          1.0000    1.0000      0.0%
+E2          1.0007    1.0007      0.0%
+D1          0.9986    0.9980      0.0%
+D2          0.9986    0.9977      4.5%
+D3          0.9985    0.9671     17.5%
+D4          0.9985    0.9357     17.5%
+D4 según fallas: número, proporción, mediana de la razón
+  0x   82.5%  0.9986
+  1x   16.2%  0.9475
+  2x    1.2%  0.8983
+  3x    0.1%  0.8145
+0.5% al año: prob. de al menos una falla en 10 años (teoría): 4.9%
+2% al año: prob. de al menos una falla en 10 años (teoría): 18.1%

@@ -1,0 +1,14 @@
+Ej. 1  programa (2025-02-26, 40 meses) al 2027-06-30
+  28 meses transcurridos, 12 restantes
+Ej. 2  muestra para un margen 95% de ±2 pp con p=50%
+  n = 2401, 1.90 veces 1,266
+  margen 99% con n=1266, p=8.1%: ±1.98 pp
+Ej. 3  salida de nr
+  [11, 12, 13, 14, 23] -> '11, 12, 13, 14, 23'
+  [11, 12, 13, 14] -> '11–14'
+  [30, 31] -> '30–31'
+  [33] -> '33'
+  [12, 11] -> '12, 11'
+Ej. 4  RX_NOTSHOWN sin el ancla ^
+  ahora: capítulos con filas en la vista [3, 15]
+  cambiado: capítulos con filas en la vista []

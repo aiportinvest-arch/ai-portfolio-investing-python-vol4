@@ -1,0 +1,17 @@
+Ex 1) If crypto-assets enter Korea's decree list and gate 1 opens
+  first stop / chain: 2. Plan menu or provider / closed
+  with a Korean-listed spot fund too: 2. Plan menu or provider / unknown
+
+Ex 2) Gates that must change for the US 401(k) to be 'all open'
+  2: ['2. Plan menu or provider', '3. Product and custody']
+
+Ex 3) Accounts where the first stop and the chain differ
+      ('not named' = unknown)
+  Chile, Mexico: first stop unknown, chain closed
+
+Ex 4) Where the country chips send added rows
+  Japan — iDeCo            -> la
+  Hong Kong — MPF          -> la
+  Korea — IRP              -> kr
+  United States — 403(b)   -> us
+  Korea — ISA              -> kr

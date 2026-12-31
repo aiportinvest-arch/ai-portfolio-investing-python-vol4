@@ -1,0 +1,31 @@
+1) Sello
+   plan original        : 3a278c589ea111d9
+   vara 0.10->0.05      : cac379d962158aa4 igual: False
+   otro orden de claves : 3a278c589ea111d9 igual: True
+   ensure_ascii=True    : 8e46e96d4d5abd95
+   separadores (',',':'): 9bfc0e1629017ece
+   dígitos cambiados de 16: 15
+
+2) Semillas
+   Q2a (qi=1), ocho primeras posiciones: [1, 2, 3, 4, 112, 113, 114, 115]
+   otra vez la misma semilla           : [1, 2, 3, 4, 112, 113, 114, 115] igual: True
+   Q3 (qi=3), ocho primeras posiciones : [41, 42, 43, 44, 45, 46, 47, 48]
+   longitud media de bloque (meta 6): 5.98  bloques: 33434
+
+3) Celdas esperadas
+   celdas de prueba (2 muestras): 187  1.a muestra: 113  2.a: 74
+   Q2a  celdas 18 x muestras 2
+   Q2b  celdas  6 x muestras 2
+   Q3   celdas  8 x muestras 2
+   Q4   celdas 42 x muestras 2
+   Q5a  celdas  4 x muestras 1
+   Q6a  celdas  4 x muestras 1
+   Q6b  celdas 16 x muestras 1
+   Q10  celdas 15 x muestras 1
+   todas presentes   : 187
+   una quitada:
+       EXPECTED-CELL CHECK FAILED: missing 1 ['Q3/S1_BTC/w5'] extra 0 []
+   una agregada:
+       EXPECTED-CELL CHECK FAILED: missing 0 [] extra 1 ['Q3/S1_BTC/w20']
+   un nombre cambiado:
+       EXPECTED-CELL CHECK FAILED: missing 1 ['Q4/S2/BH_w10'] extra 1 ['Q4/S2/BH_w10b']

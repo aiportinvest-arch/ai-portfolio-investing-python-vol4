@@ -1,0 +1,35 @@
+(a) d = rule Sharpe minus control median, by switch cost (yardstick 0.10, 16-rule intervals)
+rule          cost0.0% cost0.1% cost0.2% cost0.5% cost1.0%
+BTC_MA3         +0.114   +0.114   +0.115   +0.116   +0.118
+BTC_MA6         +0.323   +0.324   +0.325   +0.325   +0.327
+BTC_MA9         +0.219   +0.219   +0.219   +0.221   +0.223
+BTC_MA12        +0.164   +0.164   +0.164   +0.164   +0.166
+BTC_TSMOM3      +0.242   +0.242   +0.242   +0.241   +0.243
+BTC_TSMOM6      +0.161   +0.161   +0.161   +0.163   +0.164
+BTC_TSMOM9      +0.193   +0.193   +0.193   +0.194   +0.195
+BTC_TSMOM12     +0.130   +0.130   +0.130   +0.130   +0.129
+ETH_MA3         +0.164   +0.164   +0.165   +0.166   +0.169
+ETH_MA6         +0.240   +0.240   +0.241   +0.243   +0.245
+ETH_MA9         +0.107   +0.107   +0.108   +0.109   +0.111
+ETH_MA12        +0.021   +0.021   +0.021   +0.023   +0.025
+ETH_TSMOM3      +0.162   +0.162   +0.162   +0.162   +0.165
+ETH_TSMOM6      +0.079   +0.080   +0.080   +0.081   +0.084
+ETH_TSMOM9      +0.015   +0.015   +0.014   +0.015   +0.016
+ETH_TSMOM12     +0.150   +0.151   +0.151   +0.152   +0.153
+c               3.36     3.36     3.36     3.36     3.39 
+verdicts           0         0         0         0         0   
+
+(b) Compared with buy-and-hold instead: rule Sharpe minus hold Sharpe (cost 0.20%, point only)
+BTC (hold 1.017): MA3 -0.124, MA6 +0.106, MA9 +0.037, MA12 +0.017, TSMOM3 +0.002, TSMOM6 -0.026, TSMOM9 +0.072, TSMOM12 +0.002
+ETH (hold 0.872): MA3 -0.057, MA6 +0.044, MA9 -0.123, MA12 -0.181, TSMOM3 -0.032, TSMOM6 -0.105, TSMOM9 -0.123, TSMOM12 -0.043
+
+(c) Number of controls (sealed: 1999): c and the BTC_MA6 interval
+B=  499  c=3.419  BTC_MA6 d=+0.330 [-0.379, +1.039]
+B= 1999  c=3.365  BTC_MA6 d=+0.325 [-0.380, +1.030]
+B= 4999  c=3.316  BTC_MA6 d=+0.334 [-0.367, +1.034]
+
+(d) Why random holding has a lower Sharpe than always holding: coins matching only the share pi
+pi=0.25  median Sharpe +0.458   (hold x sqrt(pi) = 0.508)
+pi=0.50  median Sharpe +0.683   (hold x sqrt(pi) = 0.719)
+pi=0.75  median Sharpe +0.860   (hold x sqrt(pi) = 0.881)
+pi=1.00  median Sharpe +1.017   (hold x sqrt(pi) = 1.017)

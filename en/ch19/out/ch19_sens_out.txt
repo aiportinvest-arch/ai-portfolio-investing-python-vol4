@@ -1,0 +1,18 @@
+(a) Break-even excess (points a year): formula vs CE calculation
+    observed 55.9 pts, formula = g(rho*sb*sP - sP^2)
+    risk av.   formula CE w=1%   CE w=5%   CE w=10%
+         2   +2.41     -6.43     -3.95     -0.93
+         4   +4.82     +2.77     +8.27    +14.75
+       6.5   +7.84    +16.76    +25.80    +35.87
+        10  +12.06    +40.14    +52.57    +64.95
+(b) Sample halves: vol., corr., break-even at risk aversion 4
+    first half 2014-09~2020-07: σP  8.15% σb  79.9% ρ +0.220 -> bar  +3.08, seen   74.3
+    second half 2020-08~2026-06: σP 10.45% σb  63.1% ρ +0.418 -> bar  +6.66, seen   37.5
+    full 2014-09~2026-06: σP  9.34% σb  71.9% ρ +0.309 -> bar  +4.82, seen   55.9
+(c) Bootstrap 95% range of observed excess by block (1999 draws)
+    L=   1: [ 15.2,   95.7], share above RA-4 bar  99.2%
+    L=   3: [  9.3,  103.9], share above RA-4 bar  98.6%
+    L=   6: [  6.6,  108.8], share above RA-4 bar  98.2%
+    L=  12: [  9.5,  107.9], share above RA-4 bar  98.5%
+    L=  24: [ 13.3,  105.4], share above RA-4 bar  99.2%
+run time 0 s

@@ -10,6 +10,8 @@ sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ch30_try as T  # noqa: E402
 
+sys.stdout.reconfigure(encoding="utf-8")
+
 # build_digitallab.py:189-190 을 그대로 옮김
 RX_US = re.compile(r"United States|미국|Estados Unidos"
                    r"|401\(k\)|\bIRA\b")

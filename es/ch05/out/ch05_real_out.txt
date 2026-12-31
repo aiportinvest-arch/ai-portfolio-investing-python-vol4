@@ -1,0 +1,37 @@
+Panel 1934-02 a 2026-06, 1109 meses / muestra bitcoin 2014-09 a 2026-06, 142 meses
+Meses de estrés: 16; episodios: col. BTC 3, col. ETH 3
+  episodio 2018-12 a 2018-12  meses:  1  peor mes vs. máximo -13.5%
+  episodio 2020-03 a 2020-03  meses:  1  peor mes vs. máximo -19.6%
+  episodio 2022-04 a 2023-05  meses: 14  peor mes vs. máximo -23.9%
+
+par           corr. estrés      corr. resto        dif.
+BTC-US_EQ     +0.659 (16 meses)  +0.261 (126 meses)  +0.398
+BTC-US_BOND   +0.102 (16 meses)  -0.110 (126 meses)  +0.212
+ETH-US_EQ     +0.672 (16 meses)  +0.119 (114 meses)  +0.553
+ETH-US_BOND   +0.137 (16 meses)  +0.089 (114 meses)  +0.049
+
+Q5a repetida (B=1999, bloque medio 6 meses): multiplicador c = 2.9219
+par           d       s       intervalo [d-cs, d+cs] et.  prop. NaN  dif. con d guard.
+BTC-US_EQ    +0.3977 0.1857  [-0.145, +0.940]   +0    0.0300   0.0e+00
+BTC-US_BOND  +0.2118 0.3594  [-0.838, +1.262]   +0    0.0300   0.0e+00
+ETH-US_EQ    +0.5532 0.2554  [-0.193, +1.299]   +0    0.0300   0.0e+00
+ETH-US_BOND  +0.0487 0.3943  [-1.104, +1.201]   +0    0.0300   0.0e+00
+Mayor diferencia con d, s, c guardados: 0.0e+00
+Estrés en los 1999 remuestreos: mín. 0, mediana 15, máx. 55, menos de 3 en 58
+
+serie                 caída máx. bajo agua   al final   prof. rebarajada 5-95%   igual
+BTC_daily              -83.4%   1079d  False    [-96.7%, -67.6%]      True
+ETH_daily              -94.1%   1382d  False    [-98.8%, -76.2%]      True
+US_EQ                  -23.9%     23m  False    [-32.2%, -13.5%]      True
+US_BOND                -25.1%     71m  True     [-35.3%, -9.1%]      True
+60_40                  -20.4%     26m  False    [-25.3%, -7.7%]      True
+60_40_plus_5pct_BTC    -22.2%     25m  False    [-28.2%, -9.6%]      True
+
+serie                 final vs. máx.   tramo final    más largo  marca
+BTC_daily               -53.1%          267d      1079d  False
+ETH_daily               -67.5%          312d      1382d  False
+US_EQ                    -1.0%            1m        23m  False
+US_BOND                 -14.0%           71m        71m  True
+60_40                    -0.5%            1m        26m  False
+60_40_plus_5pct_BTC      -1.4%            1m        25m  False
+Tiempo 10.9 s

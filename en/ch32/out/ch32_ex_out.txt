@@ -1,0 +1,17 @@
+Ex 1) Wordings that move the mixed Chapter 15 row to the 'Not shown'
+      button
+  Higher volatility at 4 of 8 weights; not shown below 5%   -> verdict
+  Not shown below 5%; higher volatility at 4 of 8 weights   -> notshown
+  Not shown at 4 of 8 weights (higher at the other 4)       -> notshown
+
+Ex 2) A fourth type that collects guide sentences ('See')
+  Total: {'facts': 12, 'other': 1}
+
+Ex 3) Testing facts first (made-up sentences of part 4)
+  Not shown below 5%; higher volatility at 5% and above  -> notshown
+  Not shown; fact table, no test                         -> facts
+
+Ex 4) Rows left under each button, chapters 32 and 33
+  verdict   1 row(s) [33]
+  notshown  0 row(s) []
+  facts     1 row(s) [32]

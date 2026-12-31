@@ -1,0 +1,48 @@
+Datos 2016-12 a 2026-06, 115 meses.
+Primero: cambio 15.84 pesos, BADLAR 20.25%
+Último: cambio 1426.0 pesos, BADLAR 20.81%
+Precios x118.3, tipo de cambio x90.0
+plazo pérd. costo  n  med.dep  med.estab  med.efec  estab>dep  efec>dep  dep<0  dif.máx.
+ 12    0%  0.5%  102     -6.8%       -3.1%     -2.2%        54.9%      57.8%      69.6%   0.0e+00
+ 12    0%  3.0%  102     -6.8%       -7.9%     -2.2%        33.3%      57.8%      69.6%   0.0e+00
+ 12   10%  0.5%  102     -6.8%      -12.8%     -2.2%        25.5%      57.8%      69.6%   0.0e+00
+ 12   10%  3.0%  102     -6.8%      -17.1%     -2.2%        25.5%      57.8%      69.6%   0.0e+00
+ 36    0%  0.5%   78    -26.0%      -16.7%    -15.8%        65.4%      65.4%      96.2%   0.0e+00
+ 36    0%  3.0%   78    -26.0%      -20.8%    -15.8%        65.4%      65.4%      96.2%   0.0e+00
+ 36   10%  0.5%   78    -26.0%      -25.0%    -15.8%        61.5%      65.4%      96.2%   0.0e+00
+ 36   10%  3.0%   78    -26.0%      -28.7%    -15.8%        59.0%      65.4%      96.2%   0.0e+00
+Múltiplo efectivo/depósito a 1 año, 10%, 50%, 90% = [0.873 1.025 1.454]
+  pérd.   0%, costo 0.5%: equilibrio 1.0101x, por encima  54.9%
+  pérd.   0%, costo 3.0%: equilibrio 1.0628x, por encima  33.3%
+  pérd.  10%, costo 0.5%: equilibrio 1.1223x, por encima  25.5%
+  pérd.  10%, costo 3.0%: equilibrio 1.1809x, por encima  25.5%
+  ventanas entre los equilibrios con pérdida 10% (1.1223, 1.1809): 0
+Ventanas de 1 año por año de inicio (pérdida 0, costo 0.5%):
+  año, n, proporción estable>depósito, mediana real del depósito
+  2017  12   83.3%    -4.4%
+  2018  12   75.0%    -1.4%
+  2019  12   25.0%     5.7%
+  2020  12   41.7%    -8.2%
+  2021  12    8.3%   -14.0%
+  2022  12   83.3%   -13.6%
+  2023  12  100.0%   -29.1%
+  2024  12   41.7%     1.5%
+  2025   6   16.7%     5.7%
+Comprobación del orden de los datos
+  bcra_usd_daily.json:
+    primera 2016-12-30, última 2026-01-02, ordenado False
+  bcra_badlar_daily.json:
+    primera 2016-12-30, última 2026-01-02, ordenado False
+  de 115 meses, el cambio difiere en 115, BADLAR en 108
+  2023-11: cambio 'fin de mes' del motor 349.95, por fecha 360.50
+  2023-12: cambio 'fin de mes' del motor 361.10, por fecha 808.45
+  2024-01: cambio 'fin de mes' del motor 810.70, por fecha 826.40
+  Ocho celdas con fin de mes por fecha (estab>dep, dep real<0):
+  12m pérd  0% costo 0.5%:  54.9% ->  52.0%,   69.6% ->  71.6%
+  12m pérd  0% costo 3.0%:  33.3% ->  31.4%,   69.6% ->  71.6%
+  12m pérd 10% costo 0.5%:  25.5% ->  26.5%,   69.6% ->  71.6%
+  12m pérd 10% costo 3.0%:  25.5% ->  24.5%,   69.6% ->  71.6%
+  36m pérd  0% costo 0.5%:  65.4% ->  65.4%,   96.2% ->  92.3%
+  36m pérd  0% costo 3.0%:  65.4% ->  64.1%,   96.2% ->  92.3%
+  36m pérd 10% costo 0.5%:  61.5% ->  61.5%,   96.2% ->  92.3%
+  36m pérd 10% costo 3.0%:  59.0% ->  57.7%,   96.2% ->  92.3%

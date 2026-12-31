@@ -1,0 +1,19 @@
+[1] bitcoin +10%, yen 2% stronger: local return +7.8%
+[1] bitcoin -30%, won 4% weaker: local return -27.2%
+[1] bitcoin -30%, Singapore dollar 3% stronger: local return -32.1%
+[2] FX monthly sd  2.6%, correlation -0.12: difference  -0.53 pts
+[2] FX monthly sd  2.6%, correlation +0.00: difference  +0.55 pts
+[2] FX monthly sd  5.2%, correlation -0.12: difference  +0.05 pts
+[2] FX monthly sd  5.2%, correlation +0.00: difference  +2.17 pts
+[2] FX monthly sd 10.4%, correlation -0.12: difference  +4.42 pts
+[2] FX monthly sd 10.4%, correlation +0.00: difference  +8.40 pts
+[2] FX monthly sd 20.7%, correlation -0.12: difference +22.96 pts
+[2] FX monthly sd 20.7%, correlation +0.00: difference +29.30 pts
+[3] JPY: [-1.75, +1.26] pts, inside needs yardstick x0.87
+[3] KRW: [-2.60, +1.27] pts, inside needs yardstick x1.30
+[3] SGD: [-1.30, +0.55] pts, inside needs yardstick x0.65
+[3] TWD: [-1.17, +0.88] pts, inside needs yardstick x0.59
+[4] JPY: local -76.2%, dollar -75.4%, difference -0.8 pts
+[4] KRW: local -74.4%, dollar -75.4%, difference +1.0 pts
+[4] SGD: local -75.2%, dollar -75.4%, difference +0.2 pts
+[4] TWD: local -74.5%, dollar -75.4%, difference +0.9 pts

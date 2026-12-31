@@ -1,0 +1,26 @@
+(1) Formula: bitcoin vol 0.719, 60/40 vol 0.093, correlation 0.309
+  weight  multiple  risk share (= weight x multiple)
+     0.5%   2.63     1.3%
+     1.0%   2.86     2.9%
+     2.0%   3.27     6.5%
+     3.0%   3.61    10.8%
+     5.0%   4.09    20.5%
+     7.5%   4.38    32.8%
+    10.0%   4.41    44.1%
+    15.0%   4.10    61.5%
+    largest multiple at weight 9.1% (multiple 4.42)
+
+(2) Verdicts from stored values (d = multiple - 2, c = 2.441, ±0.5)
+    cell  multiple lo(d)   hi(d)  lab  lower end - yardstick
+    w0.5    2.63   -0.42   +1.68    0   -0.924
+    w1      2.86   -0.18   +1.89    0   -0.675
+    w2      3.27   +0.18   +2.35    0   -0.318
+    w3      3.61   +0.41   +2.80    0   -0.085
+    w5      4.09   +0.72   +3.46    1   +0.223
+    w7.5    4.38   +0.99   +3.77    1   +0.486
+    w10     4.41   +1.15   +3.67    1   +0.648
+    w15     4.10   +1.20   +2.99    1   +0.702
+
+(3) Synthetic data, 120 months, 5% bitcoin
+    variance shares: stocks 0.726  bonds 0.052  bitcoin 0.222  sum 1.000
+    bitcoin multiple 4.45  /  volatility ratio to 60/40 1.152

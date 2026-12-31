@@ -1,0 +1,49 @@
+[1] muestra: 2016-02 a 2026-06, 125 meses
+    (START=2016-01: primer nivel de tasa; rendimientos desde 2016-02)
+    orden real de columnas de panel13(): ['BTC', 'AR', 'CO', 'BR', 'MX']
+    orden que suponen vol_diff y COUNTRIES: ['BTC'] + ['AR', 'BR', 'MX', 'CO']
+    orden igual: False  -> etiqueta<-columna real: AR<-AR, BR<-CO, MX<-BR, CO<-MX
+
+[2] insumos (nombres reales): volatilidad anual de BTC en dólares 0.732
+    cc    DE mensual tasa  vol anual tasa corr con BTC     cambio medio
+    AR    0.1220           0.423          -0.058           +0.0428
+    BR    0.0418           0.145          -0.124           +0.0028
+    MX    0.0352           0.122          -0.078           +0.0003
+    CO    0.0370           0.128          -0.149           +0.0010
+
+[3] aproximación vs fórmula del motor (nombres reales, puntos/año)
+    AR: vol_diff  +10.75   aprox.   +9.18   dif. (término producto)  +1.57
+    BR: vol_diff   +0.30   aprox.   -0.37   dif. (término producto)  +0.68
+    MX: vol_diff   +0.20   aprox.   +0.06   dif. (término producto)  +0.14
+    CO: vol_diff   -0.79   aprox.   -0.79   dif. (término producto)  -0.00
+
+[4] corrida principal: rng_for(13,0,0,0), B=1,999, L=6, vara 0.02
+    valor crítico de la familia c = 2.4772
+    etiq(columna) d [interv. simultáneo]    s     p_maxT  lab | guardado d, lab
+    AR(AR)  +10.75 [ -7.89, +29.39]  7.52  0.3800  +0  | +10.75, +0
+    BR(CO)   -0.79 [ -3.59,  +2.00]  1.13  0.9110  +0  |  -0.79, +0
+    MX(BR)   +0.30 [ -2.43,  +3.04]  1.10  0.9945  +0  |  +0.30, +0
+    CO(MX)   +0.20 [ -2.60,  +3.00]  1.13  0.9990  +0  |  +0.20, +0
+    mayor diferencia absoluta con d, s, c guardados: 0.00e+00
+    etiquetas corregidas (por el nombre real de la columna):
+    AR Argentina +10.75 [ -7.89, +29.39]  etiqueta +0
+    CO Colombia   -0.79 [ -3.59,  +2.00]  etiqueta +0
+    BR Brasil     +0.30 [ -2.43,  +3.04]  etiqueta +0
+    MX México     +0.20 [ -2.60,  +3.00]  etiqueta +0
+
+[5] solo descripción: caída máxima (nombres reales) y valor guardado
+    AR: local -0.605   dólar -0.754   | caída local en el guardado AR.json -0.605
+    BR: local -0.747   dólar -0.754   | caída local en el guardado BR.json -0.739
+    MX: local -0.761   dólar -0.754   | caída local en el guardado MX.json -0.747
+    CO: local -0.739   dólar -0.754   | caída local en el guardado CO.json -0.761
+
+[6] mayores cambios mensuales del precio en pesos del dólar (Argentina)
+    2024-01: tasa +1.245, BTC ese mes (USD) +0.007, en pesos +1.261
+    2018-09: tasa +0.359, BTC ese mes (USD) -0.060, en pesos +0.278
+    2023-09: tasa +0.268, BTC ese mes (USD) +0.040, en pesos +0.318
+    2019-09: tasa +0.262, BTC ese mes (USD) -0.135, en pesos +0.092
+    2018-06: tasa +0.178, BTC ese mes (USD) -0.148, en pesos +0.004
+
+[7] prueba de nulidad guardada (null8/null_Q13.json, solo lectura)
+    mundo raw      : 1 veredictos falsos en 500 (tope 33), aprueba True
+    mundo fx_indep : 4 veredictos falsos en 500 (tope 33), aprueba True

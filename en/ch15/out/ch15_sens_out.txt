@@ -1,0 +1,28 @@
+[A] V3 with other block lengths (pp a year [interval] label)
+                     w1%                   w3%                   w5%                   w10%
+    mean block 3     +0.15[+0.05,+0.26]+0  +0.60[+0.29,+0.91]+0  +1.21[+0.71,+1.72]+1  +3.30[+2.26,+4.34]+1
+    mean block 6     +0.15[+0.05,+0.26]+0  +0.60[+0.31,+0.89]+0  +1.21[+0.74,+1.69]+1  +3.30[+2.25,+4.35]+1
+    mean block 12    +0.15[+0.06,+0.25]+0  +0.60[+0.33,+0.87]+0  +1.21[+0.76,+1.67]+1  +3.30[+2.22,+4.38]+1
+
+[B] V1 with other block lengths (bitcoin-stock corr [interval])
+    L=   3: BTC-EQ +0.340 [+0.140, +0.539] label +0   ETH-EQ +0.190 [-0.069, +0.450]
+    L=   6: BTC-EQ +0.340 [+0.130, +0.549] label +0   ETH-EQ +0.190 [-0.094, +0.475]
+    L=  12: BTC-EQ +0.340 [+0.101, +0.579] label +0   ETH-EQ +0.190 [-0.142, +0.523]
+
+[C] Rebalancing interval: volatility change vs 60/40 (pp, point only)
+    The engine's v3 equals monthly target weights (monthly rebalancing).
+    every          w1%     w3%     w5%    w10%
+    month      +0.15   +0.60   +1.21   +3.30
+    year       +0.24   +1.21   +2.58   +6.61
+    once       +7.68  +18.45  +24.65  +33.39
+    (check) monthly rebalancing w5% = +0.01215, v3 = +0.01215
+
+[D] Split periods: V3 on the first and last 71 months separately
+    2014-09~2020-07  +0.13[-0.04,+0.30]+0  +0.60[+0.12,+1.08]+0  +1.31[+0.53,+2.09]+1  +3.83[+2.15,+5.50]+1
+        min-var weight -1.25%, yearly vol bitcoin 0.799 / 60/40 0.082 (ratio 9.8x), correlation 0.220
+    2020-08~2026-06  +0.17[+0.07,+0.28]+0  +0.61[+0.28,+0.94]+0  +1.16[+0.59,+1.72]+1  +2.89[+1.70,+4.07]+1
+        min-var weight -4.71%, yearly vol bitcoin 0.631 / 60/40 0.105 (ratio 6.0x), correlation 0.418
+
+[E] Ether instead (2016-01~2026-06, 126 months)
+    ether            +0.31[+0.10,+0.53]+0  +1.51[+0.66,+2.35]+1  +3.27[+1.42,+5.12]+1  +9.01[+4.08,+13.95]+1
+    bitcoin, same period +0.14[+0.04,+0.25]+0  +0.58[+0.27,+0.89]+0  +1.18[+0.67,+1.69]+1  +3.27[+2.14,+4.40]+1

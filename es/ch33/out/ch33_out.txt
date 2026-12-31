@@ -1,0 +1,26 @@
+(1) Total: celdas 270, veredictos 32  -> assert(270, 32) se cumple
+    por capítulo (celdas, veredictos): 2:(24,0), 3:(8,4), 4:(42,0), 5:(4,0), 6:(20,0), 10:(15,0)
+                     13:(4,0), 15:(16,5), 16:(6,0), 17:(113,23), 19:(18,0)
+    origen de los 32 veredictos: Q3 12%, V2 3%, V3 12%, V6 72%
+    proporción con veredicto: todo 11.9%, sin V6 del capítulo 17 5.5%
+
+(2) Color en pantalla para cada par de etiquetas de muestra
+    S1=+1 S2=+1 | defecto azul, con S1 azul, con S2 azul, sin muestra vacío
+    S1=+1 S2=+0 | defecto azul, con S1 azul, con S2 gris, sin muestra vacío
+    S1=+1 S2=-1 | defecto gris, con S1 azul, con S2 naranja, sin muestra vacío
+    S1=+0 S2=+1 | defecto gris, con S1 gris, con S2 azul, sin muestra vacío
+    S1=+0 S2=+0 | defecto gris, con S1 gris, con S2 gris, sin muestra vacío
+
+(3) Un mundo sintético (efectos verdaderos 0, 0.4, 0.8, 1.6 puntos,
+    vara de 0.4 puntos, 60 meses, B=199)
+    c = 2.662  (cuantil max-T 95% de 4 celdas; con una es 1.96)
+    celda 1: d=+0.47  intervalo [-0.95, +1.89]  etiqueta +0
+    celda 2: d=+0.16  intervalo [-1.19, +1.51]  etiqueta +0
+    celda 3: d=+0.48  intervalo [-0.69, +1.66]  etiqueta +0
+    celda 4: d=+2.22  intervalo [+1.05, +3.38]  etiqueta +1
+    todos los efectos verdaderos 0:
+        mundos con algún veredicto 0/60, celdas con veredicto 0.0%
+    todos los efectos = la vara (0.4):
+        mundos con algún veredicto 1/60, celdas con veredicto 0.4%
+    todos los efectos 4 veces la vara (1.6):
+        mundos con algún veredicto 56/60, celdas con veredicto 49.6%

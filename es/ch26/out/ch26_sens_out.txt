@@ -1,0 +1,12 @@
+mediana sin bitcoin 80.08: S con 3.5% 2.80, 4% 3.20, 4.5% 3.60
+proporción de vidas con algún faltante (sin impuesto)
+nivel    peso        S=3.5%   S=4%(libro)        S=4.5%    4%,ing.25%
+below      0%           5.2%          9.5%         15.3%          2.3%
+below      5%          26.2%         35.7%         44.6%         16.9%
+equal      0%           5.2%          9.5%         15.3%          2.3%
+equal      5%           8.5%         13.1%         18.7%          4.8%
+half       0%           5.2%          9.5%         15.3%          2.3%
+half       5%           1.8%          3.4%          5.4%          0.9%
+history    0%           5.2%          9.5%         15.3%          2.3%
+history    5%           0.4%          0.6%          1.0%          0.1%
+tiempo 45 s

@@ -1,0 +1,11 @@
+bitcoin variance share: money outside (rows) x share q of it in bitcoin (columns)
+fund A (equity 60.0%)  q=10%   q=25%   q=50%   q=100%
+  outside   5%:       1.4%    3.9%    8.9%   20.5%
+  outside  10%:       3.2%    9.5%   21.8%   44.1%
+  outside  20%:       8.3%   24.8%   48.5%   72.9%
+  outside  30%:      16.0%   42.6%   68.1%   85.5%
+fund E (equity 2.5%)  q=10%   q=25%   q=50%   q=100%
+  outside   5%:       0.2%    2.0%    8.9%   29.8%
+  outside  10%:       1.4%    9.9%   32.2%   66.9%
+  outside  20%:       8.0%   37.7%   72.1%   91.9%
+  outside  30%:      21.4%   65.1%   89.0%   97.4%

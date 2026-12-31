@@ -1,0 +1,18 @@
+medias mensuales: acciones 0.87%, bitcoin 5.65% -> equal_mean: bitcoin  0.87%
+(1) A mano: rendimiento real constante de 0.3% al mes
+   fórmula W360 = (1/12)(1+r)((1+r)^360-1)/r =  54.05
+   con ciclo = 54.05,  aportado 30.00
+(2) 1,500 vidas, retiro de 4%
+   escenario  peso     ruina  riqueza al jubilarse(pct 10, mediana)  caída final
+   history      0.0%    1.8%      51.0     81.6    -14.5%
+   history      5.0%    0.1%      84.6    149.7    -13.3%
+   history     10.0%    0.0%     140.8    278.3    -14.4%
+   history     15.0%    0.0%     225.6    524.6    -16.3%
+   equal_mean   0.0%    1.8%      51.0     81.6    -14.5%
+   equal_mean   5.0%    2.3%      49.8     84.8    -15.8%
+   equal_mean  10.0%    5.3%      46.3     85.3    -18.9%
+   equal_mean  15.0%    9.9%      41.4     83.3    -22.7%
+(3) Misma media aritmética, otro crecimiento compuesto (bitcoin, anual)
+   history    arit.  67.8%  geom.    48.3%
+   equal_mean arit.  10.4%  geom.   -17.3%
+   acciones   arit.  10.4%  geom.     9.6%

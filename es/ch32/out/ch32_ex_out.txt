@@ -1,0 +1,17 @@
+Ej 1) Redacciones que mueven la fila mixta del capítulo 15 al
+      botón 'No demostrado'
+  Mayor volatilidad en 4 de 8 pesos; no se mostró bajo 5%   -> verdict
+  No se mostró bajo 5%; mayor volatilidad en 4 de 8 pesos   -> notshown
+  No se mostró en 4 de 8 pesos (mayor en los otros 4)       -> notshown
+
+Ej 2) Un cuarto tipo para las frases de guía ('Véanse')
+  Total: {'facts': 12, 'other': 1}
+
+Ej 3) Probar facts primero (frases inventadas de la parte 4)
+  No se mostró bajo 5%; mayor volatilidad desde 5%     -> notshown
+  No se mostró; tabla de hechos, sin prueba            -> facts
+
+Ej 4) Filas que quedan bajo cada botón, capítulos 32 y 33
+  verdict   1 fila(s) [33]
+  notshown  0 fila(s) []
+  facts     1 fila(s) [32]

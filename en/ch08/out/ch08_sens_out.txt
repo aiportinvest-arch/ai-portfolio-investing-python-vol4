@@ -1,0 +1,13 @@
+46 rows of the ko page              facts  notshown  verdict  chapters classed verdict
+as built (no anchor)              25       17        4   1,33,35,36
+^phrase (start only)              25        0       21   2,2,3,5,15,15,15,16,16,17,17,19,4,6,6,10,13,1,33,35,36
+phrase$ (end only)                25       15        6   15,4,1,33,35,36
+as built + 'primary' phrase       25       19        2   1,33
+
+Rows the end anchor loses (the sentence does not end in the phrase); English text of the row
+  ch. 15 … 4 of 4 (bitcoin–stocks: interval excludes zero)
+  ch.  4 …the yardstick in all 42 cells (two exclude zero)
+
+Spanish 'description' pattern: ^Solo descripci and ^Descripci
+  ^Solo descripci                rows matched: 1
+  ^Solo descripci|^Descripci     rows matched: 4

@@ -1,0 +1,37 @@
+1) edad del primer retiro obligatorio por año de nacimiento (tal como está escrito)
+   nacido en 1950: 72 (o una regla anterior)
+   nacido en 1951: 73
+   nacido en 1955: 73
+   nacido en 1958: 73
+   nacido en 1959: 73 o 75 (se cumplen las dos condiciones)
+   nacido en 1960: 75
+   nacido en 1961: 75
+   nacido en 1964: 75
+2) límites de 2026 y una porción de 5%
+   Ana, 45, 401(k): aporte $24,500, 5% = $1,225.0
+   si Ana tuviera 61: aporte $35,750, 5% = $1,787.5
+   si Ana tuviera 52: aporte $32,500, 5% = $1,625.0
+   Ben, 62, IRA: aporte $8,600, 5% = $430.0
+3) saldo 100 a los 73, cada año solo sale la distribución mínima
+   edad  div.  RMD/saldo | 0%:   RMD  saldo | 4% real: RMD saldo
+    73  26.5   3.77%    |    3.77  100.0 |    3.77  100.0
+    75  24.6   4.07%    |    3.76   92.5 |    4.06  100.0
+    80  20.2   4.95%    |    3.66   73.9 |    4.81   97.2
+    85  16.0   6.25%    |    3.49   55.9 |    5.59   89.5
+    90  12.2   8.20%    |    3.19   39.0 |    6.22   75.9
+    95   8.9  11.24%    |    2.68   23.9 |    6.36   56.6
+4) omitidos $1,000: impuesto 25% = $ 250.0 , corregido en dos años 10% = $ 100.0
+5) inicio 80, gasto neto 3.2 (4%), 30 años, varios rendimientos al mes
+   rend.  imp.  edad RMD forzado movido neto  faltante  cta+fondo a 94
+    0.0%    0%     73    no         0.00      16.00          0.00
+    0.0%    0%     75    no         0.00      16.00          0.00
+    0.0%   22%     73    no         0.00      33.60          0.00
+    0.0%   22%     75    no         0.00      33.60          0.00
+    0.3%    0%     73    sí        16.37       0.00         62.24
+    0.3%    0%     75    sí        16.37       0.00         62.24
+    0.3%   22%     73    no         0.00       0.00         13.46
+    0.3%   22%     75    no         0.00       0.00         13.46
+    0.5%    0%     73    sí        74.04       0.00        212.60
+    0.5%    0%     75    sí        74.55       0.00        212.60
+    0.5%   22%     73    sí        31.08       0.00        123.65
+    0.5%   22%     75    sí        31.08       0.00        123.65

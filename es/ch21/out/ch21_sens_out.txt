@@ -1,0 +1,15 @@
+A) tradicional / Roth = (1 - t salida) / (1 - t entrada)  (sin rend. ni plazo)
+   ent\sal         0%     12%     22%     32%
+        12%     1.136   1.000   0.886   0.773
+        22%     1.282   1.128   1.000   0.872
+        32%     1.471   1.294   1.147   1.000
+B) 5% al año, 22% (entrada, salida, ganancias): disponible de 100
+   años    trad.     Roth  gravable(fin) gravable(anual)
+    10a    127.1    127.1        116.3           114.4
+    20a    207.0    207.0        178.6           167.7
+    30a    337.1    337.1        280.1           245.8
+    40a    549.1    549.1        445.5           360.3
+C) tasa bruta para 3, 4, 5% neto (impuesto 0, 10, 22, 32%)
+   neto 3%: 0%→3.00%, 10%→3.33%, 22%→3.85%, 32%→4.41%
+   neto 4%: 0%→4.00%, 10%→4.44%, 22%→5.13%, 32%→5.88%
+   neto 5%: 0%→5.00%, 10%→5.56%, 22%→6.41%, 32%→7.35%

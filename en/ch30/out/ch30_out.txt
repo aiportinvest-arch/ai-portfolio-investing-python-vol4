@@ -1,0 +1,35 @@
+Main book's assumption: 'not named' on a closed list = closed
+  US 401(k)     TUUTT  open 3/5, chain unknown
+      first stop: 2. Plan menu or provider (depends)
+  US IRA        TUUTT  open 3/5, chain unknown
+      first stop: 2. Plan menu or provider (depends)
+  Korea DC, IRP FUFTU  open 1/5, chain closed
+      first stop: 1. Law and regulation (not named)
+  Chile, Mexico FFUTU  open 1/5, chain closed
+      first stop: 1. Law and regulation (not named)
+  Brazil closed FUUTU  open 1/5, chain closed
+      first stop: 1. Law and regulation (closed)
+  Accounts open at all five gates: none
+
+Changed assumption: 'not named' = unknown
+  US 401(k)     TUUTT  open 3/5, chain unknown
+      first stop: 2. Plan menu or provider (depends)
+  US IRA        TUUTT  open 3/5, chain unknown
+      first stop: 2. Plan menu or provider (depends)
+  Korea DC, IRP UUUTU  open 1/5, chain unknown
+      first stop: 1. Law and regulation (not named)
+  Chile, Mexico UFUTU  open 1/5, chain closed
+      first stop: 1. Law and regulation (not named)
+  Brazil closed FUUTU  open 1/5, chain closed
+      first stop: 1. Law and regulation (closed)
+  Accounts open at all five gates: none
+
+Reading gate 1 of the US IRA as 'no bar found = unknown':
+  first stop: 1. Law and regulation / chain: unknown
+
+Rejected alternative: multiply a 'chance of being open'
+  (401(k); gates 1, 4 and 5 set to 1)
+  gate 2 0.5, gate 3 0.5 -> chain 0.25
+  gates 2 and 3 picked from [0.3, 0.5, 0.7, 0.9]
+  the chain runs 0.09 to 0.81, 10 values
+  same texts read, yet 9.0 times apart by the numbers picked

@@ -1,0 +1,15 @@
+Ex 1) Weight where a bitcoin-only -70% equals the joint fall with
+      0% bitcoin (-12%)
+  w x 0.70 = 0.6 x 0.20 = 0.12 -> w = 17.1%
+  Extra from stocks at the same weight 0.6(1-w) x 0.20:
+  5% 11.4 points, 15% 10.2 points
+
+Ex 2) Synthetic data (400 lives), weight 5%: size of the first-year shock
+  bitcoin -50%: 23.2% (no shock 22.2%)
+  bitcoin -70%: 24.2% (no shock 22.2%)
+  bitcoin -90%: 25.0% (no shock 22.2%)
+  -70% three months in a row: 30.0%
+
+Ex 3) Is 'short in at least one month' = 'balance ends at 0' (weight 5%)?
+  Lives where the two events agree: 400/400
+  Why: at balance 0, (0 - 0) x (1 + r) = 0; it never rises again.

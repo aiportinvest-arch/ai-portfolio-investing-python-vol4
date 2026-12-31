@@ -1,0 +1,7 @@
+Ej 1  índice de la 2a mitad mín 71, máx 141
+Ej 2  L= 1.0: bloques nuevos  715.0 (a mano, cerca de 720/L = 720)
+Ej 2  L= 3.0: bloques nuevos  238.6 (a mano, cerca de 720/L = 240)
+Ej 2  L= 6.0: bloques nuevos  120.1 (a mano, cerca de 720/L = 120)
+Ej 2  L=12.0: bloques nuevos   60.6 (a mano, cerca de 720/L = 60)
+Ej 3  1a mitad: acciones +0.820%, bonos +0.303%, btc(equal) +2.563%
+Ej 3  2a mitad: acciones +1.035%, bonos -0.551%, btc(equal) -0.708%

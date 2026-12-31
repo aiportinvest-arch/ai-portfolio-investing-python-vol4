@@ -1,0 +1,41 @@
+Sample S1_BTC: 2014-09 to 2026-06, 142 months
+Last 12 months (2025-07 to 2026-06), compounded T-bill return tb12 = 0.038080
+Monthly returns, last 12 (%): 0.346 0.347 0.337 0.321 0.313 0.310 0.294 0.293 0.295 0.296 0.296 0.295
+From S1_ETH: 0.038080 (same, the samples end together)
+
+Q7 cells in DESC_CELLS: 12, files in the folder: 12
+cell               p       L      pxL stored  pxL again  tb12 same  above tb12
+p0.5_L3             0.005   0.03   0.00015     0.00015      True      False
+p0.5_L10            0.005   0.10   0.00050     0.00050      True      False
+p0.5_L30            0.005   0.30   0.00150     0.00150      True      False
+p0.5_L90            0.005   0.90   0.00450     0.00450      True      False
+p2_L3               0.020   0.03   0.00060     0.00060      True      False
+p2_L10              0.020   0.10   0.00200     0.00200      True      False
+p2_L30              0.020   0.30   0.00600     0.00600      True      False
+p2_L90              0.020   0.90   0.01800     0.01800      True      False
+p5_L3               0.050   0.03   0.00150     0.00150      True      False
+p5_L10              0.050   0.10   0.00500     0.00500      True      False
+p5_L30              0.050   0.30   0.01500     0.01500      True      False
+p5_L90              0.050   0.90   0.04500     0.04500      True      True
+Cells equal to stored: 12/12
+
+File-name format: 0.005*100 = 0.5 -> '0.5', 0.02*100 = 2.0 -> '2', 0.1*100 = 10.0 -> '10', 0.07*100 = 7.000000000000001 -> '7'
+
+T-bill column: 1934-02 to 2026-06, 1109 months
+  12-month return, last month of 1981: 14.40%
+  12-month return, last month of 2000: 5.77%
+  12-month return, last month of 2008: 1.61%
+  12-month return, last month of 2015: 0.04%
+  12-month return, last month of 2019: 2.13%
+  12-month return, last month of 2021: 0.05%
+  12-month return, last month of 2023: 4.99%
+  12-month return, last month of 2024: 5.05%
+  12-month return, last month of 2025: 4.12%
+  12-month return, last month of 2026: 3.81%
+  high 14.65% (1981-11), low 0.02% (2015-07)
+  Bitcoin sample (2014-09 to 2026-06): 0.02% to 5.26%, median 1.19%
+  Months there with a 12-month return under 0.5%: 54 / 142
+  loss 3%: break-even tb12/L = 126.9%, at the 2021-12 return = 1.56%
+  loss 10%: break-even tb12/L = 38.1%, at the 2021-12 return = 0.47%
+  loss 30%: break-even tb12/L = 12.7%, at the 2021-12 return = 0.16%
+  loss 90%: break-even tb12/L = 4.2%, at the 2021-12 return = 0.05%

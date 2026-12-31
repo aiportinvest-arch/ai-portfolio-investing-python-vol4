@@ -1,0 +1,93 @@
+monthly panel 142 months, 20000 lives x 720 months,
+living cost S = 3.2033 (stored), historical monthly excess return 0.0423
+S recomputed: 3.203294  stored 3.203294  difference 0.00e+00
+
+Lives with a shortfall (of 20,000: count, share)  recomputed / stored
+exp. A income i0  tax t0 
+   b0  1902 lives  9.510% /  9.510%
+   b5  7134 lives 35.670% / 35.670%
+   e0  1902 lives  9.510% /  9.510%
+   e5  2626 lives 13.130% / 13.130%
+   h0  1902 lives  9.510% /  9.510%
+   h5   122 lives  0.610% /  0.610%
+exp. A income i0  tax t22
+   b0  4738 lives 23.690% / 23.690%
+   b5 11046 lives 55.230% / 55.230%
+   e0  4738 lives 23.690% / 23.690%
+   e5  5334 lives 26.670% / 26.670%
+   h0  4738 lives 23.690% / 23.690%
+   h5   396 lives  1.980% /  1.980%
+exp. A income i50 tax t0 
+   b0    44 lives  0.220% /  0.220%
+   b5   859 lives  4.295% /  4.295%
+   e0    44 lives  0.220% /  0.220%
+   e5   155 lives  0.775% /  0.775%
+   h0    44 lives  0.220% /  0.220%
+   h5     3 lives  0.015% /  0.015%
+exp. A income i50 tax t22
+   b0   210 lives  1.050% /  1.050%
+   b5  2124 lives 10.620% / 10.620%
+   e0   210 lives  1.050% /  1.050%
+   e5   496 lives  2.480% /  2.480%
+   h0   210 lives  1.050% /  1.050%
+   h5     9 lives  0.045% /  0.045%
+exp. A income i80 tax t0 
+   b0     0 lives  0.000%   (not stored)
+   b5     5 lives  0.025%   (not stored)
+   e0     0 lives  0.000% /  0.000%
+   e5     1 lives  0.005% /  0.005%
+   h0     0 lives  0.000% /  0.000%
+   h5     0 lives  0.000% /  0.000%
+exp. A income i80 tax t22
+   b0     0 lives  0.000%   (not stored)
+   b5    38 lives  0.190%   (not stored)
+   e0     0 lives  0.000% /  0.000%
+   e5     3 lives  0.015% /  0.015%
+   h0     0 lives  0.000% /  0.000%
+   h5     0 lives  0.000% /  0.000%
+exp. B income i0  tax t0 
+   b0   350 lives  1.750% /  1.750%
+   b5  2017 lives 10.085% / 10.085%
+   e0   350 lives  1.750% /  1.750%
+   e5   829 lives  4.145% /  4.145%
+   h0   350 lives  1.750% /  1.750%
+   h5    78 lives  0.390% /  0.390%
+exp. B income i0  tax t22
+   b0  2210 lives 11.050% / 11.050%
+   b5  6027 lives 30.135% / 30.135%
+   e0  2210 lives 11.050% / 11.050%
+   e5  3117 lives 15.585% / 15.585%
+   h0  2210 lives 11.050% / 11.050%
+   h5   557 lives  2.785% /  2.785%
+exp. B income i50 tax t0 
+   b0     0 lives  0.000% /  0.000%
+   b5    24 lives  0.120% /  0.120%
+   e0     0 lives  0.000% /  0.000%
+   e5     9 lives  0.045% /  0.045%
+   h0     0 lives  0.000% /  0.000%
+   h5     0 lives  0.000% /  0.000%
+exp. B income i50 tax t22
+   b0     4 lives  0.020% /  0.020%
+   b5   134 lives  0.670% /  0.670%
+   e0     4 lives  0.020% /  0.020%
+   e5    38 lives  0.190% /  0.190%
+   h0     4 lives  0.020% /  0.020%
+   h5     1 lives  0.005% /  0.005%
+exp. B income i80 tax t0 
+   b0     0 lives  0.000%   (not stored)
+   b5     0 lives  0.000%   (not stored)
+   e0     0 lives  0.000% /  0.000%
+   e5     0 lives  0.000% /  0.000%
+   h0     0 lives  0.000% /  0.000%
+   h5     0 lives  0.000% /  0.000%
+exp. B income i80 tax t22
+   b0     0 lives  0.000%   (not stored)
+   b5     0 lives  0.000%   (not stored)
+   e0     0 lives  0.000% /  0.000%
+   e5     0 lives  0.000% /  0.000%
+   h0     0 lives  0.000% /  0.000%
+   h5     0 lives  0.000% /  0.000%
+
+cells that differ from the stored value: 0
+(b=below level, e=equal to stocks, h=history; 0/5=bitcoin weight %)
+elapsed 46 s

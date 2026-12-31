@@ -1,0 +1,17 @@
+synthetic 142 months (monthly mean): stocks 0.82%, bitcoin 4.03% (history), 0.82% (equal_mean)
+glide10 weight: m0 0.100 | m239 0.100 | m300 0.050 | m359 0.0008 | m360 0.000
+500 lives, mean block 6 months
+scenario    path      wealth med    p10 avg fall fall>30% out t0 out t22
+history     fixed0         70.6     51.8   -11.1%    0.2%      0.6%  13.8%
+history     fixed10       158.4     92.8   -13.3%    0.8%      0.0%   0.6%
+history     glide10       130.3     81.6   -11.2%    0.2%      0.6%  13.8%
+equal_mean  fixed0         70.6     51.8   -11.1%    0.2%      0.6%  13.8%
+equal_mean  fixed10        74.0     44.9   -16.1%    3.6%      4.2%  21.8%
+equal_mean  glide10        72.9     48.0   -11.9%    0.2%      0.6%  13.8%
+glide10 and fixed0 run out identically: 500/500
+main book (20,000 lives):
+  history    fixed0  med  80.1 p10  52.5 out 1.74% f30  3.1%
+  history    fixed10 med 233.7 p10 108.9 out 0.24% f30  8.7%
+  history    glide10 med 182.3 p10  92.8 out 1.74% f30  3.7%
+  equal_mean fixed10 med  82.8 p10  42.2 out 8.77% f30 20.1%
+  equal_mean glide10 med  82.5 p10  45.9 out 1.74% f30  5.2%

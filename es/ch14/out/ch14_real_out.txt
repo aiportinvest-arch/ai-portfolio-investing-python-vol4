@@ -1,0 +1,47 @@
+[1] Capítulo 14 — Vías legales en cinco países: 3 tablas, filas [10, 5, 2]
+    tabla 0: 6 col., primera 'País', última 'Estado de la fuente'
+    tabla 1: 5 col., primera 'Afirmación', última 'Límite que queda'
+    tabla 2: 3 col., primera 'Lo que se comparó', última 'La vara en que se apoya este veredicto'
+
+[2] Tabla de países (tabla 0): fila / etapa / estado de la fuente
+    Brasil — personas que tienen   | —                | secundaria
+    Brasil — autorización de prove | En vigor desde 2 | primaria
+    Brasil — bancos que operan con | Desde 2026-11-06 | primaria (520 ar
+    Brasil — servicios de pago int | En vigor desde 2 | primaria
+    Brasil — tratamiento cambiario | —                | no leída
+    México                         | En vigor (Ley Fi | primaria en part
+    Colombia                       | Se ha propuesto  | secundaria
+    Chile                          | En vigor (Ley 21 | primaria en part
+    Perú                           | En vigor (Decret | secundaria
+
+[3] Fechas de la tabla de países, antes/después de 2026-10-08
+    2019-03-08  pasada      México
+    2020-09-30  pasada      México
+    2022-12-22  pasada      Chile
+    2023-01-04  pasada      Chile
+    2023-02-03  pasada      Chile
+    2024-01-12  pasada      Chile
+    2024-08-01  pasada      Perú
+    2024-11-30  pasada      Perú
+    2025-11-10  pasada      Brasil
+    2026-02-02  pasada      Brasil
+    2026-04-30  pasada      Brasil
+    2026-06-26  pasada      Chile
+    2026-08-02  pasada      Perú
+    2026-09-23  pasada      Brasil
+    2026-10-01  pasada      Brasil
+    2026-10-30  faltan 22d  Brasil
+    2026-11-06  faltan 29d  Brasil
+    17 fechas; después de la de referencia: 2
+
+[4] Tabla de cierre y clase 'Mostrar' del apéndice
+    ['Vías legales en cinco países', 'Tabla de hechos; sin prueba', 'Fecha de referencia 2026-10-08; textos primarios donde se marca (Brasil, Chile), secundarios en los demás casos']  -> data-kind=facts
+    grupo del apéndice con el capítulo 14: ['latam'] (América Latina)
+
+[5] Figuras: ¿el patrón del sitio lee alt (el pie)?
+    etiqueta img del libro: orden de atributos ['alt', 'src']
+    imgs de load(): [('i013.png', '')]  (alt es un texto vacío)
+    leído sin importar el orden: (i013.png, 'Figura 14-1. Nor…' 99 car.)
+
+[6] Filas frente al manuscrito (es_v2/14.md)
+    manuscrito 9, libro electrónico 9, iguales True

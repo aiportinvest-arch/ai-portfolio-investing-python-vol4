@@ -1,0 +1,19 @@
+completa     acciones +0.80%/mes, bitcoin +0.80%/mes
+1a mitad     acciones +1.16%/mes, bitcoin +0.99%/mes
+2a mitad     acciones +0.44%/mes, bitcoin +0.61%/mes
+S = mediana sin bitcoin (bloque 6, muestra completa)
+    86.62 × 4% = 3.46
+generador     falt. w0     falt. w5   riqueza sin bitcoin
+block1            10.8%        12.2%           83.9
+block3             5.0%         9.8%           86.6
+block6             8.5%         8.2%           85.4
+block12            6.2%         8.0%           85.6
+first_half         0.0%         0.0%          133.7
+second_half       63.5%        63.2%           55.1
+libro (20,000 vidas, bitcoin como acciones):
+  block1        11.35%  12.80%  riqueza  79.8
+  block3         9.03%  12.36%  riqueza  79.8
+  block6         9.07%  12.76%  riqueza  80.7
+  block12        7.96%  11.51%  riqueza  80.6
+  first_half     0.005%  0.00%  riqueza 103.1
+  second_half   40.41%  58.37%  riqueza  62.4

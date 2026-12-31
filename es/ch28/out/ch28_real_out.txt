@@ -1,0 +1,17 @@
+muestra 142 meses, 1a mitad 0-70, 2a mitad 71-141 (71 c/u), S = 3.203294
+  completa    acciones +0.927%/mes, btc(history) +5.155%, btc(equal) +0.927%
+  1a mitad    acciones +0.820%/mes, btc(history) +6.790%, btc(equal) +2.563%
+  2a mitad    acciones +1.035%/mes, btc(history) +3.520%, btc(equal) -0.708%
+
+vidas con faltante (sin impuesto) / riqueza mediana sin bitcoin
+generador   below w0 below w5 equal w0 equal w5  hist w0  hist w5    riqueza
+block1         11.36%   36.02%   11.36%   12.80%   11.36%    0.36%      79.8
+block3          9.04%   35.50%    9.04%   12.36%    9.04%    0.51%      79.8
+block6          9.07%   35.30%    9.07%   12.76%    9.07%    0.57%      80.7
+block12         7.96%   34.34%    7.96%   11.51%    7.96%    0.32%      80.6
+first_half      0.01%    0.57%    0.01%    0.00%    0.01%    0.00%     103.1
+second_half    40.41%   82.00%   40.41%   58.38%   40.41%   13.96%      62.4
+
+mayor brecha con X_vj.json (gen): 2.84e-14
+vj8.check() (JSON guardados entre sí, solo lectura): diferencias 0
+tiempo 195 s

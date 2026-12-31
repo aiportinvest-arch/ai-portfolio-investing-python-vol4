@@ -1,7 +1,7 @@
 1) el bruto es 1/(1-imp.) veces; cuántas veces la probabilidad (sin bitcoin)
    imp. 10%: bruto x1.111, prob. 1.7% → 4.1% (x2.4)
-   imp. 22%: bruto x1.282, prob. 1.7% → 11.0% (x6.5)
-   imp. 32%: bruto x1.471, prob. 1.7% → 24.6% (x14.5)
+   imp. 22%: bruto x1.282, prob. 1.7% → 11.0% (x6.3)
+   imp. 32%: bruto x1.471, prob. 1.7% → 24.6% (x14.2)
 2) mismo impuesto: qué cambia 10% de bitcoin (puntos, celda 10% menos sin)
    impuesto     0%    5%   10%   15%   22%   25%   30%   32%   35%   40%
    history    -1.5  -2.3  -3.6  -5.4  -9.7 -12.4 -18.5 -21.4 -26.7 -37.6

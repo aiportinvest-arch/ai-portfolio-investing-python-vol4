@@ -1,0 +1,18 @@
+Ej 1) Tasa de retiro con la que la tradicional iguala a la
+      sujeta a impuestos (144.3) al duplicarse
+  200 x (1 - t) = 144.3 -> t = 27.85%
+
+Ej 2) Múltiplos en los que la sujeta a impuestos con
+      deducción de pérdida deja más que la Roth
+  0.05 a 0.95 (es decir g < 1, solo cuando la porción pierde)
+
+Ej 3) Ejemplo coreano: crédito de 12%, impuesto de 4%
+  costo neto 7,920,000, queda 17,280,000, múltiplo 2.182
+
+Ej 4) ¿Son iguales los faltantes de la tradicional al 22% y de la
+      Roth (saldo x0.78, tasa 0)? (5 trayectorias sintéticas)
+  tray. 0: inicio   63.8, faltante   7.053 /   7.053, brecha 1.4e-12
+  tray. 1: inicio  117.1, faltante   0.000 /   0.000, brecha 0.0e+00
+  tray. 2: inicio   46.0, faltante  63.906 /  63.906, brecha 2.8e-14
+  tray. 3: inicio  113.8, faltante   0.000 /   0.000, brecha 0.0e+00
+  tray. 4: inicio   80.2, faltante  11.501 /  11.501, brecha 1.1e-12

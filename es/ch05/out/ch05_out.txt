@@ -1,0 +1,16 @@
+Sintéticos, 142 meses: estrés 26, episodios 9 (pico solo de la muestra: 21, 7)
+999 remuestreos, NaN 0.0%, multiplicador simultáneo c = 2.10
+  BTC-acciones: estrés +0.15, resto +0.16, dif. -0.01 [-0.38, +0.36]  etiq. +0
+  BTC-bonos: estrés -0.25, resto +0.10, dif. -0.35 [-0.82, +0.13]  etiq. +0
+  acciones         caída máx. -19.4%  bajo agua  39 meses  sin recup. False
+  bitcoin          caída máx. -86.8%  bajo agua  62 meses  sin recup. False
+  95% acc + 5% BTC caída máx. -20.8%  bajo agua  39 meses  sin recup. False
+  serie de juguete: [-0.3, 0.1, 0.1, 0.1, 0.2, 0.01, 0.01, 0.01, -0.05, 0.01] -> (-0.30000000000000004, 4, False)
+Libro: meses de estrés 16, episodios 3, c = 2.92
+  BTC-US_EQ    dif. +0.40 [-0.14, +0.94]
+  BTC-US_BOND  dif. +0.21 [-0.84, +1.26]
+  ETH-US_EQ    dif. +0.55 [-0.19, +1.30]
+  ETH-US_BOND  dif. +0.05 [-1.10, +1.20]
+  BTC_daily    caída máx. -83.4%  bajo el agua 1079 días
+  60_40        caída máx. -20.4%  bajo el agua 26 meses
+  60_40+BTC5%  caída máx. -22.2%  bajo el agua 25 meses

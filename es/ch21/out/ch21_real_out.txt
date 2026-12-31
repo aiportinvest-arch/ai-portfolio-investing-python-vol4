@@ -1,0 +1,27 @@
+líneas tomadas de build_digitallab.py: [(109, 115), (189, 189), (190, 190)]
+
+[ko] tablas: cap21 5, cap22 3, cap23 2
+  filas por región: {'us': 2, 'kr': 1, 'la': 4}
+
+[en] tablas: cap21 5, cap22 3, cap23 2
+  filas por región: {'us': 2, 'kr': 1, 'la': 4}
+
+[es] tablas: cap21 5, cap22 3, cap23 2
+  cap21 tables[0]: Si su pregunta es | Lea | Tipo de evidencia
+  cap21 tables[1]: Sistema | Tratamiento tributario | Quién escoge 
+  cap22 tables[0]: Regla | Valor | Fuente (leída el 2026-10-10)
+  cap23 tables[0]: Fondo | Acciones, mínimo | Acciones, máximo
+    Estados Unidos — 401(k) → us
+    Estados Unidos — IRA → us
+    Corea — DC e IRP → kr
+    Chile — AFP → la
+    México — Afore → la
+    Colombia, Perú → la
+    Brasil — entidades cerradas de pensiones → la
+  filas por región: {'us': 2, 'kr': 1, 'la': 4}
+
+comparación con el texto de pantalla (español):
+  botón all: pantalla 7 filas, patrón 7 filas, igual True
+  botón us: pantalla 2 filas, patrón 2 filas, igual True
+  botón kr: pantalla 1 filas, patrón 1 filas, igual True
+  botón la: pantalla 4 filas, patrón 4 filas, igual True

@@ -36,13 +36,20 @@ for line in read("ch24_sens_out.txt"):
         ruin[(m.group(2), float(m.group(3)))].update(
             zip((0.05, 0.15, 0.25, 0.30, 0.35, 0.40), v))
 
+# las razones usan los valores sin redondear (salida guardada del capítulo 18, dos decimales)
+P18 = next(p for p in (HERE / "ch18_real_out.txt", HERE.parent / "ch18" / "out" / "ch18_real_out.txt",
+                       HERE.parent / "ch18" / "ch18_real_out.txt") if p.exists())
+m = re.search(r"history\s+0\.0%\s+([\d.]+)\s+([\d.]+)\s+([\d.]+)\s+([\d.]+)",
+              P18.read_text(encoding="utf-8"))
+raw = dict(zip((0.0, 0.10, 0.22, 0.32), map(float, m.groups())))
+
 print("1) el bruto es 1/(1-imp.) veces; cuántas veces la"
       " probabilidad (sin bitcoin)")
 for t in (0.10, 0.22, 0.32):
     r0 = ruin[("history", 0.0)]
     print(f"   imp. {t:.0%}: bruto x{1 / (1 - t):.3f}, prob."
           f" {r0[0.0]:.1f}% → {r0[t]:.1f}%"
-          f" (x{r0[t] / r0[0.0]:.1f})")
+          f" (x{raw[t] / raw[0.0]:.1f})")
 
 print("2) mismo impuesto: qué cambia 10% de bitcoin"
       " (puntos, celda 10% menos sin)")

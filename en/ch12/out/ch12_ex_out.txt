@@ -1,0 +1,14 @@
+Ex 1  programme (2025-02-26, 40 months) on 2027-06-30
+  28 months gone, 12 months left
+Ex 2  sample for a 95% margin of ±2 pp at p=50%
+  n = 2401, 1.90 times 1,266
+  99% margin at n=1266, p=8.1%: ±1.98 pp
+Ex 3  output of nr
+  [11, 12, 13, 14, 23] -> '11, 12, 13, 14, 23'
+  [11, 12, 13, 14] -> '11–14'
+  [30, 31] -> '30–31'
+  [33] -> '33'
+  [12, 11] -> '12, 11'
+Ex 4  RX_NOTSHOWN without the ^ anchor
+  now: chapters with rows left in the verdict view [3, 15]
+  changed: chapters with rows left in the verdict view []

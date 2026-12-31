@@ -1,7 +1,7 @@
 1) gross is 1/(1-tax) times; how many times is the chance (no bitcoin)
    tax 10%: gross x1.111, chance 1.7% → 4.1% (x2.4)
-   tax 22%: gross x1.282, chance 1.7% → 11.0% (x6.5)
-   tax 32%: gross x1.471, chance 1.7% → 24.6% (x14.5)
+   tax 22%: gross x1.282, chance 1.7% → 11.0% (x6.3)
+   tax 32%: gross x1.471, chance 1.7% → 24.6% (x14.2)
 2) same tax cells: what 10% bitcoin changes (pp, 10% cell minus none)
    tax          0%    5%   10%   15%   22%   25%   30%   32%   35%   40%
    history    -1.5  -2.3  -3.6  -5.4  -9.7 -12.4 -18.5 -21.4 -26.7 -37.6

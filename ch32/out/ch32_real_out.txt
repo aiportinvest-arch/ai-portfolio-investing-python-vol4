@@ -3,16 +3,16 @@
   facts   : 검정 없음|사실표|시나리오|서술
 
 1) 묶음별 줄 수(판정·발견 / 입증 안 됨 / 사실·시나리오·서술)
-  risk      4   3   0   (장:줄 2:2 3:1 5:1 15:3)
-  last      3   2   3   (장:줄 16:3 17:2 19:2 20:1)
-  rules     4   0   3   (장:줄 4:1 6:2 7:1 8:1 9:1 10:1)
-  latam     1   0   4   (장:줄 11:1 12:1 13:1 14:1 23:1)
+  risk      0   7   0   (장:줄 2:2 3:1 5:1 15:3)
+  last      0   5   3   (장:줄 16:3 17:2 19:2 20:1)
+  rules     0   4   3   (장:줄 4:1 6:2 7:1 8:1 9:1 10:1)
+  latam     0   1   4   (장:줄 11:1 12:1 13:1 14:1 23:1)
   accts     0   0   5   (장:줄 18:1 21:1 22:1 24:1 25:1)
   spend     0   0   4   (장:줄 26:1 27:1 28:1 29:1)
   law       0   0   2   (장:줄 30:1 31:1)
   limits    2   0   1   (장:줄 1:1 32:1 33:1)
   korea     2   0   3   (장:줄 34:1 35:2 36:2)
-  합계     16   5  25
+  합계      4  17  25
 
 2) 26~36장 각 줄의 분류(증거 칸 앞 22자)
   26장 facts    시나리오 결과이며 검정 없음: 부족이 있
@@ -32,23 +32,29 @@
 3) 1~36장에서 verdict(판정·발견)로 분류된 줄 전부
    (증거 칸 앞 30자)
    1장 2~32장이 각각 좁은 질문 하나에 답하고 33장이 그
-   2장 {{count.Q2a.cells
-   2장 {{count.Q2b.cells
-   3장 등록한 절차에서 {{count.Q3.cells
-   4장 {{count.Q4.cells
-   5장 {{count.Q5a.cells
-   6장 {{count.Q6a.cells
-   6장 {{count.Q6b.cells
-  10장 {{count.Q10.cells
-  13장 {{count.Q13.cells
-  17장 {{c.count.V6.cells
-  17장 {{c.count.V7.cells
-  19장 {{c.count.V10.cells
   33장 33.1과 33.2 참조
   35장 8개 비중 모두 기본 판정
   36장 4개 통화 모두 기본 판정
 
    '입증 안 됨'이 문장 가운데 있는 줄(첫머리가 아님):
+   2장 [62자째] {{count.Q2a.cells|int}}칸 중 {{count.Q
+        ...2a.none|int}}칸에서 잣대 이상 차이 입증 안 됨
+   2장 [62자째] {{count.Q2b.cells|int}}칸 중 {{count.Q
+        ...2b.none|int}}칸에서 잣대 이상 차이 입증 안 됨
+   3장 [114자째] 등록한 절차에서 {{count.Q3.cells|int}}개 비중 
+        ...가운데 {{count.Q3.up|int}}개(5%, 7.5%, 1
+   4장 [36자째] {{count.Q4.cells|int}}칸 모두 잣대 이상 차이 
+        ...입증 안 됨(두 칸은 0 배제)
+   5장 [37자째] {{count.Q5a.cells|int}}쌍 모두 잣대 이상 차이
+        ... 입증 안 됨
+   6장 [64자째] {{count.Q6a.cells|int}}개 가운데 {{count
+        ....Q6a.none|int}}개에서 잣대 이상 차이 입증 안 됨
+   6장 [64자째] {{count.Q6b.cells|int}}개 가운데 {{count
+        ....Q6b.none|int}}개에서 잣대 이상 차이 입증 안 됨
+  10장 [37자째] {{count.Q10.cells|int}}칸 모두 잣대 이상 차이
+        ... 입증 안 됨
+  13장 [37자째] {{count.Q13.cells|int}}개 모두 잣대 이상 차이
+        ... 입증 안 됨
   15장 [15자째] 4쌍 모두 잣대 이상 차이 입증 안 됨(비트코인–주식은 구간이 0
         ... 배제)
   15장 [34자째] 이더–주식은 후반에 더 높음, 나머지 3쌍은 잣대 이상 차이 입증
@@ -57,20 +63,38 @@
         ...만은 잣대 이상 차이 입증 안 됨
   16장 [15자째] 4칸 모두 잣대 이상 차이 입증 안 됨
   16장 [15자째] 2칸 모두 잣대 이상 차이 입증 안 됨
+  17장 [100자째] {{c.count.V6.cells|int}}칸 중 {{c.coun
+        ...t.V6.verdicts|int}}칸에서 잣대를 넘는 이득(모두 
+  17장 [65자째] {{c.count.V7.cells|int}}칸 중 {{c.coun
+        ...t.V7.cells|int}}칸에서 잣대 이상 차이 입증 안 됨
+  19장 [67자째] {{c.count.V10.cells|int}}칸 중 {{c.cou
+        ...nt.V10.cells|int}}칸에서 잣대 이상 차이 입증 안 
 
 4) 한국어 식을 영어 식처럼 첫머리(^)에 묶으면 바뀌는 줄
+  2장 notshown -> verdict | {{count.Q2a.cells|int}
+  2장 notshown -> verdict | {{count.Q2b.cells|int}
+  3장 notshown -> verdict | 등록한 절차에서 {{count.Q3.ce
+  4장 notshown -> verdict | {{count.Q4.cells|int}}
+  5장 notshown -> verdict | {{count.Q5a.cells|int}
+  6장 notshown -> verdict | {{count.Q6a.cells|int}
+  6장 notshown -> verdict | {{count.Q6b.cells|int}
   7장 facts -> verdict | 산수와 사건의 사실, 검정 없음
   8장 facts -> verdict | 공시 비교, 검정 없음
+  10장 notshown -> verdict | {{count.Q10.cells|int}
   11장 facts -> verdict | 공식 환율 아래의 시나리오 결과, 검정 
+  13장 notshown -> verdict | {{count.Q13.cells|int}
   15장 notshown -> verdict | 4쌍 모두 잣대 이상 차이 입증 안 됨(
   15장 notshown -> verdict | 이더–주식은 후반에 더 높음, 나머지 3
   15장 notshown -> verdict | 8개 비중 가운데 4개(5% 이상)에서 
   16장 notshown -> verdict | 4칸 모두 잣대 이상 차이 입증 안 됨
   16장 notshown -> verdict | 2칸 모두 잣대 이상 차이 입증 안 됨
+  17장 notshown -> verdict | {{c.count.V6.cells|int
+  17장 notshown -> verdict | {{c.count.V7.cells|int
+  19장 notshown -> verdict | {{c.count.V10.cells|in
   21장 facts -> verdict | 지도와 산수이며 검정 없음: 선택의 범위
   28장 facts -> verdict | 민감도이며 검정 없음: 블록 길이는 어떤
   29장 facts -> verdict | 스트레스 서술이며 검정과 확률 없음: 비
   30장 facts -> verdict | 매트릭스이며 검정 없음: 법 관문은 미국
   31장 facts -> verdict | 산수이며 검정 없음: 앞의 둘은 일정한 
   32장 facts -> verdict | 지도이며 검정 없음: 본문에서 읽은 사실
-  바뀐 줄: 14개
+  바뀐 줄: 26개
