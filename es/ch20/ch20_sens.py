@@ -10,6 +10,7 @@
 import os
 import sys
 import time
+sys.stdout.reconfigure(encoding="utf-8")
 
 sys.dont_write_bytecode = True
 ROOT = os.environ.get("DIGITAL_ROOT", "")

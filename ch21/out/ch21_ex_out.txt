@@ -2,7 +2,7 @@
 2) 총인출률 6.00%
 3) 미국 — 401(k)                  지금 us  고친 뒤 us
 3) 한국 — DC·IRP                  지금 kr  고친 뒤 kr
-3) Washington DC — public plan  지금 kr  고친 뒤 la
+3) Washington DC — public plan  지금 kr  고친 뒤 us
 3) Puerto Rico — IRA            지금 us  고친 뒤 la
 3) Uruguay — AFAP               지금 la  고친 뒤 la
 3) 콜롬비아·페루                      지금 la  고친 뒤 la

@@ -15,6 +15,7 @@ import os
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
+sys.stdout.reconfigure(encoding="utf-8")
 
 sys.dont_write_bytecode = True
 DR = Path(os.environ.get("DIGITAL_ROOT", "_none_"))

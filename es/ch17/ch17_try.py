@@ -5,6 +5,8 @@ Solo biblioteca estándar. Los rendimientos mensuales son sintéticos
 (142 meses de normales), no datos de mercado. Bitcoin: correlación 0.3 con
 acciones, media mensual 3.5%, desviación mensual 20%, piso de -80%.
 """
+import sys
+sys.stdout.reconfigure(encoding="utf-8")
 import math
 import random
 import statistics

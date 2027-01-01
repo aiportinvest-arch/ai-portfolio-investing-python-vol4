@@ -5,6 +5,7 @@ Uso: DIGITAL_ROOT=<carpeta book8_digital_asset> python ch26_ex.py
 
 import os
 import sys
+sys.stdout.reconfigure(encoding="utf-8")
 
 sys.dont_write_bytecode = True
 ROOT_ENV = os.environ.get("DIGITAL_ROOT")

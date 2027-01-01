@@ -8,6 +8,8 @@ impuestos, sin deducción de pérdidas, sin comisiones, la porción se
 multiplica por g una sola vez. Aritmética con tasas supuestas, no las
 reglas tributarias de ningún país.
 """
+import sys
+sys.stdout.reconfigure(encoding="utf-8")
 T_IN, T_GAIN = 0.22, 0.15
 
 

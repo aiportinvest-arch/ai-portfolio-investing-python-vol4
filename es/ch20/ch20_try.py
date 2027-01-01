@@ -8,6 +8,8 @@ se copia de los resultados guardados del libro original; los
 rendimientos mensuales de (3)(4)(5) son extracciones normales
 sintéticas, no datos de mercado.
 """
+import sys
+sys.stdout.reconfigure(encoding="utf-8")
 import math
 import random
 import statistics as st

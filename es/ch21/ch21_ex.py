@@ -17,7 +17,7 @@ RX_US = re.compile(r"United States|\ubbf8\uad6d|Estados Unidos"
                    r"|401\(k\)|\bIRA\b")
 RX_KR = re.compile(r"Korea|\ud55c\uad6d|Corea|\ud1f4\uc9c1"
                    r"|\bIRP\b|\bDC\b|\uc5f0\uae08\uc800\ucd95")
-CTRY = {"United States": "us", "Estados Unidos": "us",
+CTRY = {"Washington DC": "us", "United States": "us", "Estados Unidos": "us",
         "Korea": "kr", "Corea": "kr"}
 
 

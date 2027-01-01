@@ -6,6 +6,8 @@ sintéticos, no un desempeño real. Meta 5%, costos del motor (cripto 0.20%,
 acciones/bonos 0.02%).
 """
 
+import sys
+sys.stdout.reconfigure(encoding="utf-8")
 import math
 import random
 import statistics as st

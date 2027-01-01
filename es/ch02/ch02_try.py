@@ -9,6 +9,8 @@ Solo biblioteca estándar. Sin archivos ni red.
     tres celdas. Sin costos ni rebalanceo (pesos objetivo cada mes).
 """
 
+import sys
+sys.stdout.reconfigure(encoding="utf-8")
 import math
 import random
 import statistics as st

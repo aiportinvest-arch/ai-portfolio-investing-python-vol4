@@ -7,6 +7,8 @@ random.Random y no numpy, así que los índices difieren de los del motor (solo
 muestra que la misma semilla da los mismos índices).
 """
 
+import sys
+sys.stdout.reconfigure(encoding="utf-8")
 import hashlib
 import json
 import random

@@ -7,6 +7,8 @@ Con ellos un bootstrap por bloques (bloque medio 6 meses) arma 1,500
 vidas de 720 meses. Creencias: history (bitcoin sintético tal cual),
 equal_mean (media de bitcoin movida a la de acciones, mismas oscilaciones).
 """
+import sys
+sys.stdout.reconfigure(encoding="utf-8")
 import math
 import random
 

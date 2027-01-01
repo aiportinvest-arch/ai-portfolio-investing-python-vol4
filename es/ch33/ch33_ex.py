@@ -4,6 +4,7 @@ import json
 import os
 import sys
 from pathlib import Path
+sys.stdout.reconfigure(encoding="utf-8")
 
 DR = Path(os.environ.get("DIGITAL_ROOT", "_none_"))
 VAL = DR / "writing" / "values" / "results_values_plus.json"

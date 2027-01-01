@@ -7,6 +7,8 @@ cual. Los textos de las filas son las primeras palabras de la celda
 El orden de las pruebas es el de build_digitallab.py:168 (no mostrado,
 luego hechos, si no veredicto). Solo biblioteca estándar.
 """
+import sys
+sys.stdout.reconfigure(encoding="utf-8")
 import re
 
 RX_NOTSHOWN = re.compile(r"^No se mostr[oó]|^No demostrad", re.I)

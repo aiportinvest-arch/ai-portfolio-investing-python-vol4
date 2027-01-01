@@ -14,7 +14,7 @@ print("2) 총인출률", f"{0.045 / (1 - 0.25):.2%}")
 RX_US = re.compile(r"United States|미국|Estados Unidos|401\(k\)|\bIRA\b")
 RX_KR = re.compile(r"Korea|한국|Corea|퇴직|\bIRP\b|\bDC\b|연금저축")
 old = lambda s: "us" if RX_US.search(s) else "kr" if RX_KR.search(s) else "la"
-CTRY = {"미국": "us", "United States": "us", "Estados Unidos": "us", "한국": "kr", "Korea": "kr", "Corea": "kr"}
+CTRY = {"Washington DC": "us", "미국": "us", "United States": "us", "Estados Unidos": "us", "한국": "kr", "Korea": "kr", "Corea": "kr"}
 
 
 def new(s):

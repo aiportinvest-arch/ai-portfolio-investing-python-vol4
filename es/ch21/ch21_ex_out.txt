@@ -2,7 +2,7 @@
 2) tasa bruta 6.00%
 3) Estados Unidos — 401(k)      hoy us  corregido us
 3) Corea — DC e IRP             hoy kr  corregido kr
-3) Washington DC — plan público hoy kr  corregido la
+3) Washington DC — plan público hoy kr  corregido us
 3) Puerto Rico — IRA            hoy us  corregido la
 3) Uruguay — AFAP               hoy la  corregido la
 3) Colombia, Perú               hoy la  corregido la

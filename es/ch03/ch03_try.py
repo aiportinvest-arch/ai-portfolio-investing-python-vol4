@@ -9,6 +9,8 @@ Solo biblioteca estándar. Sin archivos ni red.
     múltiplo y la razón de volatilidades?
 """
 
+import sys
+sys.stdout.reconfigure(encoding="utf-8")
 import math
 import random
 import statistics as st

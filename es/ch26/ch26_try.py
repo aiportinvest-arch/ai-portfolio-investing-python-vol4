@@ -6,6 +6,8 @@ Biblioteca estándar, datos sintéticos (142 meses inventados). No son
 datos reales y las cifras no son desempeño real.
 """
 
+import sys
+sys.stdout.reconfigure(encoding="utf-8")
 import random
 import statistics as st
 

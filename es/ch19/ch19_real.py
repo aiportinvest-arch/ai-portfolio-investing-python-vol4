@@ -11,6 +11,7 @@ import os
 import sys
 import tempfile
 import time
+sys.stdout.reconfigure(encoding="utf-8")
 
 sys.dont_write_bytecode = True
 os.environ.setdefault("NUMBA_CACHE_DIR",

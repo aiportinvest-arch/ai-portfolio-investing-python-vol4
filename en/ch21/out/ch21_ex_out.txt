@@ -2,7 +2,7 @@
 2) gross rate 6.00%
 3) United States — 401(k)       now us  fixed us
 3) Korea — DC and IRP           now kr  fixed kr
-3) Washington DC — public plan  now kr  fixed la
+3) Washington DC — public plan  now kr  fixed us
 3) Puerto Rico — IRA            now us  fixed la
 3) Uruguay — AFAP               now la  fixed la
 3) Colombia, Peru               now la  fixed la

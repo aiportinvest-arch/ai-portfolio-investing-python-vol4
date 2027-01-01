@@ -9,6 +9,7 @@ import itertools
 import json
 import os
 import sys
+sys.stdout.reconfigure(encoding="utf-8")
 
 ROOT_ENV = os.environ.get("DIGITAL_ROOT")
 if not ROOT_ENV:

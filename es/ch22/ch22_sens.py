@@ -9,6 +9,7 @@ Requiere DIGITAL_ROOT, como ch22_real.py.
 import runpy
 import sys
 from pathlib import Path
+sys.stdout.reconfigure(encoding="utf-8")
 
 sys.argv = ["ch22_real.py", "75"]
 runpy.run_path(str(Path(__file__).with_name("ch22_real.py")),

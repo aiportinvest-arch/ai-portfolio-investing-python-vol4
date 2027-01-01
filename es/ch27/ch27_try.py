@@ -7,6 +7,8 @@ biblioteca estándar. Datos sintéticos (142 meses inventados, 400
 vidas), no son datos reales. Sin impuesto ni ingreso estable.
 """
 
+import sys
+sys.stdout.reconfigure(encoding="utf-8")
 import random
 import statistics as st
 

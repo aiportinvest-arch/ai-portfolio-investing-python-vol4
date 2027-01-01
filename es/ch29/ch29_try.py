@@ -12,6 +12,8 @@ distribuciones normales, no son datos de mercado).
    La media de bitcoin se mueve a la de las acciones (nivel 'equal' del
    motor). El choque reemplaza el rendimiento de ese mes; no se suma.
 """
+import sys
+sys.stdout.reconfigure(encoding="utf-8")
 import random
 import statistics
 

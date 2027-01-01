@@ -9,6 +9,8 @@ estado. Reducir una celda a una palabra es la lectura de esta edición.
 3) La alternativa descartada (multiplicar puerta por puerta una
    'probabilidad de estar abierta') y cuánto oscila con las cifras.
 """
+import sys
+sys.stdout.reconfigure(encoding="utf-8")
 import itertools
 
 GATES = ["1. Ley y regulación", "2. Menú del plan o proveedor",

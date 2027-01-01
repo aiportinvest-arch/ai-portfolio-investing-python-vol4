@@ -7,6 +7,7 @@ Use: DIGITAL_ROOT=<book8_digital_asset folder> python ch27_ex.py
 
 import os
 import sys
+sys.stdout.reconfigure(encoding="utf-8")
 
 sys.dont_write_bytecode = True
 ROOT_ENV = os.environ.get("DIGITAL_ROOT")

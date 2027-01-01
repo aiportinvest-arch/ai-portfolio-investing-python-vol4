@@ -4,6 +4,8 @@ constante y uno que baja con la edad en datos sintéticos (142 meses
 inventados). No son datos reales y las cifras no son desempeño real.
 """
 
+import sys
+sys.stdout.reconfigure(encoding="utf-8")
 import math
 import random
 import statistics as st

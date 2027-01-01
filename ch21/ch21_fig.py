@@ -61,7 +61,7 @@ for t in (0.10, 0.22, 0.32):
     a2.text(t * 100 + 1, 4 / (1 - t) - 0.25, f"{4 / (1 - t):.2f}%", fontsize=8.6)
 a2.set_xlabel("인출 때 세율(%)"); a2.set_ylabel("총인출률(%)")
 a2.set_title("세후 4%에 필요한 총인출", fontsize=11.5)
-fig.suptitle("그림 21-8 일정한 세율의 산수", fontsize=13.5, fontweight="bold")
+fig.suptitle("그림 21-9 일정한 세율의 산수", fontsize=13.5, fontweight="bold")
 fig.tight_layout()
 fig.savefig(OUT / "ch21_2.png"); plt.close(fig)
 print("saved", OUT / "ch21_1.png", OUT / "ch21_2.png")

@@ -5,6 +5,7 @@ import os
 import random
 import statistics
 import sys
+sys.stdout.reconfigure(encoding="utf-8")
 
 sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
